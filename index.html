@@ -4,11 +4,11 @@
     <link rel="preload" href="https://fonts.gstatic.com/s/teko/v20/UcCo3FwrK3iLTeHuS_nV.woff2" as="font" type="font/woff2" crossorigin>
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>African Elite Manager | Jeu de manager de football gratuit</title>
+<title>World Elite Manager | FIFA 2026 - Jeu de manager gratuit</title>
 
-<meta name="description" content="African Elite Manager est un jeu de gestion de football africain. Construisez votre équipe nationale, recrutez les meilleurs talents et remportez la CAN 2026. Jouez gratuitement en ligne.">
+<meta name="description" content="World Elite Manager est un jeu de gestion de football mondial. Sélectionnez votre nation, recrutez les meilleurs talents et remportez la FIFA World Cup 2026 aux USA/Canada/Mexique. Jouez gratuitement.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="author" content="African Elite Manager">
+<meta name="author" content="World Elite Manager">
 <link rel="canonical" href="https://africa-elite-game.vercel.app/">
 
 <meta name="theme-color" content="#0F172A">
@@ -45,7 +45,7 @@
     
         :root {
             --color-bg: #0f172a;
-            --primary: #f97316;
+            --primary: #3b82f6;
             --pitch-green: #1a4d2e;
             --pitch-line: rgba(255,255,255,0.18);
             --secondary: #334155;
@@ -659,9 +659,9 @@
     <!-- HEADER -->
     <header class="h-14 bg-slate-900 border-b border-slate-800 flex items-center justify-between px-4 z-50 shrink-0">
         <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-gradient-to-br from-orange-500 to-orange-700 rounded-lg flex items-center justify-center border-2 border-slate-700 text-white font-teko font-bold text-xl shadow-lg italic">CIV</div>
+            <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-700 rounded-lg flex items-center justify-center border-2 border-slate-700 text-white font-teko font-bold text-xl shadow-lg italic">WEM</div>
             <div class="flex flex-col">
-                <span id="header-manager-name" class="text-[10px] text-orange-500 font-bold uppercase tracking-widest leading-none">MANAGER INCONNU</span>
+                <span id="header-manager-name" class="text-[10px] text-blue-400 font-bold uppercase tracking-widest leading-none">MANAGER INCONNU</span>
                 <span class="text-xs font-bold text-white leading-tight" id="header-subtitle">SAISON 2026</span>
             </div>
         </div>
@@ -676,7 +676,7 @@
             <div class="w-full max-w-6xl h-full flex flex-col">
                 <div class="text-center shrink-0 mb-4">
                     <h1 class="font-teko text-6xl text-white uppercase italic leading-none mb-2">Choisissez votre Nation</h1>
-                    <p class="text-xs text-slate-400 uppercase tracking-widest">24 Équipes. 1 seul Trophée. Effectifs Réels.</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest">48 Nations. 1 seul Trophée. FIFA World Cup 2026.</p>
                 </div>
 
                 <div id="team-selection-grid" class="flex-1 overflow-y-auto no-scrollbar grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 pb-10">
@@ -698,16 +698,16 @@
                             <span class="px-2 py-0.5 rounded bg-slate-700 border border-slate-600 text-[9px] font-bold text-slate-300 uppercase tracking-widest" id="dash-stage">POULES</span>
                         </div>
                         <h2 class="font-teko text-5xl text-white uppercase italic leading-none drop-shadow-md">Q.G. Manager</h2>
-                        <div class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">La nation vous regarde.</div>
+                        <div class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Le monde vous regarde.</div>
                     </div>
 
                     <div class="flex flex-col items-end w-28">
                         <div class="flex justify-between w-full text-[9px] font-bold uppercase mb-1">
                             <span class="text-slate-500">Prestige</span>
-                            <span class="text-orange-400" id="team-xp-display">0 XP</span>
+                            <span class="text-blue-400" id="team-xp-display">0 XP</span>
                         </div>
                         <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden border border-slate-700">
-                            <div id="xp-bar-fill" class="h-full bg-gradient-to-r from-orange-600 to-yellow-400 shadow-[0_0_10px_rgba(249,115,22,0.5)]" style="width: 0%"></div>
+                            <div id="xp-bar-fill" class="h-full bg-gradient-to-r from-blue-600 to-cyan-400 shadow-[0_0_10px_rgba(59,130,246,0.5)]" style="width: 0%"></div>
                         </div>
                     </div>
                 </div>
@@ -727,7 +727,7 @@
 
                         <div class="flex items-center justify-between w-full px-2 mb-6">
                             <div class="flex flex-col items-center gap-2 group-hover:scale-105 transition-transform duration-500">
-                                <div id="dash-user-badge" class="w-20 h-20 bg-gradient-to-br from-orange-500 to-orange-700 rounded-2xl flex items-center justify-center text-white font-teko font-bold text-4xl border-4 border-slate-800 shadow-xl italic relative">
+                                <div id="dash-user-badge" class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center text-white font-teko font-bold text-4xl border-4 border-slate-800 shadow-xl italic relative">
                                     CIV
                                     <div class="absolute -bottom-2 -right-2 bg-white text-slate-900 text-[9px] font-bold px-1.5 rounded border border-slate-300">DOM</div>
                                 </div>
@@ -743,10 +743,10 @@
                         </div>
                         <div class="text-center mb-6">
                             <h3 class="font-teko text-4xl text-white uppercase leading-none mb-1" id="next-opp-name">ADVERSAIRE</h3>
-                            <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Stade Olympique Ebimpé</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">MetLife Stadium, New York</p>
                         </div>
 
-                        <button onclick="app.startMatch()" class="w-full py-4 bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-orange-400 text-white rounded-xl text-sm font-bold uppercase tracking-widest shadow-lg border border-orange-400/50 flex items-center justify-center gap-2 active:scale-95 transition-all group-hover:shadow-orange-500/20">
+                        <button onclick="app.startMatch()" class="w-full py-4 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white rounded-xl text-sm font-bold uppercase tracking-widest shadow-lg border border-blue-400/50 flex items-center justify-center gap-2 active:scale-95 transition-all group-hover:shadow-blue-500/20">
                             <span id="icon-play-main" class="scale-125"></span> COUP D'ENVOI
                         </button>
                     </div>
@@ -1206,7 +1206,7 @@
                 </div>
 
                 <label class="block text-[9px] font-bold text-slate-500 uppercase mb-2 text-left">Nom du Manager</label>
-                <input type="text" id="input-manager-name" placeholder="Ex: DIDIER DROGBA" class="w-full bg-slate-950 border border-slate-700 text-white p-4 rounded-xl text-center font-teko text-2xl uppercase focus:border-orange-500 focus:outline-none mb-4 placeholder-slate-700 transition">
+                <input type="text" id="input-manager-name" placeholder="Ex: ZINEDINE ZIDANE" class="w-full bg-slate-950 border border-slate-700 text-white p-4 rounded-xl text-center font-teko text-2xl uppercase focus:border-blue-500 focus:outline-none mb-4 placeholder-slate-700 transition">
 
                 <button onclick="app.submitManagerName()" class="w-full py-4 bg-white text-slate-900 rounded-xl text-xs font-bold uppercase shadow-lg active:scale-95 transition hover:bg-slate-200">
                     Signer le contrat
@@ -1218,21 +1218,21 @@
 
     <div id="tutorial-overlay" class="fixed inset-0 z-[2050] hidden flex-col items-center justify-center p-6 pointer-events-none">
 
-        <div class="w-64 bg-slate-900 border border-orange-500/50 rounded-xl shadow-2xl relative overflow-hidden animate-slideIn pointer-events-auto">
+        <div class="w-64 bg-slate-900 border border-blue-500/50 rounded-xl shadow-2xl relative overflow-hidden animate-slideIn pointer-events-auto">
 
             <div class="absolute top-0 right-0 w-20 h-20 bg-orange-500/10 rounded-full blur-xl pointer-events-none"></div>
             <div class="absolute bottom-0 left-0 w-12 h-12 bg-blue-500/5 rounded-full blur-xl pointer-events-none"></div>
 
             <div class="p-4 relative z-10">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/10 pb-3">
-                    <div class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center border border-slate-600 shadow-lg text-orange-500 animate-pulse shrink-0">
+                    <div class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center border border-slate-600 shadow-lg text-blue-500 animate-pulse shrink-0">
                     <span id="tuto-icon" class="scale-75">
                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
                     </span>
                     </div>
                     <div>
                         <h3 class="font-teko text-2xl text-white uppercase italic leading-none">L'Adjoint</h3>
-                        <p class="text-[8px] text-orange-500 font-bold uppercase tracking-widest">Briefing</p>
+                        <p class="text-[8px] text-blue-500 font-bold uppercase tracking-widest">Briefing</p>
                     </div>
                 </div>
 
@@ -1241,7 +1241,7 @@
 
                 <div class="flex justify-between items-center mt-auto">
                     <div class="flex gap-1" id="tuto-dots"></div>
-                    <button onclick="app.nextTutorialStep()" class="pointer-events-auto z-[2060] px-4 py-2 bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-orange-400 text-white font-bold uppercase text-[9px] tracking-widest rounded-lg shadow-lg active:scale-95 transition border border-orange-400/50">
+                    <button onclick="app.nextTutorialStep()" class="pointer-events-auto z-[2060] px-4 py-2 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-bold uppercase text-[9px] tracking-widest rounded-lg shadow-lg active:scale-95 transition border border-blue-400/50">
                         Compris
                     </button>
                 </div>
@@ -1909,141 +1909,248 @@ SOUTH_EAST: {
         "Samatta", "Msuva", "Salum", "Miroshi", "Manula", "Mwamnyeto", "Job", "Mao", "Yassin", "Kibu",
         "Miya", "Okwi", "Aucho", "Lwaliwa", "Onyango", "Mugabi", "Bwomono", "Kayondo", "Awany", "Bayo"
     ]
+},
+// EUROPE OUEST (France, Espagne, Portugal, Belgique, Pays-Bas)
+EUROPE_W: {
+    first: [
+        "Kylian", "Antoine", "Ousmane", "Marcus", "Theo", "Jules", "Adrien", "Raphaël", "Eduardo", "William",
+        "Pedri", "Gavi", "Álvaro", "Dani", "Ferran", "Nico", "Eric", "Marcos", "Mikel", "Ansu",
+        "Bruno", "Cristiano", "João", "Rúben", "Nuno", "Bernardo", "Diogo", "Rafael", "Gonçalo", "Vitinha",
+        "Romelu", "Kevin", "Eden", "Axel", "Leandro", "Yannick", "Alexis", "Loïs", "Johan", "Charles",
+        "Memphis", "Virgil", "Frenkie", "Cody", "Nathan", "Davy", "Georginio", "Ryan", "Xavi", "Quincy",
+        "Harry", "Marcus", "Jude", "Phil", "Bukayo", "Mason", "Raheem", "Jordan", "Kieran", "Declan",
+        "Lamine", "Pedri", "Fabian", "Alex", "Pablo", "Yeray", "Dani", "Mikel", "Unai", "Kepa",
+        "Erling", "Martin", "Alexander", "Sander", "Kristian", "Fredrik", "Morten", "Emil", "Stefan", "Jens"
+    ],
+    last: [
+        "Mbappé", "Griezmann", "Dembélé", "Rashford", "Hernández", "Kounde", "Rabiot", "Varane", "Camavinga", "Tchouaméni",
+        "Pedri", "Gavi", "Morata", "Carvajal", "Torres", "Williams", "Dias", "Laporte", "Oyarzabal", "Yamal",
+        "Fernandes", "Ronaldo", "Félix", "Dias", "Mendes", "Silva", "Costa", "Cancelo", "Trincão", "Vitinha",
+        "Lukaku", "De Bruyne", "Hazard", "Witsel", "Trossard", "Carrasco", "Openda", "Doku", "Theate", "Castagne",
+        "Depay", "van Dijk", "de Jong", "Gakpo", "Ake", "Klaassen", "Wijnaldum", "Bergwijn", "Timber", "Dumfries",
+        "Kane", "Rashford", "Bellingham", "Foden", "Saka", "Mount", "Sterling", "Henderson", "Trippier", "Rice",
+        "Wirtz", "Musiala", "Havertz", "Kroos", "Rüdiger", "Kimmich", "Neuer", "Müller", "Gnabry", "Goretzka",
+        "Eriksen", "Hojbjerg", "Skov Olsen", "Dolberg", "Christensen", "Andersen", "Bah", "Lindstrom", "Maehle", "Wass"
+    ]
+},
+// EUROPE CENTRE/EST (Allemagne, Croatie, Serbie, Pologne, Turquie, Ukraine, Suisse)
+EUROPE_C: {
+    first: [
+        "Luka", "Ivan", "Mateo", "Marcelo", "Dejan", "Ante", "Nikola", "Josip", "Andrej", "Lovre",
+        "Aleksandar", "Sergej", "Dušan", "Nemanja", "Filip", "Marko", "Stefan", "Srdjan", "Nikola", "Lazar",
+        "Robert", "Karol", "Piotr", "Kamil", "Grzegorz", "Bartosz", "Jakub", "Jan", "Wojciech", "Krzysztof",
+        "Hakan", "Arda", "Kerem", "Çağlar", "Zeki", "Burak", "Cenk", "Ozan", "Yusuf", "Cengiz",
+        "Oleksandr", "Andriy", "Roman", "Mykhailo", "Viktor", "Ruslan", "Mychajlo", "Georgiy", "Serhiy", "Taras",
+        "Granit", "Xherdan", "Ricardo", "Denis", "Fabian", "Silvan", "Kevin", "Mario", "Steven", "Nico",
+        "Florian", "Jamal", "Kai", "Joshua", "Leon", "Ilkay", "Antonio", "Thomas", "Timo", "Serge"
+    ],
+    last: [
+        "Modrić", "Perišić", "Brozović", "Gvardiol", "Kovačić", "Pašalić", "Budimir", "Ivanušec", "Sosa", "Kramarić",
+        "Mitrović", "Milinkovic-Savic", "Vlahović", "Gudelj", "Kostić", "Zivković", "Tadić", "Lukić", "Jović", "Ilic",
+        "Lewandowski", "Zieliński", "Szczęsny", "Glik", "Góralski", "Piątek", "Milik", "Puchacz", "Frankowski", "Szymański",
+        "Çalhanoğlu", "Güler", "Aktürkoğlu", "Soyuncu", "Çelik", "Yilmaz", "Tosun", "Kabak", "Karaman", "Mert",
+        "Zinchenko", "Shevchenko", "Mudryk", "Shaparenko", "Zabarnyi", "Malinovskyi", "Stepanenko", "Dovbyk", "Yaremchuk", "Lunin",
+        "Xhaka", "Shaqiri", "Rodriguez", "Embolo", "Schar", "Zakaria", "Vargas", "Sow", "Omlin", "Fassnacht",
+        "Wirtz", "Musiala", "Havertz", "Rüdiger", "Kimmich", "Neuer", "Müller", "Gnabry", "Goretzka", "Kroos"
+    ]
+},
+// EUROPE SUD (Italie)
+EUROPE_S: {
+    first: [
+        "Gianluigi", "Alessandro", "Nicolò", "Sandro", "Federico", "Lorenzo", "Marco", "Manuel", "Emerson", "Giacomo",
+        "Ciro", "Matteo", "Bryan", "Davide", "Jorginho", "Gianluca", "Roberto", "Riccardo", "Giorgino", "Romagnoli",
+        "Lautaro", "Federico", "Nicolo", "Stefano", "Mattia", "Fabio", "Andrea", "Leonardo", "Daniele", "Dario"
+    ],
+    last: [
+        "Donnarumma", "Bastoni", "Barella", "Tonali", "Chiesa", "Jorginho", "Verratti", "Bonucci", "Chiellini", "Immobile",
+        "Scamacca", "Pellegrini", "Frattesi", "Raspadori", "Dimarco", "Gatti", "Cambiaso", "Ruggeri", "Cristante", "Locatelli",
+        "Mancini", "Bove", "Zaniolo", "Kean", "Belotti", "Berardi", "El Shaarawy", "Politano", "Grifo", "Ricci"
+    ]
+},
+// AMÉRIQUE DU SUD
+AMERICAS_S: {
+    first: [
+        "Lionel", "Ángel", "Rodrigo", "Paulo", "Leandro", "Julián", "Alexis", "Lautaro", "Joaquín", "Germán",
+        "Neymar", "Vinícius", "Gabriel", "Rodrygo", "Lucas", "Endrick", "Raphinha", "Fred", "Richarlison", "Casemiro",
+        "Luis", "Carlos", "Edinson", "Giorgian", "Federico", "Sebastián", "José", "Diego", "Luca", "Emmanuel",
+        "Robert", "Radamel", "Luis", "James", "Dávinson", "Juan", "Yerry", "Camilo", "Miguel", "Jhon",
+        "André", "Enner", "Moisés", "Ángelo", "Piero", "José", "Christian", "Giovanni", "Jean", "Renato"
+    ],
+    last: [
+        "Messi", "Di María", "De Paul", "Dybala", "Paredes", "Álvarez", "Sánchez", "Martínez", "Otamendi", "Acuña",
+        "Neymar", "Vinícius Jr", "Jesus", "Rodrygo", "Paquetá", "Endrick", "Raphinha", "Militão", "Marquinhos", "Casemiro",
+        "Suárez", "De Arrascaeta", "Torreira", "Bentancur", "Valverde", "Nández", "Pellistri", "Olivera", "Araújo", "Ugarte",
+        "Falcao", "James", "Sánchez", "Moreno", "Díaz", "Cuadrado", "Zapata", "Arias", "Borre", "Córdoba",
+        "Valencia", "Plata", "Caicedo", "Franco", "Preciado", "Estupiñan", "Ibarra", "Minda", "Arboleda", "Cortez"
+    ]
+},
+// AMÉRIQUE DU NORD & CENTRALE
+AMERICAS_N: {
+    first: [
+        "Christian", "Tyler", "Weston", "Gio", "Josh", "Brenden", "Ricardo", "Sergiño", "DeAndre", "Zack",
+        "Jonathan", "Gerrit", "Caden", "Jordan", "Kevin", "Folarin", "Paxten", "Joe", "Mark", "Cameron",
+        "Alphonso", "Tajon", "Jonathan", "Cyle", "Lucas", "Stephen", "Sam", "Liam", "Ali", "Derek",
+        "Hirving", "Guillermo", "Edson", "Raúl", "Orbelín", "Diego", "Henry", "Kevin", "Roberto", "Jesús",
+        "Bryan", "Emilio", "Alexander", "Joseph", "Antony", "José", "Oscar", "Celso", "Francisco", "Joel"
+    ],
+    last: [
+        "Pulisic", "Adams", "McKennie", "Reyna", "Sargent", "Aaronson", "Pepi", "Dest", "Yedlin", "Steffen",
+        "Weah", "Turner", "Clark", "Ferreira", "Busio", "Balogun", "Erzulie", "Kelly", "Reynolds", "Long",
+        "Davies", "Buchanan", "David", "Larin", "Cavallini", "Vitoria", "Johnston", "Eustáquio", "Henry", "Owusu",
+        "Lozano", "Ochoa", "Jiménez", "Álvarez", "Pineda", "Moreno", "Antuna", "Guardado", "Herrera", "Araujo",
+        "Ruiz", "Flores", "Cummings", "Martínez", "Buitrago", "Mora", "Venegas", "Borges", "Salas", "Tejeda"
+    ]
+},
+// ASIE
+ASIA: {
+    first: [
+        "Mehdi", "Sardar", "Ali", "Ramin", "Karim", "Saman", "Allahyar", "Amir", "Milad", "Saeid",
+        "Heung-min", "In-beom", "Hwang", "Kim", "Lee", "Park", "Jung", "Cho", "Seung", "Woo",
+        "Takumi", "Wataru", "Daichi", "Kaoru", "Junya", "Yuya", "Ritsu", "Hidemasa", "Maya", "Daizen",
+        "Salem", "Mohammad", "Nawaf", "Firas", "Sami", "Abdullah", "Ali", "Nassir", "Yasser", "Haitham",
+        "Ali", "Ahmed", "Hussein", "Youssef", "Amjad", "Basim", "Dhurgam", "Noor", "Salam", "Hayder"
+    ],
+    last: [
+        "Taremi", "Azmoun", "Hajsafi", "Pouraliganji", "Karimi", "Ghoddos", "Ansarifard", "Rezaeian", "Noorafkan", "Hosseini",
+        "Son", "Lee Jae-sung", "Hwang Hee-chan", "Kim Min-jae", "Jung Woo-young", "Cho Gue-sung", "Kim Young-gwon", "Na Sang-ho", "Kwon Chang-hoon", "Kim Tae-hwan",
+        "Minamino", "Endo", "Ito", "Mitoma", "Ito", "Furuhashi", "Kamada", "Morita", "Yoshida", "Maeda",
+        "Al-Dawsari", "Al-Shahrani", "Al-Malki", "Al-Burayk", "Al-Faraj", "Al-Ghannam", "Al-Nemer", "Al-Hamdan", "Al-Bulayhi", "Kanno",
+        "Ali", "Jabbar", "Hassan", "Kareem", "Saeed", "Shaker", "Jassim", "Hamid", "Salam", "Mahdi"
+    ]
+},
+// OCÉANIE
+OCEANIA: {
+    first: [
+        "Mat", "Aaron", "Ajdin", "Jackson", "Mitchell", "Jamie", "Nathaniel", "Thomas", "Denis", "Mathew",
+        "Chris", "Ryan", "Tim", "Liberato", "Liam", "Louis", "Marco", "Alex", "Noah", "Oliver"
+    ],
+    last: [
+        "Ryan", "Leckie", "Hrustic", "Irvine", "Degenek", "Macpherson", "Atkinson", "Deng", "Genreau", "Bos",
+        "Wood", "Thomas", "Payne", "Cacace", "McGlynn", "Woud", "Surman", "Dekker", "Singh", "Lewis"
+    ]
 }
-};
 
    const NATIONS_DB = [
-        // GROUPE A
-        {
-            n: 'Côte d\'Ivoire', code: 'CIV', ovr: 85, style: 'Offensif', star: 'F. Kessié', starPos: 'MID', region: 'WEST_FRANCO',
-            history: [1992, 2015, 2023],
-            stadiums: ['Stade Alassane Ouattara', 'Stade Félix Houphouët-Boigny', 'Stade de la Paix (Bouaké)', 'Stade Charles Konan Banny']
-        },
-        {
-            n: 'Nigeria', code: 'NGA', ovr: 84, style: 'Vertical', star: 'V. Osimhen', starPos: 'FWD', region: 'WEST_ANGLO',
-            history: [1980, 1994, 2013],
-            stadiums: ['Godswill Akpabio Stadium', 'Moshood Abiola National Stadium', 'Teslim Balogun Stadium', 'Adokiye Amiesimaka Stadium']
-        },
-        {
-            n: 'Guinée Eq.', code: 'GNQ', ovr: 75, style: 'Explosivité', star: 'E. Nsue', starPos: 'FWD', region: 'HISP',
-            history: [],
-            stadiums: ['Estadio de Malabo', 'Estadio de Bata', 'Estadio de Mongomo', 'Estadio de Ebebiyín']
-        },
-        {
-            n: 'Guinée-Bissau', code: 'GNB', ovr: 74, style: 'Vitesse', star: 'Mama Balde', starPos: 'FWD', region: 'LUSO',
-            history: [],
-            stadiums: ['Estádio 24 de Setembro', 'Estádio Lino Correia', 'Estádio da Rocha', 'Complexo Desportivo de Bissau']
-        },
+        // ======= GROUPE A (MetLife Stadium, New York) =======
+        { n: 'USA', code: 'USA', ovr: 82, style: 'Pressing', star: 'C. Pulisic', starPos: 'FWD', region: 'AMERICAS_N',
+          history: [1994], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'AT&T Stadium (Dallas)', 'Levi\'s Stadium (San Francisco)'] },
+        { n: 'Uruguay', code: 'URU', ovr: 81, style: 'Bloc Bas', star: 'F. Valverde', starPos: 'MID', region: 'AMERICAS_S',
+          history: [1930, 1950], stadiums: ['MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Arrowhead Stadium (Kansas City)', 'Gillette Stadium (Boston)'] },
+        { n: 'Panama', code: 'PAN', ovr: 73, style: 'Défensif', star: 'A. Murillo', starPos: 'DEF', region: 'AMERICAS_N',
+          history: [], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)'] },
+        { n: 'Bolivie', code: 'BOL', ovr: 70, style: 'Collectif', star: 'M. Justiniano', starPos: 'MID', region: 'AMERICAS_S',
+          history: [], stadiums: ['MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Q2 Stadium (Austin)'] },
 
-        // GROUPE B
-        {
-            n: 'Égypte', code: 'EGY', ovr: 84, style: 'Contre', star: 'M. Salah', starPos: 'FWD', region: 'NORTH',
-            history: [1957, 1959, 1986, 1998, 2006, 2008, 2010],
-            stadiums: ['Cairo International Stadium', 'Borg El Arab Stadium', '30 June Stadium', 'Al Salam Stadium']
-        },
-        {
-            n: 'Ghana', code: 'GHA', ovr: 78, style: 'Impact', star: 'M. Kudus', starPos: 'MID', region: 'WEST_ANGLO',
-            history: [1963, 1965, 1978, 1982],
-            stadiums: ['Baba Yara Sports Stadium', 'Accra Sports Stadium', 'Cape Coast Sports Stadium', 'Tamale Sports Stadium']
-        },
-        {
-            n: 'Cap-Vert', code: 'CPV', ovr: 76, style: 'Transition', star: 'R. Mendes', starPos: 'FWD', region: 'LUSO',
-            history: [],
-            stadiums: ['Estádio Nacional de Cabo Verde', 'Estádio da Várzea', 'Estádio Adérito Sena', 'Estádio Marcelo Leitão']
-        },
-        {
-            n: 'Mozambique', code: 'MOZ', ovr: 72, style: 'Collectif', star: 'Reinildo', starPos: 'DEF', region: 'LUSO',
-            history: [],
-            stadiums: ['Estádio Nacional do Zimpeto', 'Estádio da Machava', 'Estádio do Costa do Sol', 'Campo do Ferroviário']
-        },
+        // ======= GROUPE B (Azteca, Mexico) =======
+        { n: 'Argentine', code: 'ARG', ovr: 94, style: 'Tiki-Taka', star: 'L. Messi', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [1978, 1986], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+        { n: 'Chili', code: 'CHI', ovr: 78, style: 'Pressing', star: 'A. Sanchez', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+        { n: 'Pérou', code: 'PER', ovr: 76, style: 'Technique', star: 'G. Cueva', starPos: 'MID', region: 'AMERICAS_S',
+          history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+        { n: 'Australie', code: 'AUS', ovr: 75, style: 'Vertical', star: 'M. Leckie', starPos: 'FWD', region: 'OCEANIA',
+          history: [], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'AT&T Stadium (Dallas)'] },
 
-        // GROUPE C
-        {
-            n: 'Sénégal', code: 'SEN', ovr: 86, style: 'Impact', star: 'S. Mané', starPos: 'FWD', region: 'WEST_FRANCO',
-            history: [2021],
-            stadiums: ['Stade Abdoulaye Wade', 'Stade Léopold Sédar Senghor', 'Stade Lat-Dior', 'Stade Aline Sitoe Diatta']
-        },
-        {
-            n: 'Cameroun', code: 'CMR', ovr: 82, style: 'Puissance', star: 'V. Aboubakar', starPos: 'FWD', region: 'CENTRAL',
-            history: [1984, 1988, 2000, 2002, 2017],
-            stadiums: ['Stade d\'Olembé', 'Stade de Japoma', 'Stade Ahmadou Ahidjo', 'Stade Roumdé Adjia']
-        },
-        {
-            n: 'Guinée', code: 'GUI', ovr: 77, style: 'Créativité', star: 'S. Guirassy', starPos: 'FWD', region: 'WEST_FRANCO',
-            history: [],
-            stadiums: ['Stade Général Lansana Conté', 'Stade du 28 Septembre', 'Stade de Nongo', 'Stade de Kankan']
-        },
-        {
-            n: 'Gambie', code: 'GAM', ovr: 74, style: 'Défensif', star: 'M. Barrow', starPos: 'FWD', region: 'WEST_ANGLO',
-            history: [],
-            stadiums: ['Independence Stadium', 'Box Bar Mini Stadium', 'Serrekunda East', 'Brikama Box Bar']
-        },
+        // ======= GROUPE C (BC Place, Vancouver) =======
+        { n: 'France', code: 'FRA', ovr: 93, style: 'Contre', star: 'K. Mbappé', starPos: 'FWD', region: 'EUROPE_W',
+          history: [1998, 2018], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+        { n: 'Mexique', code: 'MEX', ovr: 80, style: 'Technique', star: 'H. Lozano', starPos: 'FWD', region: 'AMERICAS_N',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+        { n: 'Équateur', code: 'ECU', ovr: 77, style: 'Impact', star: 'E. Valencia', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+        { n: 'Arabie Saoudite', code: 'KSA', ovr: 74, style: 'Bloc Bas', star: 'S. Al-Dawsari', starPos: 'FWD', region: 'ASIA',
+          history: [], stadiums: ['MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
 
-        // GROUPE D
-        {
-            n: 'Algérie', code: 'ALG', ovr: 83, style: 'Technique', star: 'R. Mahrez', starPos: 'FWD', region: 'NORTH',
-            history: [1990, 2019],
-            stadiums: ['Stade Nelson Mandela', 'Stade du 5 Juillet', 'Stade Miloud Hadefi', 'Stade du 19 Mai 1956']
-        },
-        {
-            n: 'Burkina Faso', code: 'BFA', ovr: 79, style: 'Vitesse', star: 'E. Tapsoba', starPos: 'DEF', region: 'WEST_FRANCO',
-            history: [],
-            stadiums: ['Stade du 4-Août', 'Stade Municipal de Ouagadougou', 'Stade Sangoulé Lamizana', 'Stade Wobi']
-        },
-        {
-            n: 'Mauritanie', code: 'MTN', ovr: 73, style: 'Lutte', star: 'A. Koita', starPos: 'FWD', region: 'NORTH',
-            history: [],
-            stadiums: ['Stade Cheikha Ould Boïdiya', 'Stade Olympique de Nouakchott', 'Stade de Nouadhibou', 'Stade de Zouérate']
-        },
-        {
-            n: 'Angola', code: 'ANG', ovr: 76, style: 'Bloc Bas', star: 'G. Dala', starPos: 'FWD', region: 'LUSO',
-            history: [],
-            stadiums: ['Estádio 11 de Novembro', 'Estádio Nacional de Ombaka', 'Estádio Nacional da Tundavala', 'Estádio Nacional do Chiazi']
-        },
+        // ======= GROUPE D (AT&T Stadium, Dallas) =======
+        { n: 'Brésil', code: 'BRA', ovr: 92, style: 'Tiki-Taka', star: 'V. Jr', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [1958, 1962, 1970, 1994, 2002], stadiums: ['AT&T Stadium (Dallas)', 'SoFi Stadium (Los Angeles)', 'Estadio Azteca (Mexico)', 'NRG Stadium (Houston)'] },
+        { n: 'Japon', code: 'JPN', ovr: 79, style: 'Pressing', star: 'D. Ito', starPos: 'FWD', region: 'ASIA',
+          history: [], stadiums: ['AT&T Stadium (Dallas)', 'SoFi Stadium (Los Angeles)', 'Estadio Azteca (Mexico)', 'NRG Stadium (Houston)'] },
+        { n: 'Colombie', code: 'COL', ovr: 80, style: 'Offensif', star: 'L. Diaz', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [], stadiums: ['AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Allemagne', code: 'GER', ovr: 87, style: 'Vertical', star: 'J. Wirtz', starPos: 'MID', region: 'EUROPE_C',
+          history: [1954, 1974, 1990, 2014], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'AT&T Stadium (Dallas)', 'Levi\'s Stadium (San Francisco)'] },
 
-        // GROUPE E
-        {
-            n: 'Tunisie', code: 'TUN', ovr: 81, style: 'Bloc Bas', star: 'Y. Msakni', starPos: 'FWD', region: 'NORTH',
-            history: [2004],
-            stadiums: ['Stade Olympique de Radès', 'Stade Mustapha Ben Jannet', 'Stade Taïeb Mhiri', 'Stade Olympique de Sousse']
-        },
-        {
-            n: 'Mali', code: 'MLI', ovr: 81, style: 'Pressing', star: 'Y. Bissouma', starPos: 'MID', region: 'WEST_FRANCO',
-            history: [],
-            stadiums: ['Stade du 26 Mars', 'Stade Modibo Keïta', 'Stade Babemba Traoré', 'Stade Amari Daou']
-        },
-        {
-            n: 'Afrique du Sud', code: 'RSA', ovr: 78, style: 'Collectif', star: 'P. Tau', starPos: 'FWD', region: 'SOUTH_EAST',
-            history: [1996],
-            stadiums: ['FNB Stadium (Soccer City)', 'Moses Mabhida Stadium', 'Cape Town Stadium', 'Nelson Mandela Bay Stadium']
-        },
-        {
-            n: 'Namibie', code: 'NAM', ovr: 71, style: 'Solidité', star: 'P. Shalulile', starPos: 'FWD', region: 'SOUTH_EAST',
-            history: [],
-            stadiums: ['Sam Nujoma Stadium', 'Independence Stadium', 'Swakopmund FC Stadium', 'Kuisebmond Stadium']
-        },
+        // ======= GROUPE E (Hard Rock Stadium, Miami) =======
+        { n: 'Espagne', code: 'ESP', ovr: 91, style: 'Tiki-Taka', star: 'P. Pedri', starPos: 'MID', region: 'EUROPE_W',
+          history: [2010], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Q2 Stadium (Austin)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Sénégal', code: 'SEN', ovr: 83, style: 'Impact', star: 'S. Mané', starPos: 'FWD', region: 'WEST_FRANCO',
+          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] },
+        { n: 'Venezuela', code: 'VEN', ovr: 74, style: 'Contre', star: 'Y. Soteldo', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Nouvelle-Zélande', code: 'NZL', ovr: 71, style: 'Collectif', star: 'C. Wood', starPos: 'FWD', region: 'OCEANIA',
+          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)'] },
 
-        // GROUPE F
-        {
-            n: 'Maroc', code: 'MAR', ovr: 87, style: 'Tiki-Taka', star: 'A. Hakimi', starPos: 'DEF', region: 'NORTH',
-            history: [1976],
-            stadiums: ['Stade Mohammed V', 'Complexe Moulay Abdellah', 'Grand Stade de Tanger', 'Grand Stade de Marrakech']
-        },
-        {
-            n: 'RD Congo', code: 'RDC', ovr: 79, style: 'Dribbles', star: 'C. Mbemba', starPos: 'DEF', region: 'CENTRAL',
-            history: [1968, 1974],
-            stadiums: ['Stade des Martyrs', 'Stade Tata Raphaël', 'Stade TP Mazembe', 'Stade Kibassa Maliba']
-        },
-        {
-            n: 'Zambie', code: 'ZAM', ovr: 73, style: 'Vitesse', star: 'P. Daka', starPos: 'FWD', region: 'SOUTH_EAST',
-            history: [2012],
-            stadiums: ['National Heroes Stadium', 'Levy Mwanawasa Stadium', 'Nkoloma Stadium', 'Sunset Stadium']
-        },
-        {
-            n: 'Tanzanie', code: 'TAN', ovr: 71, style: 'Courage', star: 'M. Samatta', starPos: 'FWD', region: 'SOUTH_EAST',
-            history: [],
-            stadiums: ['Benjamin Mkapa National Stadium', 'Uhuru Stadium', 'CCM Kirumba Stadium', 'Azam Complex Stadium']
-        }
+        // ======= GROUPE F (SoFi Stadium, Los Angeles) =======
+        { n: 'Portugal', code: 'POR', ovr: 88, style: 'Offensif', star: 'C. Ronaldo', starPos: 'FWD', region: 'EUROPE_W',
+          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'AT&T Stadium (Dallas)'] },
+        { n: 'Maroc', code: 'MAR', ovr: 85, style: 'Bloc Bas', star: 'A. Hakimi', starPos: 'DEF', region: 'NORTH',
+          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)'] },
+        { n: 'Croatie', code: 'CRO', ovr: 82, style: 'Technique', star: 'L. Modrić', starPos: 'MID', region: 'EUROPE_C',
+          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'MetLife Stadium (New York)'] },
+        { n: 'Côte d\'Ivoire', code: 'CIV', ovr: 82, style: 'Offensif', star: 'S. Kessié', starPos: 'MID', region: 'WEST_FRANCO',
+          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Hard Rock Stadium (Miami)'] },
+
+        // ======= GROUPE G (Estadio BBVA, Monterrey) =======
+        { n: 'Angleterre', code: 'ENG', ovr: 89, style: 'Vertical', star: 'J. Bellingham', starPos: 'MID', region: 'EUROPE_W',
+          history: [1966], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Nigeria', code: 'NGA', ovr: 81, style: 'Explosivité', star: 'V. Osimhen', starPos: 'FWD', region: 'WEST_ANGLO',
+          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+        { n: 'Paraguay', code: 'PAR', ovr: 75, style: 'Défensif', star: 'R. Sanabria', starPos: 'FWD', region: 'AMERICAS_S',
+          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
+        { n: 'Iran', code: 'IRN', ovr: 76, style: 'Bloc Bas', star: 'M. Taremi', starPos: 'FWD', region: 'ASIA',
+          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+
+        // ======= GROUPE H (Estadio Akron, Guadalajara) =======
+        { n: 'Pays-Bas', code: 'NED', ovr: 87, style: 'Offensif', star: 'V. Dijk', starPos: 'DEF', region: 'EUROPE_W',
+          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
+        { n: 'Algérie', code: 'ALG', ovr: 81, style: 'Technique', star: 'R. Mahrez', starPos: 'FWD', region: 'NORTH',
+          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+        { n: 'Canada', code: 'CAN', ovr: 79, style: 'Pressing', star: 'A. Davies', starPos: 'DEF', region: 'AMERICAS_N',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+        { n: 'Corée du Sud', code: 'KOR', ovr: 77, style: 'Pressing', star: 'H. Son', starPos: 'FWD', region: 'ASIA',
+          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
+
+        // ======= GROUPE I (BC Place, Vancouver) =======
+        { n: 'Italie', code: 'ITA', ovr: 86, style: 'Bloc Bas', star: 'G. Donnarumma', starPos: 'GK', region: 'EUROPE_S',
+          history: [1934, 1938, 1982, 2006], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+        { n: 'Égypte', code: 'EGY', ovr: 80, style: 'Contre', star: 'M. Salah', starPos: 'FWD', region: 'NORTH',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
+        { n: 'Costa Rica', code: 'CRC', ovr: 75, style: 'Défensif', star: 'K. Navas', starPos: 'GK', region: 'AMERICAS_N',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
+        { n: 'Irak', code: 'IRQ', ovr: 72, style: 'Collectif', star: 'A. Ali', starPos: 'MID', region: 'ASIA',
+          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+
+        // ======= GROUPE J (Gillette Stadium, Boston) =======
+        { n: 'Allemagne', code: 'GER2', ovr: 87, style: 'Vertical', star: 'J. Wirtz', starPos: 'MID', region: 'EUROPE_C',
+          history: [1954, 1974, 1990, 2014], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)'] },
+        // Note: GER appears in group D; group J placeholder:
+        { n: 'Belgique', code: 'BEL', ovr: 84, style: 'Offensif', star: 'R. Lukaku', starPos: 'FWD', region: 'EUROPE_W',
+          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Ghana', code: 'GHA', ovr: 76, style: 'Impact', star: 'M. Kudus', starPos: 'MID', region: 'WEST_ANGLO',
+          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'Hard Rock Stadium (Miami)', 'Q2 Stadium (Austin)'] },
+        { n: 'Honduras', code: 'HON', ovr: 72, style: 'Lutte', star: 'O. Bonilla', starPos: 'MID', region: 'AMERICAS_N',
+          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'NRG Stadium (Houston)', 'AT&T Stadium (Dallas)'] },
+
+        // ======= GROUPE K (Arrowhead Stadium, Kansas City) =======
+        { n: 'Suisse', code: 'SUI', ovr: 82, style: 'Collectif', star: 'G. Xhaka', starPos: 'MID', region: 'EUROPE_C',
+          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
+        { n: 'Cameroun', code: 'CMR', ovr: 79, style: 'Puissance', star: 'V. Aboubakar', starPos: 'FWD', region: 'CENTRAL',
+          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'NRG Stadium (Houston)', 'Hard Rock Stadium (Miami)'] },
+        { n: 'Serbie', code: 'SRB', ovr: 79, style: 'Technique', star: 'A. Mitrović', starPos: 'FWD', region: 'EUROPE_C',
+          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+        { n: 'Maroc 2', code: 'MAR2', ovr: 72, style: 'Défensif', star: 'S. Amallah', starPos: 'MID', region: 'NORTH',
+          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)'] },
+
+        // ======= GROUPE L (Lincoln Financial Field, Philadelphia) =======
+        { n: 'Pologne', code: 'POL', ovr: 80, style: 'Vertical', star: 'R. Lewandowski', starPos: 'FWD', region: 'EUROPE_C',
+          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] },
+        { n: 'Turquie', code: 'TUR', ovr: 80, style: 'Impact', star: 'H. Çalhanoğlu', starPos: 'MID', region: 'EUROPE_C',
+          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+        { n: 'Mexique 2', code: 'MEX2', ovr: 75, style: 'Technique', star: 'E. Alvarez', starPos: 'MID', region: 'AMERICAS_N',
+          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
+        { n: 'Ukraine', code: 'UKR', ovr: 78, style: 'Contre', star: 'O. Zinchenko', starPos: 'DEF', region: 'EUROPE_C',
+          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] }
     ];
     // --- NOUVEAU : SYSTÈME DE PROFILS DE JEU ---
 const PLAYER_ROLES_DB = {
@@ -2740,10 +2847,10 @@ const TUTORIAL_STEPS = [
         <div id="save-menu-modal" class="fixed inset-0 z-[9999] bg-slate-950 flex flex-col items-center justify-center p-4 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]">
             <div class="text-center mb-6">
                 <div class="w-16 h-16 mx-auto bg-gradient-to-br from-orange-500 to-orange-700 rounded-2xl flex items-center justify-center border-2 border-slate-800 shadow-xl mb-3 rotate-3">
-                    <span class="font-teko text-3xl text-white italic font-bold">CIV</span>
+                    <span class="font-teko text-3xl text-white italic font-bold">WEM</span>
                 </div>
                 <h1 class="font-teko text-4xl text-white uppercase italic leading-none mb-1">Gestion de Carrière</h1>
-                <p class="text-[10px] text-slate-400 uppercase tracking-[0.2em]">Sélectionnez un profil</p>
+                <p class="text-[10px] text-slate-400 uppercase tracking-[0.2em]">FIFA World Cup 2026</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3 w-full max-w-4xl">
@@ -2903,30 +3010,36 @@ return { stats: s, roleName: specificRole };
                 std[key].starAge = 25 + Math.floor(Math.random() * 8);
             });
 
-            // --- CHOIX DU PAYS HÔTE INITIAL (Côte d'Ivoire par défaut ou aléatoire) ---
-            const initialHost = NATIONS_DB.find(n => n.code === 'CIV') || NATIONS_DB[0];
+            // --- PAYS HÔTE INITIAL : USA (FIFA World Cup 2026) ---
+            const initialHost = NATIONS_DB.find(n => n.code === 'USA') || NATIONS_DB[0];
+            const wemStadiums = [
+                'MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)',
+                'AT&T Stadium (Dallas)', 'Estadio Azteca (Mexico)',
+                'BC Place (Vancouver)', 'Hard Rock Stadium (Miami)',
+                'Arrowhead Stadium (Kansas City)', 'Gillette Stadium (Boston)'
+            ];
 
             return {
                 managerName: null,
                 userTeamCode: null,
                 userTeamName: null,
 
-                // --- NOUVEAU : DONNÉES PAYS HÔTE ---
-                hostCountry: initialHost.n,
-                hostStadiums: initialHost.stadiums, // On charge la liste des 4 stades
+                // --- PAYS HÔTE FIFA 2026 ---
+                hostCountry: 'USA / Canada / Mexique',
+                hostStadiums: wemStadiums,
                 // -----------------------------------
 
                 // --- MONDE VIVANT (Base de données copiée) ---
                 worldPlayers: JSON.parse(JSON.stringify(REAL_SQUADS_DB)),
                 // ---------------------------------------------
 
-                year: 2026, budget: 15.0, teamXP: 0, pastWinners: [],
+                year: 2026, budget: 20.0, teamXP: 0, pastWinners: [],
                 formation: '4-3-3',
                 players: [], // Sera rempli par selectTeam()
                 scoutPool: [], matchIndex: 0, standings: std,
                 groups: g, trophies: 0, stage: 'groups',
                 viewingGroup: 'A',
-                goalScorers: [],assisters: [], playerRatings: [],
+                goalScorers: [], assisters: [], playerRatings: [],
                 seasonsPlayed: 0, globalResults: [], knockout: {},
 
                 instructions: {
@@ -2936,7 +3049,7 @@ return { stats: s, roleName: specificRole };
                 },
                 roles: { captain: null, penalty: null, freekick: null, corner: null },
                 rareScoutUsed: false,
-                news: [{id: Date.now(), text: "Bienvenue. Sélectionnez votre nation pour commencer."}],
+                news: [{id: Date.now(), text: "Bienvenue à la FIFA World Cup 2026 ! Sélectionnez votre nation pour commencer."}],
 
                 infra: {
                     stadium: { level: 1, cost: 10, bonus: 0.5 },
@@ -3051,7 +3164,7 @@ return { stats: s, roleName: specificRole };
         }
 
         createGroups(ns) {
-            const g = { 'A': [], 'B': [], 'C': [], 'D': [], 'E': [], 'F': [] };
+            const g = { 'A': [], 'B': [], 'C': [], 'D': [], 'E': [], 'F': [], 'G': [], 'H': [], 'I': [], 'J': [], 'K': [], 'L': [] };
             const keys = Object.keys(g);
             ns.forEach((n, i) => { const k = keys[Math.floor(i / 4)]; if (k) g[k].push(n); });
             return g;
@@ -4792,7 +4905,7 @@ if (this.state.stage === 'finale' && isWin) {
             </div>
 
             <p class="text-slate-400 text-xs uppercase tracking-[0.4em] mb-10 font-bold">
-                Le toit de l'Afrique est à vous
+                Le toit du monde est à vous
             </p>
 
             <button onclick="document.getElementById('victory-screen').remove(); app.startNextSeason()"
@@ -5241,7 +5354,7 @@ registerAssist(name, team) {
 
         let directQualifiers = []; // Pour les 1er et 2ème
         let thirdPlaceTeams = [];  // Pour les 3ème
-        const groups = ['A', 'B', 'C', 'D', 'E', 'F'];
+        const groups = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L'];
 
         // 1. On parcourt chaque groupe pour prendre les vrais 1ers et 2èmes
         groups.forEach(grpLetter => {
@@ -5264,7 +5377,7 @@ registerAssist(name, team) {
             if (groupTeams[2]) thirdPlaceTeams.push(groupTeams[2]);
         });
 
-        // 2. On trie tous les 3èmes de tous les groupes pour garder les 4 meilleurs
+        // 2. FIFA 2026 : 12 groupes x top 2 = 24 + 8 meilleurs 3èmes = 32 qualifiés
         thirdPlaceTeams.sort((a, b) => {
             const sA = this.state.standings[a.n];
             const sB = this.state.standings[b.n];
@@ -5272,24 +5385,23 @@ registerAssist(name, team) {
             return (sB.pts - sA.pts) || ((sB.gf - sB.ga) - (sA.gf - sA.ga)) || (sB.gf - sA.gf);
         });
 
-        // On prend les 4 meilleurs troisièmes
-        const bestThirds = thirdPlaceTeams.slice(0, 4);
+        // On prend les 8 meilleurs troisièmes (FIFA 2026 format)
+        const bestThirds = thirdPlaceTeams.slice(0, 8);
 
         // 3. On fusionne tout le monde
         // On filtre pour être sûr qu'il n'y a pas d'équipe vide (undefined) ou l'équipe du joueur (sera gérée après)
         this.state.tournamentSurvivors = [...directQualifiers, ...bestThirds]
             .filter(t => t && t.n !== undefined);
 
-        // 4. Si après tout ça on a moins de 16 équipes (ex: joueur éliminé non compté), on complète
-        // Cela évite le bug des "équipes invisibles" s'il manque du monde
-        while (this.state.tournamentSurvivors.length < 16) {
-            // On cherche une équipe éliminée "pas trop mauvaise" pour boucher le trou (ex: le 5e meilleur troisième)
+        // 4. Si après tout ça on a moins de 32 équipes (ex: joueur éliminé non compté), on complète
+        while (this.state.tournamentSurvivors.length < 32) {
+            // On cherche une équipe éliminée "pas trop mauvaise" pour boucher le trou (ex: le 9e meilleur troisième)
             const filler = NATIONS_DB.find(n => !this.state.tournamentSurvivors.includes(n) && n.n !== this.state.userTeamName);
             if (filler) this.state.tournamentSurvivors.push(filler);
             else break; // Plus d'équipe dispo
         }
 
-        console.log("Qualifiés 8èmes (Officiel) :", this.state.tournamentSurvivors.map(t => t.n));
+        console.log("Qualifiés 8èmes FIFA 2026 :", this.state.tournamentSurvivors.map(t => t.n));
     }
 
     // --- LOGIQUE DE PROGRESSION ---
@@ -5579,7 +5691,7 @@ simulateTournamentRound() {
 
     // 4. MESSAGE ET TRANSITION
     setTimeout(() => {
-        alert(`FIN DE LA SAISON.\n\nLe tournoi a continué sans vous...\n🏆 VAINQUEUR : ${winner.n}\n\nPréparez-vous pour la prochaine CAN !`);
+        alert(`FIN DE LA SAISON.\n\nLa Coupe du Monde a continué sans vous...\n🏆 VAINQUEUR MONDIAL : ${winner.n}\n\nPréparez-vous pour la prochaine FIFA World Cup !`);
 
         // IMPORTANT : On lance la nouvelle saison au lieu de recharger la page
         this.startNextSeason();
@@ -5726,7 +5838,7 @@ triggerVictoryCelebration() {
             color: "text-yellow-400",
             border: "border-yellow-500/50",
             bg: "bg-gradient-to-r from-yellow-900/40 to-transparent",
-            text: "Au nom de la Nation, merci. Vous avez élevé notre drapeau au sommet de l'Afrique. Vous êtes des héros nationaux."
+            text: "Au nom de la Nation, merci. Vous avez élevé notre drapeau au sommet du monde. Vous êtes des légendes mondiales."
         },
         {
             from: "Le Vestiaire",
@@ -5735,16 +5847,16 @@ triggerVictoryCelebration() {
             color: "text-white",
             border: "border-white/20",
             bg: "bg-gradient-to-r from-slate-800/60 to-transparent",
-            text: "Coach, on l'a fait ensemble ! Personne ne croyait en nous au début de la compétition. Ce trophée est pour vous."
+            text: "Coach, on a gagné la Coupe du Monde ! Personne ne croyait en nous au début. Ce trophée est pour vous et pour tout notre peuple."
         },
         {
-            from: "La Fédération",
-            role: "Directeur Technique",
+            from: "La FIFA",
+            role: "Secrétaire Général",
             icon: SVGS.briefcase,
             color: "text-blue-400",
             border: "border-blue-500/30",
             bg: "bg-gradient-to-r from-blue-900/40 to-transparent",
-            text: "Un parcours parfait. Le contrat est reconduit avec les honneurs. Le pays célèbre votre génie tactique."
+            text: "Un parcours parfait à la FIFA World Cup 2026. Le contrat est reconduit avec les honneurs. L'histoire retiendra votre nom."
         }
     ];
 
@@ -5791,7 +5903,7 @@ triggerVictoryCelebration() {
 
                 <div class="text-center mb-10">
                     <h1 class="font-teko text-7xl text-transparent bg-clip-text bg-gradient-to-b from-white via-slate-200 to-slate-500 uppercase italic leading-[0.8] mb-2 drop-shadow-2xl">
-                        CHAMPIONS<br>D'AFRIQUE
+                        CHAMPIONS<br>DU MONDE
                     </h1>
                     <div class="h-[2px] w-24 bg-gradient-to-r from-transparent via-yellow-500 to-transparent mx-auto mt-4"></div>
                     <p class="text-[10px] text-yellow-500 font-black uppercase tracking-[0.5em] mt-2">Édition Spéciale Élite</p>
@@ -5831,7 +5943,7 @@ if(modal) {
 // --- GESTION CARRIÈRE & OFFRES ---
 openJobOffersModal() {
         const container = document.getElementById('job-cards-container');
-        document.getElementById('mercato-year').innerText = this.state.year + 2;
+        document.getElementById('mercato-year').innerText = this.state.year + 4;
         container.innerHTML = '';
 
         // --- 1. CARTE ACTUELLE (RESTER) ---
@@ -6045,7 +6157,7 @@ startNextSeason() {
 
         this.state.news.unshift({
             id: Date.now() + 9999,
-            text: `${SVGS.globe} OFFICIEL : La CAN ${this.state.year + 2} se déroulera au ${newHost.n} !`
+            text: `${SVGS.globe} OFFICIEL : La FIFA World Cup ${this.state.year + 4} se déroulera accueillie par ${newHost.n} et ses alliés !`
         });
 
         // 2. PAIEMENT SALAIRES
@@ -6062,8 +6174,8 @@ startNextSeason() {
             this.state.news.unshift({id: Date.now(), text: `💰 FINANCES : ${totalSalaries.toFixed(1)}M€ versés au staff technique.`});
         }
 
-        // 3. CHANGEMENT DE SAISON (+2 ANS POUR TOUT LE MONDE)
-        this.state.year += 2;
+        // 3. CHANGEMENT DE SAISON (+4 ANS POUR TOUT LE MONDE - Cycle Coupe du Monde)
+        this.state.year += 4;
         this.state.seasonsPlayed++;
         this.state.matchIndex = 0;
         this.state.stage = 'groups';
@@ -6087,8 +6199,8 @@ startNextSeason() {
                 for (let i = 0; i < squad.length; i++) {
                     let p = squad[i];
 
-                    // A. Vieillissement IA (+2 ANS)
-                    p.age = (p.age || 25) + 2;
+                    // A. Vieillissement IA (+4 ANS - Cycle Coupe du Monde)
+                    p.age = (p.age || 25) + 4;
 
                     // --- DÉBUT DE LA NOUVELLE LOGIQUE DE PROGRESSION IA ---
 
@@ -6192,8 +6304,8 @@ if (p.age <= 26) {
         // 5. ÉVOLUTION DE VOS JOUEURS (USER)
         this.state.players.forEach(p => {
             p.energy = 100;
-            // A. Vieillissement JOUEUR (+2 ANS)
-            p.age += 2;
+        // A. Vieillissement JOUEUR (+4 ANS - Cycle Coupe du Monde)
+            p.age += 4;
             if (!p.stats) p.stats = this.generatePlayerStats(p.pos, p.ovr).stats;
 
             // B. PROGRESSION (Sur 2 ans)
@@ -6244,7 +6356,7 @@ if (p.age <= 26) {
         this.state.globalResults = [];
         this.updateUI();
         this.goToView('inbox');
-        this.toast(`Saison ${this.state.year} lancée !`);
+        this.toast(`FIFA World Cup ${this.state.year} lancée !`);
         this.playSound('stadium');
     }
 
@@ -8594,9 +8706,3 @@ try {
 </body>
 
 </html>
-
-
-
-
-
-
