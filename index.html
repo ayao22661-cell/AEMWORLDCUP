@@ -2031,127 +2031,78 @@ OCEANIA: {
 }; // closes REGIONAL_NAMES
 
    const NATIONS_DB = [
-        // ======= GROUPE A (MetLife Stadium, New York) =======
-        { n: 'USA', code: 'USA', ovr: 82, style: 'Pressing', star: 'C. Pulisic', starPos: 'FWD', region: 'AMERICAS_N',
-          history: [1994], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'AT&T Stadium (Dallas)', 'Levi\'s Stadium (San Francisco)'] },
-        { n: 'Uruguay', code: 'URU', ovr: 81, style: 'Bloc Bas', star: 'F. Valverde', starPos: 'MID', region: 'AMERICAS_S',
-          history: [1930, 1950], stadiums: ['MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Arrowhead Stadium (Kansas City)', 'Gillette Stadium (Boston)'] },
-        { n: 'Panama', code: 'PAN', ovr: 73, style: 'Défensif', star: 'A. Murillo', starPos: 'DEF', region: 'AMERICAS_N',
-          history: [], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)'] },
-        { n: 'Bolivie', code: 'BOL', ovr: 70, style: 'Collectif', star: 'M. Justiniano', starPos: 'MID', region: 'AMERICAS_S',
-          history: [], stadiums: ['MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Q2 Stadium (Austin)'] },
+    // ======= GROUPE A =======
+    { n: 'Mexique', code: 'MEX', ovr: 80, style: 'Technique', star: 'E. Alvarez', starPos: 'MID', region: 'AMERICAS_N', history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'Afrique du Sud', code: 'RSA', ovr: 76, style: 'Vertical', star: 'P. Tau', starPos: 'FWD', region: 'SOUTH', history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'Corée du Sud', code: 'KOR', ovr: 78, style: 'Pressing', star: 'H. Son', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'République Tchèque', code: 'CZE', ovr: 77, style: 'Collectif', star: 'T. Soucek', starPos: 'MID', region: 'EUROPE_C', history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
 
-        // ======= GROUPE B (Azteca, Mexico) =======
-        { n: 'Argentine', code: 'ARG', ovr: 94, style: 'Tiki-Taka', star: 'L. Messi', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [1978, 1986], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
-        { n: 'Chili', code: 'CHI', ovr: 78, style: 'Pressing', star: 'A. Sanchez', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
-        { n: 'Pérou', code: 'PER', ovr: 76, style: 'Technique', star: 'G. Cueva', starPos: 'MID', region: 'AMERICAS_S',
-          history: [], stadiums: ['Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Estadio Ciudad de los Deportes (Mexico)'] },
-        { n: 'Australie', code: 'AUS', ovr: 75, style: 'Vertical', star: 'M. Leckie', starPos: 'FWD', region: 'OCEANIA',
-          history: [], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'AT&T Stadium (Dallas)'] },
+    // ======= GROUPE B =======
+    { n: 'Canada', code: 'CAN', ovr: 79, style: 'Pressing', star: 'A. Davies', starPos: 'DEF', region: 'AMERICAS_N', history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+    { n: 'Bosnie-Herzégovine', code: 'BIH', ovr: 76, style: 'Bloc Bas', star: 'E. Džeko', starPos: 'FWD', region: 'EUROPE_S', history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+    { n: 'Qatar', code: 'QAT', ovr: 74, style: 'Technique', star: 'A. Afif', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
+    { n: 'Suisse', code: 'SUI', ovr: 82, style: 'Collectif', star: 'G. Xhaka', starPos: 'MID', region: 'EUROPE_C', history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
 
-        // ======= GROUPE C (BC Place, Vancouver) =======
-        { n: 'France', code: 'FRA', ovr: 93, style: 'Contre', star: 'K. Mbappé', starPos: 'FWD', region: 'EUROPE_W',
-          history: [1998, 2018], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
-        { n: 'Mexique', code: 'MEX', ovr: 80, style: 'Technique', star: 'H. Lozano', starPos: 'FWD', region: 'AMERICAS_N',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
-        { n: 'Équateur', code: 'ECU', ovr: 77, style: 'Impact', star: 'E. Valencia', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
-        { n: 'Arabie Saoudite', code: 'KSA', ovr: 74, style: 'Bloc Bas', star: 'S. Al-Dawsari', starPos: 'FWD', region: 'ASIA',
-          history: [], stadiums: ['MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
+    // ======= GROUPE C =======
+    { n: 'Brésil', code: 'BRA', ovr: 92, style: 'Tiki-Taka', star: 'V. Jr', starPos: 'FWD', region: 'AMERICAS_S', history: [1958, 1962, 1970, 1994, 2002], stadiums: ['SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)', 'AT&T Stadium (Dallas)'] },
+    { n: 'Maroc', code: 'MAR', ovr: 85, style: 'Bloc Bas', star: 'A. Hakimi', starPos: 'DEF', region: 'NORTH', history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)', 'AT&T Stadium (Dallas)'] },
+    { n: 'Haïti', code: 'HAI', ovr: 71, style: 'Athlétique', star: 'F. Pierrot', starPos: 'FWD', region: 'AMERICAS_N', history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)', 'AT&T Stadium (Dallas)'] },
+    { n: 'Écosse', code: 'SCO', ovr: 78, style: 'Impact', star: 'A. Robertson', starPos: 'DEF', region: 'EUROPE_W', history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Rose Bowl (Los Angeles)', 'AT&T Stadium (Dallas)'] },
 
-        // ======= GROUPE D (AT&T Stadium, Dallas) =======
-        { n: 'Brésil', code: 'BRA', ovr: 92, style: 'Tiki-Taka', star: 'V. Jr', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [1958, 1962, 1970, 1994, 2002], stadiums: ['AT&T Stadium (Dallas)', 'SoFi Stadium (Los Angeles)', 'Estadio Azteca (Mexico)', 'NRG Stadium (Houston)'] },
-        { n: 'Japon', code: 'JPN', ovr: 79, style: 'Pressing', star: 'D. Ito', starPos: 'FWD', region: 'ASIA',
-          history: [], stadiums: ['AT&T Stadium (Dallas)', 'SoFi Stadium (Los Angeles)', 'Estadio Azteca (Mexico)', 'NRG Stadium (Houston)'] },
-        { n: 'Colombie', code: 'COL', ovr: 80, style: 'Offensif', star: 'L. Diaz', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [], stadiums: ['AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Allemagne', code: 'GER', ovr: 87, style: 'Vertical', star: 'J. Wirtz', starPos: 'MID', region: 'EUROPE_C',
-          history: [1954, 1974, 1990, 2014], stadiums: ['MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)', 'AT&T Stadium (Dallas)', 'Levi\'s Stadium (San Francisco)'] },
+    // ======= GROUPE D =======
+    { n: 'USA', code: 'USA', ovr: 82, style: 'Pressing', star: 'C. Pulisic', starPos: 'FWD', region: 'AMERICAS_N', history: [1994], stadiums: ['MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+    { n: 'Paraguay', code: 'PAR', ovr: 75, style: 'Défensif', star: 'M. Almirón', starPos: 'MID', region: 'AMERICAS_S', history: [], stadiums: ['MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+    { n: 'Australie', code: 'AUS', ovr: 75, style: 'Vertical', star: 'M. Ryan', starPos: 'GK', region: 'OCEANIA', history: [], stadiums: ['MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+    { n: 'Turquie', code: 'TUR', ovr: 80, style: 'Impact', star: 'H. Çalhanoğlu', starPos: 'MID', region: 'EUROPE_C', history: [], stadiums: ['MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
 
-        // ======= GROUPE E (Hard Rock Stadium, Miami) =======
-        { n: 'Espagne', code: 'ESP', ovr: 91, style: 'Tiki-Taka', star: 'P. Pedri', starPos: 'MID', region: 'EUROPE_W',
-          history: [2010], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Q2 Stadium (Austin)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Sénégal', code: 'SEN', ovr: 83, style: 'Impact', star: 'S. Mané', starPos: 'FWD', region: 'WEST_FRANCO',
-          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] },
-        { n: 'Venezuela', code: 'VEN', ovr: 74, style: 'Contre', star: 'Y. Soteldo', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Nouvelle-Zélande', code: 'NZL', ovr: 71, style: 'Collectif', star: 'C. Wood', starPos: 'FWD', region: 'OCEANIA',
-          history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)', 'MetLife Stadium (New York)', 'SoFi Stadium (Los Angeles)'] },
+    // ======= GROUPE E =======
+    { n: 'Allemagne', code: 'GER', ovr: 87, style: 'Vertical', star: 'J. Musiala', starPos: 'MID', region: 'EUROPE_C', history: [1954, 1974, 1990, 2014], stadiums: ['NRG Stadium (Houston)', 'AT&T Stadium (Dallas)', 'Mercedes-Benz Stadium (Atlanta)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Curaçao', code: 'CUW', ovr: 70, style: 'Collectif', star: 'J. Bacuna', starPos: 'MID', region: 'AMERICAS_N', history: [], stadiums: ['NRG Stadium (Houston)', 'AT&T Stadium (Dallas)', 'Mercedes-Benz Stadium (Atlanta)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Côte d\'Ivoire', code: 'CIV', ovr: 82, style: 'Offensif', star: 'S. Kessié', starPos: 'MID', region: 'WEST_FRANCO', history: [], stadiums: ['NRG Stadium (Houston)', 'AT&T Stadium (Dallas)', 'Mercedes-Benz Stadium (Atlanta)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Équateur', code: 'ECU', ovr: 78, style: 'Impact', star: 'M. Caicedo', starPos: 'MID', region: 'AMERICAS_S', history: [], stadiums: ['NRG Stadium (Houston)', 'AT&T Stadium (Dallas)', 'Mercedes-Benz Stadium (Atlanta)', 'Arrowhead Stadium (Kansas City)'] },
 
-        // ======= GROUPE F (SoFi Stadium, Los Angeles) =======
-        { n: 'Portugal', code: 'POR', ovr: 88, style: 'Offensif', star: 'C. Ronaldo', starPos: 'FWD', region: 'EUROPE_W',
-          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'AT&T Stadium (Dallas)'] },
-        { n: 'Maroc', code: 'MAR', ovr: 85, style: 'Bloc Bas', star: 'A. Hakimi', starPos: 'DEF', region: 'NORTH',
-          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)'] },
-        { n: 'Croatie', code: 'CRO', ovr: 82, style: 'Technique', star: 'L. Modrić', starPos: 'MID', region: 'EUROPE_C',
-          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'MetLife Stadium (New York)'] },
-        { n: 'Côte d\'Ivoire', code: 'CIV', ovr: 82, style: 'Offensif', star: 'S. Kessié', starPos: 'MID', region: 'WEST_FRANCO',
-          history: [], stadiums: ['SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)', 'Levi\'s Stadium (San Francisco)', 'Hard Rock Stadium (Miami)'] },
+    // ======= GROUPE F =======
+    { n: 'France', code: 'FRA', ovr: 93, style: 'Contre', star: 'K. Mbappé', starPos: 'FWD', region: 'EUROPE_W', history: [1998, 2018], stadiums: ['MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'BC Place (Vancouver)', 'Lumen Field (Seattle)'] },
+    { n: 'RD Congo', code: 'COD', ovr: 77, style: 'Puissance', star: 'C. Mbemba', starPos: 'DEF', region: 'CENTRAL', history: [], stadiums: ['MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'BC Place (Vancouver)', 'Lumen Field (Seattle)'] },
+    { n: 'Ouzbékistan', code: 'UZB', ovr: 72, style: 'Collectif', star: 'E. Shomurodov', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'BC Place (Vancouver)', 'Lumen Field (Seattle)'] },
+    { n: 'Suède', code: 'SWE', ovr: 81, style: 'Offensif', star: 'A. Isak', starPos: 'FWD', region: 'EUROPE_N', history: [], stadiums: ['MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'BC Place (Vancouver)', 'Lumen Field (Seattle)'] },
 
-        // ======= GROUPE G (Estadio BBVA, Monterrey) =======
-        { n: 'Angleterre', code: 'ENG', ovr: 89, style: 'Vertical', star: 'J. Bellingham', starPos: 'MID', region: 'EUROPE_W',
-          history: [1966], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Nigeria', code: 'NGA', ovr: 81, style: 'Explosivité', star: 'V. Osimhen', starPos: 'FWD', region: 'WEST_ANGLO',
-          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
-        { n: 'Paraguay', code: 'PAR', ovr: 75, style: 'Défensif', star: 'R. Sanabria', starPos: 'FWD', region: 'AMERICAS_S',
-          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
-        { n: 'Iran', code: 'IRN', ovr: 76, style: 'Bloc Bas', star: 'M. Taremi', starPos: 'FWD', region: 'ASIA',
-          history: [], stadiums: ['Estadio BBVA (Monterrey)', 'Estadio Akron (Guadalajara)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
+    // ======= GROUPE G =======
+    { n: 'Argentine', code: 'ARG', ovr: 94, style: 'Tiki-Taka', star: 'L. Messi', starPos: 'FWD', region: 'AMERICAS_S', history: [1978, 1986, 2022], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
+    { n: 'Jordanie', code: 'JOR', ovr: 71, style: 'Contre', star: 'M. Al-Taamari', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
+    { n: 'Autriche', code: 'AUT', ovr: 79, style: 'Pressing', star: 'M. Sabitzer', starPos: 'MID', region: 'EUROPE_C', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
+    { n: 'Sénégal', code: 'SEN', ovr: 83, style: 'Impact', star: 'S. Mané', starPos: 'FWD', region: 'WEST_FRANCO', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
 
-        // ======= GROUPE H (Estadio Akron, Guadalajara) =======
-        { n: 'Pays-Bas', code: 'NED', ovr: 87, style: 'Offensif', star: 'V. Dijk', starPos: 'DEF', region: 'EUROPE_W',
-          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
-        { n: 'Algérie', code: 'ALG', ovr: 81, style: 'Technique', star: 'R. Mahrez', starPos: 'FWD', region: 'NORTH',
-          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
-        { n: 'Canada', code: 'CAN', ovr: 79, style: 'Pressing', star: 'A. Davies', starPos: 'DEF', region: 'AMERICAS_N',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
-        { n: 'Corée du Sud', code: 'KOR', ovr: 77, style: 'Pressing', star: 'H. Son', starPos: 'FWD', region: 'ASIA',
-          history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio BBVA (Monterrey)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)'] },
+    // ======= GROUPE H =======
+    { n: 'Espagne', code: 'ESP', ovr: 91, style: 'Tiki-Taka', star: 'P. Pedri', starPos: 'MID', region: 'EUROPE_S', history: [2010], stadiums: ['Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Cap-Vert', code: 'CPV', ovr: 74, style: 'Explosivité', star: 'R. Mendes', starPos: 'FWD', region: 'WEST_FRANCO', history: [], stadiums: ['Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Iran', code: 'IRN', ovr: 76, style: 'Bloc Bas', star: 'M. Taremi', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)'] },
+    { n: 'Norvège', code: 'NOR', ovr: 81, style: 'Vertical', star: 'E. Haaland', starPos: 'FWD', region: 'EUROPE_N', history: [], stadiums: ['Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Arrowhead Stadium (Kansas City)'] },
 
-        // ======= GROUPE I (BC Place, Vancouver) =======
-        { n: 'Italie', code: 'ITA', ovr: 86, style: 'Bloc Bas', star: 'G. Donnarumma', starPos: 'GK', region: 'EUROPE_S',
-          history: [1934, 1938, 1982, 2006], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Stade Saputo (Montreal)', 'BMO Field (Toronto)'] },
-        { n: 'Égypte', code: 'EGY', ovr: 80, style: 'Contre', star: 'M. Salah', starPos: 'FWD', region: 'NORTH',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
-        { n: 'Costa Rica', code: 'CRC', ovr: 75, style: 'Défensif', star: 'K. Navas', starPos: 'GK', region: 'AMERICAS_N',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
-        { n: 'Irak', code: 'IRQ', ovr: 72, style: 'Collectif', star: 'A. Ali', starPos: 'MID', region: 'ASIA',
-          history: [], stadiums: ['BC Place (Vancouver)', 'Commonwealth Stadium (Edmonton)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
+    // ======= GROUPE I =======
+    { n: 'Angleterre', code: 'ENG', ovr: 89, style: 'Vertical', star: 'J. Bellingham', starPos: 'MID', region: 'EUROPE_W', history: [1966], stadiums: ['Lumen Field (Seattle)', 'Levi\'s Stadium (San Francisco)', 'SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)'] },
+    { n: 'Tunisie', code: 'TUN', ovr: 77, style: 'Bloc Bas', star: 'E. Skhiri', starPos: 'MID', region: 'NORTH', history: [], stadiums: ['Lumen Field (Seattle)', 'Levi\'s Stadium (San Francisco)', 'SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)'] },
+    { n: 'Panama', code: 'PAN', ovr: 73, style: 'Défensif', star: 'A. Carrasquilla', starPos: 'MID', region: 'AMERICAS_N', history: [], stadiums: ['Lumen Field (Seattle)', 'Levi\'s Stadium (San Francisco)', 'SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)'] },
+    { n: 'Pays-Bas', code: 'NED', ovr: 87, style: 'Offensif', star: 'V. Dijk', starPos: 'DEF', region: 'EUROPE_W', history: [], stadiums: ['Lumen Field (Seattle)', 'Levi\'s Stadium (San Francisco)', 'SoFi Stadium (Los Angeles)', 'Rose Bowl (Los Angeles)'] },
 
-        // ======= GROUPE J (Gillette Stadium, Boston) =======
-        { n: 'Allemagne', code: 'GER2', ovr: 87, style: 'Vertical', star: 'J. Wirtz', starPos: 'MID', region: 'EUROPE_C',
-          history: [1954, 1974, 1990, 2014], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)'] },
-        // Note: GER appears in group D; group J placeholder:
-        { n: 'Belgique', code: 'BEL', ovr: 84, style: 'Offensif', star: 'R. Lukaku', starPos: 'FWD', region: 'EUROPE_W',
-          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Ghana', code: 'GHA', ovr: 76, style: 'Impact', star: 'M. Kudus', starPos: 'MID', region: 'WEST_ANGLO',
-          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'Hard Rock Stadium (Miami)', 'Q2 Stadium (Austin)'] },
-        { n: 'Honduras', code: 'HON', ovr: 72, style: 'Lutte', star: 'O. Bonilla', starPos: 'MID', region: 'AMERICAS_N',
-          history: [], stadiums: ['Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)', 'NRG Stadium (Houston)', 'AT&T Stadium (Dallas)'] },
+    // ======= GROUPE J =======
+    { n: 'Portugal', code: 'POR', ovr: 88, style: 'Offensif', star: 'C. Ronaldo', starPos: 'FWD', region: 'EUROPE_S', history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'Mercedes-Benz Stadium (Atlanta)'] },
+    { n: 'Ghana', code: 'GHA', ovr: 78, style: 'Impact', star: 'M. Kudus', starPos: 'MID', region: 'WEST_ANGLO', history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'Mercedes-Benz Stadium (Atlanta)'] },
+    { n: 'Irak', code: 'IRQ', ovr: 72, style: 'Collectif', star: 'A. Ali', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'Mercedes-Benz Stadium (Atlanta)'] },
+    { n: 'Uruguay', code: 'URU', ovr: 81, style: 'Bloc Bas', star: 'F. Valverde', starPos: 'MID', region: 'AMERICAS_S', history: [1930, 1950], stadiums: ['Arrowhead Stadium (Kansas City)', 'AT&T Stadium (Dallas)', 'NRG Stadium (Houston)', 'Mercedes-Benz Stadium (Atlanta)'] },
 
-        // ======= GROUPE K (Arrowhead Stadium, Kansas City) =======
-        { n: 'Suisse', code: 'SUI', ovr: 82, style: 'Collectif', star: 'G. Xhaka', starPos: 'MID', region: 'EUROPE_C',
-          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)'] },
-        { n: 'Cameroun', code: 'CMR', ovr: 79, style: 'Puissance', star: 'V. Aboubakar', starPos: 'FWD', region: 'CENTRAL',
-          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'NRG Stadium (Houston)', 'Hard Rock Stadium (Miami)'] },
-        { n: 'Serbie', code: 'SRB', ovr: 79, style: 'Technique', star: 'A. Mitrović', starPos: 'FWD', region: 'EUROPE_C',
-          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'MetLife Stadium (New York)', 'Lincoln Financial Field (Philadelphia)'] },
-        { n: 'Maroc 2', code: 'MAR2', ovr: 72, style: 'Défensif', star: 'S. Amallah', starPos: 'MID', region: 'NORTH',
-          history: [], stadiums: ['Arrowhead Stadium (Kansas City)', 'Q2 Stadium (Austin)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)'] },
+    // ======= GROUPE K =======
+    { n: 'Belgique', code: 'BEL', ovr: 84, style: 'Offensif', star: 'K. De Bruyne', starPos: 'MID', region: 'EUROPE_W', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
+    { n: 'Algérie', code: 'ALG', ovr: 81, style: 'Technique', star: 'R. Mahrez', starPos: 'FWD', region: 'NORTH', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
+    { n: 'Nouvelle-Zélande', code: 'NZL', ovr: 71, style: 'Collectif', star: 'C. Wood', starPos: 'FWD', region: 'OCEANIA', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
+    { n: 'Colombie', code: 'COL', ovr: 80, style: 'Offensif', star: 'L. Diaz', starPos: 'FWD', region: 'AMERICAS_S', history: [], stadiums: ['Hard Rock Stadium (Miami)', 'Mercedes-Benz Stadium (Atlanta)', 'Gillette Stadium (Boston)', 'Lincoln Financial Field (Philadelphia)'] },
 
-        // ======= GROUPE L (Lincoln Financial Field, Philadelphia) =======
-        { n: 'Pologne', code: 'POL', ovr: 80, style: 'Vertical', star: 'R. Lewandowski', starPos: 'FWD', region: 'EUROPE_C',
-          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] },
-        { n: 'Turquie', code: 'TUR', ovr: 80, style: 'Impact', star: 'H. Çalhanoğlu', starPos: 'MID', region: 'EUROPE_C',
-          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Hard Rock Stadium (Miami)', 'Camping World Stadium (Orlando)'] },
-        { n: 'Mexique 2', code: 'MEX2', ovr: 75, style: 'Technique', star: 'E. Alvarez', starPos: 'MID', region: 'AMERICAS_N',
-          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'NRG Stadium (Houston)', 'Q2 Stadium (Austin)'] },
-        { n: 'Ukraine', code: 'UKR', ovr: 78, style: 'Contre', star: 'O. Zinchenko', starPos: 'DEF', region: 'EUROPE_C',
-          history: [], stadiums: ['Lincoln Financial Field (Philadelphia)', 'MetLife Stadium (New York)', 'Gillette Stadium (Boston)', 'Arrowhead Stadium (Kansas City)'] }
-    ];
+    // ======= GROUPE L =======
+    { n: 'Croatie', code: 'CRO', ovr: 82, style: 'Technique', star: 'L. Modrić', starPos: 'MID', region: 'EUROPE_C', history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'Égypte', code: 'EGY', ovr: 80, style: 'Contre', star: 'M. Salah', starPos: 'FWD', region: 'NORTH', history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'Arabie Saoudite', code: 'KSA', ovr: 74, style: 'Bloc Bas', star: 'S. Al-Dawsari', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Ciudad de los Deportes (Mexico)'] },
+    { n: 'Japon', code: 'JPN', ovr: 79, style: 'Pressing', star: 'D. Ito', starPos: 'FWD', region: 'ASIA', history: [], stadiums: ['Estadio Akron (Guadalajara)', 'Estadio Azteca (Mexico)', 'Estadio BBVA (Monterrey)', 'Estadio Ciudad de los Deportes (Mexico)'] }
+];
     // --- NOUVEAU : SYSTÈME DE PROFILS DE JEU ---
 const PLAYER_ROLES_DB = {
 'GK': {
@@ -2191,401 +2142,461 @@ const p = (n, pos, o, a, r='sub', s=null) => {
 };
 
 const REAL_SQUADS_DB = {
-    // GROUPE A
-    'CIV': [
-        p("Y. Fofana", "GK", 82, 25, 'starter', 0), p("W. Singo", "DEF", 81, 24, 'starter', 1), p("E. Ndicka", "DEF", 84, 25, 'starter', 2), p("O. Kossounou", "DEF", 83, 24, 'starter', 3), p("G. Konan", "DEF", 79, 29, 'starter', 4),
-        p("F. Kessié", "MID", 86, 28, 'starter', 5), p("S. Fofana", "MID", 84, 29, 'starter', 6), p("I. Sangaré", "MID", 82, 27, 'starter', 7),
-        p("S. Adingra", "FWD", 83, 23, 'starter', 8), p("S. Haller", "FWD", 83, 30, 'starter', 9), p("O. Diakité", "FWD", 80, 21, 'starter', 10),
-        p("B. Sangaré", "GK", 75, 38), p("W. Boly", "DEF", 78, 34), p("Ismael Diallo", "DEF", 76, 28), p("J. Seri", "MID", 79, 33), p("J. Boga", "FWD", 80, 28), p("N. Pépé", "FWD", 79, 29), p("J. Krasso", "FWD", 78, 27)
-    ],
-    'NGA': [
-        p("S. Nwabali", "GK", 79, 28, 'starter', 0), p("O. Aina", "DEF", 79, 28, 'starter', 1), p("W. Ekong", "DEF", 81, 31, 'starter', 2), p("C. Bassey", "DEF", 81, 25, 'starter', 3), p("Z. Sanusi", "DEF", 78, 27, 'starter', 4),
-        p("W. Ndidi", "MID", 83, 28, 'starter', 5), p("A. Iwobi", "MID", 80, 28, 'starter', 6), p("F. Onyeka", "MID", 78, 27, 'starter', 7),
-        p("A. Lookman", "FWD", 85, 27, 'starter', 8), p("V. Osimhen", "FWD", 88, 26, 'starter', 9), p("V. Boniface", "FWD", 84, 24, 'starter', 10),
-        p("F. Uzoho", "GK", 74, 26), p("S. Ajayi", "DEF", 77, 31), p("J. Aribo", "MID", 77, 28), p("S. Chukwueze", "FWD", 81, 25), p("M. Simon", "FWD", 79, 29), p("K. Iheanacho", "FWD", 79, 28)
-    ],
-    'GNQ': [
-        p("J. Owono", "GK", 76, 23, 'starter', 0), p("C. Akapo", "DEF", 77, 31, 'starter', 1), p("S. Coco", "DEF", 78, 25, 'starter', 2), p("E. Orozco", "DEF", 74, 31, 'starter', 3), p("B. Ndong", "DEF", 74, 25, 'starter', 4),
-        p("P. Ganet", "MID", 77, 29, 'starter', 5), p("F. Bikoro", "MID", 76, 28, 'starter', 6), p("J. Machin", "MID", 76, 28, 'starter', 7),
-        p("I. Salvador", "FWD", 78, 29, 'starter', 8), p("E. Nsue", "FWD", 79, 35, 'starter', 9), p("Josete Miranda", "FWD", 76, 26, 'starter', 10),
-        p("A. Sapunga", "GK", 70, 32), p("N. Anieboh", "DEF", 72, 27), p("J. Buyla", "MID", 74, 24), p("Luis Nlavo", "FWD", 74, 22), p("O. Siafa", "FWD", 71, 27)
-    ],
-    'GNB': [
-        p("O. Djoco", "GK", 74, 26, 'starter', 0), p("H. Mendes", "DEF", 75, 27, 'starter', 1), p("O. Sangante", "DEF", 75, 33, 'starter', 2), p("Marcelo Djalo", "DEF", 73, 31, 'starter', 3), p("F. Cande", "DEF", 74, 27, 'starter', 4),
-        p("Alfa Semedo", "MID", 76, 27, 'starter', 5), p("J. Bikel", "MID", 74, 29, 'starter', 6), p("Moreto Cassama", "MID", 75, 27, 'starter', 7),
-        p("Mama Balde", "FWD", 78, 29, 'starter', 8), p("Franculino", "FWD", 76, 20, 'starter', 9), p("C. Mane", "FWD", 75, 30, 'starter', 10),
-        p("J. Mendes", "GK", 72, 31), p("E. Ie", "DEF", 73, 30), p("Dalcio", "MID", 74, 28), p("Z. Turbo", "FWD", 73, 28)
-    ],
 
-    // GROUPE B
-    'EGY': [
-        p("M. El Shenawy", "GK", 83, 36, 'starter', 0), p("M. Hany", "DEF", 78, 29, 'starter', 1), p("A. Hegazi", "DEF", 80, 33, 'starter', 2), p("M. Abdelmonem", "DEF", 82, 25, 'starter', 3), p("A. Fotouh", "DEF", 78, 26, 'starter', 4),
-        p("M. Elneny", "MID", 80, 32, 'starter', 5), p("H. Fathi", "MID", 79, 29, 'starter', 6), p("Emam Ashour", "MID", 81, 26, 'starter', 7),
-        p("M. Salah", "FWD", 89, 32, 'starter', 8), p("M. Mohamed", "FWD", 82, 27, 'starter', 9), p("Trezeguet", "FWD", 81, 30, 'starter', 10),
-        p("M. Abou Gabal", "GK", 78, 35), p("A. Gabr", "DEF", 76, 35), p("Zizo", "MID", 80, 28), p("O. Marmoush", "FWD", 83, 25), p("Kahraba", "FWD", 78, 30)
-    ],
-    'GHA': [
-        p("R. Ofori", "GK", 76, 31, 'starter', 0), p("D. Odoi", "DEF", 75, 36, 'starter', 1), p("A. Djiku", "DEF", 80, 30, 'starter', 2), p("M. Salisu", "DEF", 81, 25, 'starter', 3), p("G. Mensah", "DEF", 76, 26, 'starter', 4),
-        p("T. Partey", "MID", 83, 31, 'starter', 5), p("S. Samed", "MID", 79, 24, 'starter', 6), p("M. Kudus", "MID", 85, 24, 'starter', 7),
-        p("J. Ayew", "FWD", 79, 33, 'starter', 8), p("I. Williams", "FWD", 82, 30, 'starter', 9), p("A. Semenyo", "FWD", 80, 24, 'starter', 10),
-        p("L. Ati-Zigi", "GK", 76, 28), p("D. Amartey", "DEF", 77, 30), p("T. Lamptey", "DEF", 78, 24), p("A. Ayew", "MID", 78, 35), p("E. Nuamah", "FWD", 76, 21)
-    ],
-    'CPV': [
-        p("Vozinha", "GK", 75, 38, 'starter', 0), p("Steven Moreira", "DEF", 76, 30, 'starter', 1), p("Logan Costa", "DEF", 79, 23, 'starter', 2), p("Pico", "DEF", 76, 32, 'starter', 3), p("Joao Paulo", "DEF", 75, 26, 'starter', 4),
-        p("K. Pina", "MID", 76, 27, 'starter', 5), p("J. Monteiro", "MID", 77, 30, 'starter', 6), p("Deroy Duarte", "MID", 75, 25, 'starter', 7),
-        p("Ryan Mendes", "FWD", 78, 34, 'starter', 8), p("Bebe", "FWD", 76, 34, 'starter', 9), p("Garry Rodrigues", "FWD", 77, 34, 'starter', 10),
-        p("Marcio Rosa", "GK", 71, 27), p("Stopira", "DEF", 74, 36), p("Cuca", "MID", 74, 33), p("J. Cabral", "FWD", 77, 26)
-    ],
-    'MOZ': [
-        p("Ernani", "GK", 72, 26, 'starter', 0), p("Domingos", "DEF", 71, 25, 'starter', 1), p("Mexer", "DEF", 76, 36, 'starter', 2), p("Edmilson", "DEF", 74, 30, 'starter', 3), p("Reinildo", "DEF", 81, 30, 'starter', 4),
-        p("Guima", "MID", 73, 29, 'starter', 5), p("Amade", "MID", 72, 25, 'starter', 6), p("Dominguês", "MID", 75, 41, 'starter', 7),
-        p("Witi", "FWD", 75, 28, 'starter', 8), p("Stanley Ratifo", "FWD", 72, 30, 'starter', 9), p("G. Catamo", "FWD", 79, 23, 'starter', 10),
-        p("Ivane", "GK", 69, 28), p("Bruno Langa", "DEF", 74, 27), p("Shaquille", "MID", 70, 27), p("Clesio", "FWD", 73, 30)
-    ],
-
-    // GROUPE C
-    'SEN': [
-        p("E. Mendy", "GK", 84, 33, 'starter', 0), p("K. Diatta", "DEF", 78, 26, 'starter', 1), p("K. Koulibaly", "DEF", 85, 34, 'starter', 2), p("M. Niakhaté", "DEF", 81, 29, 'starter', 3), p("I. Jakobs", "DEF", 79, 26, 'starter', 4),
-        p("P.M. Sarr", "MID", 83, 23, 'starter', 5), p("L. Camara", "MID", 80, 21, 'starter', 6), p("I. Gueye", "MID", 80, 36, 'starter', 7),
-        p("I. Sarr", "FWD", 82, 27, 'starter', 8), p("N. Jackson", "FWD", 84, 24, 'starter', 9), p("S. Mané", "FWD", 86, 33, 'starter', 10),
-        p("M. Diaw", "GK", 77, 31), p("A. Diallo", "DEF", 79, 29), p("F. Mendy", "DEF", 76, 30), p("P. Gueye", "MID", 78, 26), p("N. Mendy", "MID", 77, 33), p("H. Diallo", "FWD", 78, 30), p("I. Ndiaye", "FWD", 80, 25), p("B. Dieng", "FWD", 76, 25)
-    ],
-    'CMR': [
-        p("A. Onana", "GK", 85, 29, 'starter', 0), p("Castelletto", "DEF", 79, 30, 'starter', 1), p("C. Wooh", "DEF", 78, 23, 'starter', 2), p("H. Moukoudi", "DEF", 77, 27, 'starter', 3), p("N. Tolo", "DEF", 76, 28, 'starter', 4),
-        p("Z. Anguissa", "MID", 84, 30, 'starter', 5), p("O. Ntcham", "MID", 78, 29, 'starter', 6), p("Y. Neyou", "MID", 76, 28, 'starter', 7),
-        p("B. Mbeumo", "FWD", 83, 26, 'starter', 8), p("V. Aboubakar", "FWD", 81, 33, 'starter', 9), p("G. Nkoudou", "FWD", 79, 30, 'starter', 10),
-        p("F. Ondoa", "GK", 75, 30), p("J. Onguene", "DEF", 76, 27), p("M. Hongla", "MID", 77, 27), p("K. Toko Ekambi", "FWD", 79, 33), p("F. Magri", "FWD", 75, 25)
-    ],
-    'GUI': [
-        p("I. Kone", "GK", 74, 26, 'starter', 0), p("I. Sylla", "DEF", 76, 31, 'starter', 1), p("M. Diakhaby", "DEF", 79, 28, 'starter', 2), p("J. Jeanvier", "DEF", 75, 33, 'starter', 3), p("A. Conte", "DEF", 73, 28, 'starter', 4),
-        p("A. Diawara", "MID", 77, 28, 'starter', 5), p("N. Keita", "MID", 79, 30, 'starter', 6), p("A. Camara", "MID", 78, 28, 'starter', 7),
-        p("M. Guilavogui", "FWD", 75, 27, 'starter', 8), p("S. Guirassy", "FWD", 85, 29, 'starter', 9), p("M. Bayo", "FWD", 78, 27, 'starter', 10),
-        p("A. Keita", "GK", 72, 34), p("S. Sow", "DEF", 75, 28), p("I. Moriba", "MID", 76, 22), p("F. Kamano", "FWD", 77, 29)
-    ],
-    'GAM': [
-        p("B. Gaye", "GK", 73, 27, 'starter', 0), p("S. Janko", "DEF", 74, 29, 'starter', 1), p("O. Colley", "DEF", 78, 32, 'starter', 2), p("J. Gomez", "DEF", 74, 23, 'starter', 3), p("I. Touray", "DEF", 72, 30, 'starter', 4),
-        p("A. Jallow", "MID", 75, 29, 'starter', 5), p("E. Adams", "MID", 74, 29, 'starter', 6), p("E. Darboe", "MID", 74, 23, 'starter', 7),
-        p("Y. Minteh", "FWD", 78, 21, 'starter', 8), p("M. Barrow", "FWD", 77, 32, 'starter', 9), p("A. Fadera", "FWD", 75, 23, 'starter', 10),
-        p("M. Jobe", "GK", 68, 36), p("B. Sanneh", "DEF", 73, 29), p("E. Colley", "FWD", 74, 25), p("A. Ceesay", "FWD", 75, 31)
-    ],
-
-    // GROUPE D
-    'ALG': [
-        p("A. Mandrea", "GK", 78, 29, 'starter', 0), p("Y. Atal", "DEF", 79, 29, 'starter', 1), p("A. Mandi", "DEF", 80, 34, 'starter', 2), p("R. Bensebaini", "DEF", 82, 30, 'starter', 3), p("R. Ait-Nouri", "DEF", 83, 24, 'starter', 4),
-        p("I. Bennacer", "MID", 85, 28, 'starter', 5), p("R. Zerrouki", "MID", 78, 27, 'starter', 6), p("H. Aouar", "MID", 82, 27, 'starter', 7),
-        p("R. Mahrez", "FWD", 83, 34, 'starter', 8), p("B. Bounedjah", "FWD", 80, 34, 'starter', 9), p("M. Amoura", "FWD", 81, 25, 'starter', 10),
-        p("M. Zeghba", "GK", 75, 35), p("A. Tougain", "DEF", 76, 26), p("N. Bentaleb", "MID", 79, 31), p("F. Chaibi", "MID", 80, 23), p("S. Benrahma", "FWD", 80, 30), p("A. Gouiri", "FWD", 81, 25), p("Y. Belaili", "FWD", 79, 33)
-    ],
-    'BFA': [
-        p("H. Koffi", "GK", 78, 28, 'starter', 0), p("I. Kabore", "DEF", 77, 24, 'starter', 1), p("E. Tapsoba", "DEF", 84, 26, 'starter', 2), p("I. Dayo", "DEF", 78, 33, 'starter', 3), p("A. Yago", "DEF", 74, 32, 'starter', 4),
-        p("B. Toure", "MID", 78, 30, 'starter', 5), p("A. Guira", "MID", 75, 37, 'starter', 6), p("G. Sangare", "MID", 76, 28, 'starter', 7),
-        p("B. Traore", "FWD", 81, 30, 'starter', 8), p("D. Ouattara", "FWD", 80, 23, 'starter', 9), p("A. Tapsoba", "FWD", 76, 26, 'starter', 10),
-        p("K. Nikiema", "GK", 71, 21), p("N. Djiga", "DEF", 75, 22), p("I. Ouedraogo", "MID", 74, 25), p("C. Badolo", "FWD", 75, 27)
-    ],
-    'MTN': [
-        p("B. Niasse", "GK", 73, 28, 'starter', 0), p("I. Keita", "DEF", 72, 23, 'starter', 1), p("L. Ba", "DEF", 74, 26, 'starter', 2), p("K. Dellahi", "DEF", 73, 33, 'starter', 3), p("A. Abeid", "DEF", 72, 27, 'starter', 4),
-        p("G. Fofana", "MID", 74, 30, 'starter', 5), p("O. Gassama", "MID", 73, 29, 'starter', 6), p("B. Mouhsine", "MID", 72, 27, 'starter', 7),
-        p("A. Koita", "FWD", 76, 26, 'starter', 8), p("A. Kamara", "FWD", 74, 30, 'starter', 9), p("S. Amar", "FWD", 73, 25, 'starter', 10),
-        p("N. Diaw", "GK", 70, 30), p("H. Houbeib", "DEF", 71, 31), p("H. Tanjy", "FWD", 74, 27), p("P. Ba", "FWD", 73, 26)
-    ],
-    'ANG': [
-        p("Neblu", "GK", 74, 27, 'starter', 0), p("Eddie", "DEF", 72, 30, 'starter', 1), p("K. Gaspar", "DEF", 78, 31, 'starter', 2), p("J. Buatu", "DEF", 75, 31, 'starter', 3), p("To Carneiro", "DEF", 73, 29, 'starter', 4),
-        p("Show", "MID", 76, 26, 'starter', 5), p("Fredy", "MID", 77, 35, 'starter', 6), p("Estrela", "MID", 74, 29, 'starter', 7),
-        p("G. Dala", "FWD", 79, 29, 'starter', 8), p("Mabululu", "FWD", 78, 32, 'starter', 9), p("Gilberto", "FWD", 77, 24, 'starter', 10),
-        p("Kadu", "GK", 71, 30), p("L. Nurio", "DEF", 74, 27), p("Zini", "FWD", 76, 22), p("Jeremie Bela", "FWD", 74, 32)
-    ],
-
-    // GROUPE E
-    'TUN': [
-        p("B. Ben Said", "GK", 77, 29, 'starter', 0), p("W. Kechrida", "DEF", 76, 29, 'starter', 1), p("M. Talbi", "DEF", 81, 27, 'starter', 2), p("Y. Meriah", "DEF", 79, 31, 'starter', 3), p("A. Abdi", "DEF", 77, 31, 'starter', 4),
-        p("E. Skhiri", "MID", 83, 30, 'starter', 5), p("A. Laidouni", "MID", 79, 28, 'starter', 6), p("M. Ben Romdhane", "MID", 78, 25, 'starter', 7),
-        p("H. Rafia", "FWD", 77, 26, 'starter', 8), p("Y. Msakni", "FWD", 80, 35, 'starter', 9), p("E. Achouri", "FWD", 78, 26, 'starter', 10),
-        p("A. Dahmen", "GK", 75, 28), p("O. Haddadi", "DEF", 75, 33), p("H. Mejbri", "MID", 77, 22), p("N. Sliti", "FWD", 77, 33), p("S. Jaziri", "FWD", 76, 32)
-    ],
-    'MLI': [
-        p("D. Diarra", "GK", 75, 30, 'starter', 0), p("H. Traore", "DEF", 80, 33, 'starter', 1), p("K. Kouyate", "DEF", 78, 28, 'starter', 2), p("S. Niakate", "DEF", 77, 26, 'starter', 3), p("F. Sacko", "DEF", 76, 30, 'starter', 4),
-        p("A. Haidara", "MID", 81, 27, 'starter', 5), p("Y. Bissouma", "MID", 83, 29, 'starter', 6), p("L. Coulibaly", "MID", 77, 29, 'starter', 7),
-        p("L. Sinayoko", "FWD", 78, 25, 'starter', 8), p("S. Koita", "FWD", 79, 25, 'starter', 9), p("K. Doumbia", "FWD", 80, 22, 'starter', 10),
-        p("I. Diawara", "GK", 72, 31), p("M. Fofana", "DEF", 74, 26), p("M. Camara", "MID", 80, 25), p("M. Djenepo", "FWD", 77, 27), p("Y. Niakate", "FWD", 76, 32)
+    // ======= GROUPE A =======
+    'MEX': [
+        p("G. Ochoa", "GK", 82, 40, 'starter', 0), p("J. Sanchez", "DEF", 78, 26, 'starter', 1), p("C. Montes", "DEF", 80, 28, 'starter', 2), p("H. Moreno", "DEF", 79, 33, 'starter', 3), p("G. Gallardo", "DEF", 77, 26, 'starter', 4),
+        p("E. Alvarez", "MID", 82, 27, 'starter', 5), p("O. Pineda", "MID", 80, 30, 'starter', 6), p("S. Herrera", "MID", 80, 33, 'starter', 7),
+        p("H. Lozano", "FWD", 83, 31, 'starter', 8), p("R. Jimenez", "FWD", 83, 36, 'starter', 9), p("S. Gimenez", "FWD", 82, 25, 'starter', 10),
+        p("A. Talavera", "GK", 78, 39), p("C. Acevedo", "GK", 72, 25),
+        p("G. Araujo", "DEF", 79, 28), p("N. Vasquez", "DEF", 76, 27), p("J. Gallardo", "DEF", 75, 29), p("A. Angulo", "DEF", 74, 26),
+        p("C. Rodriguez", "MID", 81, 33), p("J. Mata", "MID", 77, 26), p("R. Alvarado", "MID", 78, 25), p("U. Rivas", "MID", 75, 28),
+        p("O. Antuna", "FWD", 78, 28), p("A. Vega", "FWD", 80, 28), p("R. Lainez", "FWD", 76, 24), p("J. Macias", "FWD", 77, 25), p("H. Martin", "FWD", 79, 30)
     ],
     'RSA': [
         p("R. Williams", "GK", 80, 33, 'starter', 0), p("K. Mudau", "DEF", 78, 30, 'starter', 1), p("M. Mvala", "DEF", 76, 31, 'starter', 2), p("G. Kekana", "DEF", 75, 33, 'starter', 3), p("A. Modiba", "DEF", 76, 30, 'starter', 4),
         p("T. Mokoena", "MID", 81, 28, 'starter', 5), p("S. Sithole", "MID", 75, 26, 'starter', 6), p("T. Zwane", "MID", 79, 36, 'starter', 7),
         p("P. Tau", "FWD", 80, 31, 'starter', 8), p("E. Makgopa", "FWD", 74, 25, 'starter', 9), p("T. Morena", "FWD", 76, 31, 'starter', 10),
-        p("V. Mothwa", "GK", 72, 34), p("N. Sibisi", "DEF", 74, 29), p("J. Adams", "MID", 74, 23), p("L. Lepasa", "FWD", 74, 28)
-    ],
-    'NAM': [
-        p("L. Kazapua", "GK", 72, 27, 'starter', 0), p("R. Nyambe", "DEF", 73, 27, 'starter', 1), p("K. Amutenya", "DEF", 70, 30, 'starter', 2), p("L. Haukongo", "DEF", 71, 24, 'starter', 3), p("R. Hanamub", "DEF", 73, 29, 'starter', 4),
-        p("A. Petrus", "MID", 72, 26, 'starter', 5), p("P. Tjiueza", "MID", 74, 23, 'starter', 6), p("N. Katua", "MID", 70, 24, 'starter', 7),
-        p("D. Hotto", "FWD", 75, 33, 'starter', 8), p("P. Shalulile", "FWD", 77, 31, 'starter', 9), p("B. Muzeu", "FWD", 72, 25, 'starter', 10),
-        p("E. Kamaijanda", "GK", 66, 26), p("C. Hambira", "DEF", 69, 34), p("P. Shitembi", "MID", 71, 33), p("W. Rudath", "FWD", 71, 34)
-    ],
-
-    // GROUPE F
-    'MAR': [
-        p("Y. Bounou", "GK", 86, 34, 'starter', 0), p("A. Hakimi", "DEF", 88, 27, 'starter', 1), p("N. Aguerd", "DEF", 83, 29, 'starter', 2), p("R. Saiss", "DEF", 80, 35, 'starter', 3), p("N. Mazraoui", "DEF", 84, 28, 'starter', 4),
-        p("S. Amrabat", "MID", 84, 29, 'starter', 5), p("A. Ounahi", "MID", 81, 25, 'starter', 6), p("B. Diaz", "MID", 85, 26, 'starter', 7),
-        p("H. Ziyech", "FWD", 83, 32, 'starter', 8), p("Y. En-Nesyri", "FWD", 84, 28, 'starter', 9), p("A. Adli", "FWD", 80, 25, 'starter', 10),
-        p("Munir", "GK", 77, 36), p("A. Masina", "DEF", 76, 31), p("A. Harit", "MID", 80, 28), p("S. Boufal", "FWD", 79, 32), p("A. El Kaabi", "FWD", 78, 32), p("Ez Abde", "FWD", 79, 24)
-    ],
-    'RDC': [
-        p("L. Mpasi", "GK", 76, 30, 'starter', 0), p("G. Kalulu", "DEF", 76, 27, 'starter', 1), p("C. Mbemba", "DEF", 83, 31, 'starter', 2), p("D. Batubinsika", "DEF", 77, 29, 'starter', 3), p("A. Masuaku", "DEF", 78, 31, 'starter', 4),
-        p("S. Moutoussamy", "MID", 77, 29, 'starter', 5), p("C. Pickel", "MID", 76, 28, 'starter', 6), p("G. Kakuta", "MID", 79, 34, 'starter', 7),
-        p("M. Elia", "FWD", 78, 28, 'starter', 8), p("Y. Wissa", "FWD", 81, 29, 'starter', 9), p("Theo Bongonda", "FWD", 78, 29, 'starter', 10),
-        p("D. Bertaud", "GK", 75, 31), p("H. Inonga", "DEF", 76, 31), p("G. Diangana", "FWD", 77, 27), p("S. Silas", "FWD", 78, 26), p("C. Bakambu", "FWD", 79, 34), p("F. Mayele", "FWD", 76, 31)
-    ],
-    'ZAM': [
-        p("L. Mulenga", "GK", 72, 30, 'starter', 0), p("T. Mwape", "DEF", 71, 28, 'starter', 1), p("S. Sunzu", "DEF", 74, 36, 'starter', 2), p("F. Musonda", "DEF", 72, 30, 'starter', 3), p("R. Kabwe", "DEF", 71, 29, 'starter', 4),
-        p("E. Banda", "MID", 74, 27, 'starter', 5), p("K. Kapumbu", "MID", 72, 29, 'starter', 6), p("K. Kangwa", "MID", 76, 26, 'starter', 7),
-        p("L. Banda", "FWD", 75, 23, 'starter', 8), p("P. Daka", "FWD", 80, 26, 'starter', 9), p("F. Sakala", "FWD", 77, 28, 'starter', 10),
-        p("T. Nsabata", "GK", 69, 34), p("G. Mafwenta", "DEF", 70, 24), p("C. Chama", "MID", 73, 33), p("E. Chilufya", "FWD", 74, 25)
-    ],
-    'TAN': [
-        p("A. Manula", "GK", 73, 30, 'starter', 0), p("H. Mnoga", "DEF", 71, 23, 'starter', 1), p("B. Nondo", "DEF", 72, 29, 'starter', 2), p("I. Hamad", "DEF", 72, 28, 'starter', 3), p("M. Hussein", "DEF", 71, 29, 'starter', 4),
-        p("N. Miroshi", "MID", 74, 22, 'starter', 5), p("H. Mao", "MID", 72, 33, 'starter', 6), p("F. Salum", "MID", 73, 31, 'starter', 7),
-        p("S. Msuva", "FWD", 75, 31, 'starter', 8), p("M. Samatta", "FWD", 77, 32, 'starter', 9), p("K. Denis", "FWD", 71, 26, 'starter', 10),
-        p("B. Kakolanya", "GK", 68, 30), p("D. Job", "DEF", 70, 27), p("M. Abraham", "MID", 71, 22), p("C. M'Mombwa", "FWD", 72, 27)
-    ],
-    // ===== ÉQUIPES MONDIALES =====
-    'FRA': [
-        p("M. Maignan", "GK", 88, 29, 'starter', 0), p("J. Kounde", "DEF", 87, 26, 'starter', 1), p("D. Upamecano", "DEF", 86, 26, 'starter', 2), p("W. Saliba", "DEF", 88, 24, 'starter', 3), p("T. Hernandez", "DEF", 86, 27, 'starter', 4),
-        p("A. Tchouameni", "MID", 87, 25, 'starter', 5), p("A. Rabiot", "MID", 83, 30, 'starter', 6), p("E. Camavinga", "MID", 85, 23, 'starter', 7),
-        p("O. Dembele", "FWD", 88, 28, 'starter', 8), p("K. Mbappe", "FWD", 94, 27, 'starter', 9), p("M. Thuram", "FWD", 84, 28, 'starter', 10),
-        p("A. Lloris", "GK", 82, 39), p("B. Pavard", "DEF", 83, 29), p("Y. Fofana", "MID", 84, 26), p("D. Olmo", "MID", 82, 23), p("R. Leao", "FWD", 85, 26)
-    ],
-    'BRA': [
-        p("Alisson", "GK", 91, 33, 'starter', 0), p("Danilo", "DEF", 82, 34, 'starter', 1), p("Marquinhos", "DEF", 88, 31, 'starter', 2), p("E. Militao", "DEF", 87, 27, 'starter', 3), p("G. Magalhaes", "DEF", 83, 28, 'starter', 4),
-        p("Casemiro", "MID", 85, 34, 'starter', 5), p("L. Paqueta", "MID", 86, 28, 'starter', 6), p("B. Guimaraes", "MID", 86, 28, 'starter', 7),
-        p("Rodrygo", "FWD", 87, 25, 'starter', 8), p("Vinicius Jr", "FWD", 93, 25, 'starter', 9), p("Raphinha", "FWD", 87, 29, 'starter', 10),
-        p("Ederson", "GK", 88, 32), p("A. Telles", "DEF", 79, 32), p("Endrick", "FWD", 82, 20), p("G. Jesus", "FWD", 83, 29), p("Savinho", "FWD", 82, 22)
-    ],
-    'ARG': [
-        p("E. Martinez", "GK", 90, 33, 'starter', 0), p("N. Molina", "DEF", 84, 27, 'starter', 1), p("C. Romero", "DEF", 88, 27, 'starter', 2), p("L. Martinez", "DEF", 85, 28, 'starter', 3), p("N. Tagliafico", "DEF", 81, 33, 'starter', 4),
-        p("R. De Paul", "MID", 86, 31, 'starter', 5), p("E. Fernandez", "MID", 86, 24, 'starter', 6), p("A. Mac Allister", "MID", 87, 27, 'starter', 7),
-        p("A. Di Maria", "FWD", 83, 38, 'starter', 8), p("L. Messi", "FWD", 95, 39, 'starter', 9), p("J. Alvarez", "FWD", 87, 26, 'starter', 10),
-        p("G. Rulli", "GK", 81, 33), p("G. Montiel", "DEF", 80, 29), p("P. Dybala", "FWD", 86, 32), p("L. Paredes", "MID", 82, 31), p("T. Fernandez", "MID", 78, 24)
-    ],
-    'ESP': [
-        p("U. Simon", "GK", 85, 28, 'starter', 0), p("D. Carvajal", "DEF", 86, 33, 'starter', 1), p("R. Le Normand", "DEF", 84, 28, 'starter', 2), p("A. Laporte", "DEF", 84, 32, 'starter', 3), p("M. Cucurella", "DEF", 82, 27, 'starter', 4),
-        p("R. Rodri", "MID", 92, 29, 'starter', 5), p("P. Pedri", "MID", 89, 23, 'starter', 6), p("F. Ruiz", "MID", 85, 28, 'starter', 7),
-        p("L. Yamal", "FWD", 88, 18, 'starter', 8), p("A. Morata", "FWD", 83, 33, 'starter', 9), p("N. Williams", "FWD", 85, 23, 'starter', 10),
-        p("D. Raya", "GK", 83, 30), p("J. Navas", "DEF", 79, 40), p("M. Merino", "MID", 82, 29), p("D. Olmo", "MID", 86, 27), p("A. Torres", "FWD", 84, 26)
-    ],
-    'ENG': [
-        p("J. Pickford", "GK", 84, 31, 'starter', 0), p("K. Walker", "DEF", 82, 35, 'starter', 1), p("J. Stones", "DEF", 85, 31, 'starter', 2), p("M. Guehi", "DEF", 84, 25, 'starter', 3), p("L. Hall", "DEF", 80, 26, 'starter', 4),
-        p("D. Rice", "MID", 88, 27, 'starter', 5), p("J. Bellingham", "MID", 91, 22, 'starter', 6), p("C. Gallagher", "MID", 81, 27, 'starter', 7),
-        p("B. Saka", "FWD", 89, 24, 'starter', 8), p("H. Kane", "FWD", 91, 33, 'starter', 9), p("P. Foden", "FWD", 90, 26, 'starter', 10),
-        p("A. Ramsdale", "GK", 82, 28), p("T. Alexander-Arnold", "DEF", 87, 27), p("J. Maddison", "MID", 83, 29), p("M. Rashford", "FWD", 83, 28), p("C. Palmer", "FWD", 86, 24)
-    ],
-    'GER': [
-        p("M. Neuer", "GK", 85, 40, 'starter', 0), p("J. Kimmich", "DEF", 88, 31, 'starter', 1), p("A. Rudiger", "DEF", 86, 33, 'starter', 2), p("J. Tah", "DEF", 84, 29, 'starter', 3), p("D. Raum", "DEF", 82, 27, 'starter', 4),
-        p("R. Andrich", "MID", 82, 32, 'starter', 5), p("J. Wirtz", "MID", 91, 22, 'starter', 6), p("T. Muller", "MID", 84, 36, 'starter', 7),
-        p("I. Gundogan", "FWD", 85, 35, 'starter', 8), p("K. Havertz", "FWD", 86, 27, 'starter', 9), p("L. Sane", "FWD", 86, 30, 'starter', 10),
-        p("M. Flekken", "GK", 80, 32), p("B. Pavard", "DEF", 83, 29), p("L. Goretzka", "MID", 84, 31), p("J. Musiala", "MID", 87, 23), p("N. Fullkrug", "FWD", 83, 33)
-    ],
-    'POR': [
-        p("D. Costa", "GK", 84, 35, 'starter', 0), p("J. Cancelo", "DEF", 86, 32, 'starter', 1), p("R. Dias", "DEF", 89, 28, 'starter', 2), p("A. Silva", "DEF", 84, 30, 'starter', 3), p("N. Mendes", "DEF", 85, 24, 'starter', 4),
-        p("Vitinha", "MID", 86, 25, 'starter', 5), p("B. Fernandes", "MID", 88, 31, 'starter', 6), p("R. Neves", "MID", 84, 28, 'starter', 7),
-        p("B. Silva", "FWD", 90, 31, 'starter', 8), p("C. Ronaldo", "FWD", 86, 41, 'starter', 9), p("R. Leao", "FWD", 86, 26, 'starter', 10),
-        p("J. Sa", "GK", 82, 32), p("D. Dalot", "DEF", 83, 27), p("J. Palhinha", "MID", 84, 30), p("G. Ramos", "FWD", 84, 24), p("P. Neto", "FWD", 83, 25)
-    ],
-    'NED': [
-        p("B. Flekken", "GK", 83, 32, 'starter', 0), p("D. Dumfries", "DEF", 83, 29, 'starter', 1), p("V. van Dijk", "DEF", 89, 35, 'starter', 2), p("S. de Vrij", "DEF", 84, 34, 'starter', 3), p("N. Ake", "DEF", 83, 31, 'starter', 4),
-        p("T. de Jong", "MID", 82, 27, 'starter', 5), p("X. Simons", "MID", 86, 23, 'starter', 6), p("F. de Jong", "MID", 88, 29, 'starter', 7),
-        p("S. Bergwijn", "FWD", 82, 29, 'starter', 8), p("M. Depay", "FWD", 84, 32, 'starter', 9), p("C. Gakpo", "FWD", 86, 27, 'starter', 10),
-        p("J. Flekken", "GK", 80, 30), p("J. Timber", "DEF", 83, 25), p("R. Koopmeiners", "MID", 85, 28), p("W. Weghorst", "FWD", 80, 34), p("B. Brobbey", "FWD", 82, 24)
-    ],
-    'ITA': [
-        p("G. Donnarumma", "GK", 91, 27, 'starter', 0), p("G. Di Lorenzo", "DEF", 83, 33, 'starter', 1), p("A. Bastoni", "DEF", 87, 27, 'starter', 2), p("R. Calafiori", "DEF", 85, 24, 'starter', 3), p("F. Dimarco", "DEF", 84, 28, 'starter', 4),
-        p("N. Barella", "MID", 88, 28, 'starter', 5), p("J. Verratti", "MID", 84, 34, 'starter', 6), p("D. Frattesi", "MID", 83, 27, 'starter', 7),
-        p("F. Chiesa", "FWD", 84, 28, 'starter', 8), p("G. Scamacca", "FWD", 83, 27, 'starter', 9), p("M. Retegui", "FWD", 82, 26, 'starter', 10),
-        p("A. Meret", "GK", 83, 28), p("M. Darmian", "DEF", 80, 36), p("L. Pellegrini", "MID", 82, 29), p("B. Gnonto", "FWD", 79, 23), p("G. Raspadori", "FWD", 81, 26)
-    ],
-    'BEL': [
-        p("K. Casteels", "GK", 84, 33, 'starter', 0), p("T. Castagne", "DEF", 81, 30, 'starter', 1), p("W. Faes", "DEF", 82, 27, 'starter', 2), p("J. Vertonghen", "DEF", 80, 39, 'starter', 3), p("A. Theate", "DEF", 82, 25, 'starter', 4),
-        p("Y. Tielemans", "MID", 83, 29, 'starter', 5), p("A. Onana", "MID", 83, 28, 'starter', 6), p("H. Chadli", "MID", 78, 37, 'starter', 7),
-        p("L. Trossard", "FWD", 83, 31, 'starter', 8), p("R. Lukaku", "FWD", 86, 33, 'starter', 9), p("J. Doku", "FWD", 84, 24, 'starter', 10),
-        p("M. Mignolet", "GK", 80, 37), p("T. Alderweireld", "DEF", 79, 37), p("A. Dembele", "MID", 78, 38), p("C. De Ketelaere", "FWD", 82, 25), p("L. Openda", "FWD", 83, 26)
-    ],
-    'CRO': [
-        p("D. Livakovic", "GK", 84, 30, 'starter', 0), p("J. Stanisic", "DEF", 79, 25, 'starter', 1), p("J. Sutalo", "DEF", 81, 24, 'starter', 2), p("D. Vida", "DEF", 79, 36, 'starter', 3), p("B. Sosa", "DEF", 81, 27, 'starter', 4),
-        p("M. Brozovic", "MID", 84, 33, 'starter', 5), p("L. Modric", "MID", 87, 41, 'starter', 6), p("M. Kovacic", "MID", 85, 32, 'starter', 7),
-        p("I. Perisic", "FWD", 82, 37, 'starter', 8), p("A. Kramaric", "FWD", 83, 35, 'starter', 9), p("B. Petkovic", "FWD", 79, 30, 'starter', 10),
-        p("I. Grbic", "GK", 79, 28), p("J. Gvardiol", "DEF", 87, 24), p("L. Sucic", "MID", 81, 23), p("M. Pasalic", "MID", 81, 31), p("M. Orsic", "FWD", 80, 33)
-    ],
-    'SUI': [
-        p("Y. Sommer", "GK", 85, 37, 'starter', 0), p("S. Widmer", "DEF", 80, 32, 'starter', 1), p("M. Akanji", "DEF", 86, 30, 'starter', 2), p("F. Schar", "DEF", 83, 34, 'starter', 3), p("R. Rodriguez", "DEF", 81, 34, 'starter', 4),
-        p("G. Xhaka", "MID", 85, 33, 'starter', 5), p("D. Freuler", "MID", 82, 33, 'starter', 6), p("V. Steffen", "MID", 79, 30, 'starter', 7),
-        p("R. Vargas", "FWD", 82, 27, 'starter', 8), p("B. Embolo", "FWD", 81, 29, 'starter', 9), p("H. Seferovic", "FWD", 79, 34, 'starter', 10),
-        p("G. Kobel", "GK", 84, 28), p("K. Elvedi", "DEF", 82, 30), p("S. Zuber", "MID", 80, 34), p("A. Rrudhani", "FWD", 78, 27), p("Z. Amdouni", "FWD", 79, 26)
-    ],
-    'POL': [
-        p("W. Szczesny", "GK", 85, 36, 'starter', 0), p("M. Cash", "DEF", 80, 29, 'starter', 1), p("J. Bednarek", "DEF", 82, 30, 'starter', 2), p("B. Salamon", "DEF", 78, 34, 'starter', 3), p("T. Bereszynski", "DEF", 78, 34, 'starter', 4),
-        p("K. Bielik", "MID", 78, 28, 'starter', 5), p("P. Zielinski", "MID", 85, 32, 'starter', 6), p("G. Krychowiak", "MID", 80, 37, 'starter', 7),
-        p("P. Frankowski", "FWD", 80, 30, 'starter', 8), p("R. Lewandowski", "FWD", 90, 38, 'starter', 9), p("K. Swiderski", "FWD", 79, 29, 'starter', 10),
-        p("B. Dragowski", "GK", 79, 28), p("M. Kiwior", "DEF", 81, 25), p("S. Skrzypczak", "MID", 76, 22), p("A. Buksa", "FWD", 78, 29), p("D. Szymanski", "FWD", 79, 26)
-    ],
-    'SRB': [
-        p("P. Rajkovic", "GK", 83, 31, 'starter', 0), p("N. Milenkovic", "DEF", 83, 28, 'starter', 1), p("S. Pavlovic", "DEF", 81, 24, 'starter', 2), p("S. Babic", "DEF", 78, 30, 'starter', 3), p("A. Zivkovic", "DEF", 78, 29, 'starter', 4),
-        p("N. Gudelj", "MID", 80, 34, 'starter', 5), p("S. Milinkovic-Savic", "MID", 87, 31, 'starter', 6), p("D. Tadic", "MID", 82, 37, 'starter', 7),
-        p("F. Kostic", "FWD", 82, 32, 'starter', 8), p("A. Mitrovic", "FWD", 87, 31, 'starter', 9), p("D. Vlahovic", "FWD", 87, 26, 'starter', 10),
-        p("M. Dmitrovic", "GK", 80, 33), p("S. Pavlovic", "DEF", 84, 23), p("S. Lazovic", "MID", 79, 36), p("S. Lukic", "MID", 79, 30), p("L. Jovic", "FWD", 80, 29)
-    ],
-    'TUR': [
-        p("A. Bayindir", "GK", 81, 28, 'starter', 0), p("Z. Celik", "DEF", 80, 28, 'starter', 1), p("S. Soyuncu", "DEF", 82, 29, 'starter', 2), p("K. Ayhan", "DEF", 79, 32, 'starter', 3), p("F. Kadioglu", "DEF", 82, 28, 'starter', 4),
-        p("H. Calhanoglu", "MID", 86, 33, 'starter', 5), p("S. Ozcan", "MID", 80, 29, 'starter', 6), p("K. Yokuslu", "MID", 79, 34, 'starter', 7),
-        p("K. Akturkoglu", "FWD", 82, 28, 'starter', 8), p("B. Yilmaz", "FWD", 82, 40, 'starter', 9), p("A. Guler", "FWD", 85, 21, 'starter', 10),
-        p("U. Cakir", "GK", 78, 37), p("M. Demiral", "DEF", 83, 28), p("B. Dursun", "FWD", 78, 33), p("I. Ilkay", "MID", 76, 25), p("I. Undav", "FWD", 79, 28)
-    ],
-    'UKR': [
-        p("A. Lunin", "GK", 83, 26, 'starter', 0), p("Y. Konoplya", "DEF", 79, 29, 'starter', 1), p("M. Zabarnyi", "DEF", 83, 23, 'starter', 2), p("I. Matvienko", "DEF", 79, 30, 'starter', 3), p("O. Zinchenko", "DEF", 83, 29, 'starter', 4),
-        p("T. Stepanenko", "MID", 80, 36, 'starter', 5), p("M. Mudryk", "MID", 83, 25, 'starter', 6), p("V. Brazhko", "MID", 78, 23, 'starter', 7),
-        p("V. Tsygankov", "FWD", 82, 28, 'starter', 8), p("A. Dovbyk", "FWD", 85, 28, 'starter', 9), p("R. Yaremchuk", "FWD", 81, 30, 'starter', 10),
-        p("H. Bushchan", "GK", 80, 30), p("S. Kryvtsov", "DEF", 77, 33), p("V. Malinovskyi", "MID", 82, 32), p("Y. Yarmolenko", "FWD", 80, 37), p("O. Zubkov", "FWD", 78, 28)
-    ],
-    'USA': [
-        p("M. Turner", "GK", 82, 31, 'starter', 0), p("S. Dest", "DEF", 81, 25, 'starter', 1), p("C. Richards", "DEF", 80, 24, 'starter', 2), p("T. Ream", "DEF", 79, 38, 'starter', 3), p("A. Robinson", "DEF", 81, 31, 'starter', 4),
-        p("T. Adams", "MID", 83, 27, 'starter', 5), p("W. McKennie", "MID", 81, 27, 'starter', 6), p("Y. Musah", "MID", 82, 23, 'starter', 7),
-        p("T. Weah", "FWD", 80, 25, 'starter', 8), p("C. Pulisic", "FWD", 86, 27, 'starter', 9), p("F. Balogun", "FWD", 82, 25, 'starter', 10),
-        p("E. Horvath", "GK", 79, 29), p("J. Sargent", "FWD", 80, 25), p("B. Aaronson", "MID", 79, 25), p("G. Reyna", "MID", 79, 23), p("R. Pepi", "FWD", 79, 24)
-    ],
-    'MEX': [
-        p("G. Ochoa", "GK", 82, 40, 'starter', 0), p("J. Sanchez", "DEF", 78, 26, 'starter', 1), p("C. Montes", "DEF", 80, 28, 'starter', 2), p("H. Moreno", "DEF", 79, 33, 'starter', 3), p("G. Gallardo", "DEF", 77, 26, 'starter', 4),
-        p("E. Guardado", "MID", 79, 39, 'starter', 5), p("O. Pineda", "MID", 80, 30, 'starter', 6), p("S. Herrera", "MID", 80, 33, 'starter', 7),
-        p("H. Lozano", "FWD", 83, 31, 'starter', 8), p("R. Jimenez", "FWD", 83, 36, 'starter', 9), p("A. Vega", "FWD", 80, 28, 'starter', 10),
-        p("A. Talavera", "GK", 78, 39), p("G. Araujo", "DEF", 79, 28), p("C. Rodriguez", "MID", 81, 33), p("O. Antuna", "FWD", 78, 28), p("S. Gimenez", "FWD", 82, 25)
-    ],
-    'CAN': [
-        p("M. Crepeau", "GK", 80, 32, 'starter', 0), p("R. Adekugbe", "DEF", 77, 29, 'starter', 1), p("M. Bombito", "DEF", 79, 23, 'starter', 2), p("K. Miller", "DEF", 78, 26, 'starter', 3), p("C. Vitoria", "DEF", 78, 26, 'starter', 4),
-        p("S. Eustaquio", "MID", 81, 28, 'starter', 5), p("I. Kone", "MID", 80, 24, 'starter', 6), p("M. Kaye", "MID", 78, 29, 'starter', 7),
-        p("T. Buchanan", "FWD", 82, 26, 'starter', 8), p("A. Davies", "DEF", 87, 25, 'starter', 9), p("J. David", "FWD", 85, 26, 'starter', 10),
-        p("J. Pantemis", "GK", 77, 26), p("A. Johnston", "DEF", 79, 25), p("L. Larin", "FWD", 79, 31), p("J. Shaffelburg", "FWD", 77, 26), p("A. Henry", "DEF", 77, 28)
-    ],
-    'URU': [
-        p("S. Rochet", "GK", 82, 30, 'starter', 0), p("N. Nandez", "DEF", 80, 30, 'starter', 1), p("S. Coates", "DEF", 80, 34, 'starter', 2), p("R. Araujo", "DEF", 85, 26, 'starter', 3), p("M. Olivera", "DEF", 82, 27, 'starter', 4),
-        p("T. Vecino", "MID", 80, 35, 'starter', 5), p("F. Valverde", "MID", 88, 27, 'starter', 6), p("R. Bentancur", "MID", 84, 28, 'starter', 7),
-        p("F. Torres", "FWD", 79, 34, 'starter', 8), p("L. Suarez", "FWD", 82, 40, 'starter', 9), p("D. Nunez", "FWD", 87, 26, 'starter', 10),
-        p("F. Muslera", "GK", 79, 39), p("J. Gimenez", "DEF", 83, 31), p("N. Pellistri", "FWD", 80, 25), p("G. De Arrascaeta", "MID", 82, 31), p("B. Arce", "FWD", 78, 24)
-    ],
-    'COL': [
-        p("C. Vargas", "GK", 82, 33, 'starter', 0), p("D. Munoz", "DEF", 81, 29, 'starter', 1), p("Y. Mina", "DEF", 82, 31, 'starter', 2), p("D. Sanchez", "DEF", 81, 27, 'starter', 3), p("J. Mojica", "DEF", 79, 31, 'starter', 4),
-        p("M. Caicedo", "MID", 85, 24, 'starter', 5), p("R. De La Rosa", "MID", 78, 27, 'starter', 6), p("J. Cuadrado", "MID", 80, 38, 'starter', 7),
-        p("L. Sinisterra", "FWD", 82, 26, 'starter', 8), p("R. Falcao", "FWD", 79, 40, 'starter', 9), p("L. Diaz", "FWD", 86, 28, 'starter', 10),
-        p("D. Ospina", "GK", 83, 38), p("S. Arias", "DEF", 79, 34), p("J. Lerma", "MID", 80, 32), p("J. Rodriguez", "MID", 83, 34), p("B. Borre", "FWD", 80, 29)
-    ],
-    'ECU': [
-        p("H. Dominguez", "GK", 78, 30, 'starter', 0), p("A. Preciado", "DEF", 79, 26, 'starter', 1), p("P. Hincapie", "DEF", 82, 23, 'starter', 2), p("F. Torres", "DEF", 78, 28, 'starter', 3), p("P. Estupinan", "DEF", 82, 27, 'starter', 4),
-        p("M. Caicedo", "MID", 84, 23, 'starter', 5), p("C. Gruezo", "MID", 78, 29, 'starter', 6), p("A. Mena", "MID", 76, 36, 'starter', 7),
-        p("J. Plata", "FWD", 80, 25, 'starter', 8), p("E. Valencia", "FWD", 80, 36, 'starter', 9), p("G. Cifuentes", "FWD", 79, 27, 'starter', 10),
-        p("A. Ortiz", "GK", 76, 26), p("A. Arboleda", "DEF", 79, 33), p("J. Ibarra", "MID", 78, 25), p("A. Cabezas", "FWD", 79, 22), p("K. Rodriguez", "FWD", 75, 32)
-    ],
-    'CHI': [
-        p("G. Arias", "GK", 80, 37, 'starter', 0), p("M. Isla", "DEF", 77, 38, 'starter', 1), p("G. Medel", "DEF", 79, 39, 'starter', 2), p("P. Mayer", "DEF", 77, 26, 'starter', 3), p("B. Mena", "DEF", 78, 33, 'starter', 4),
-        p("E. Pulgar", "MID", 80, 32, 'starter', 5), p("C. Aranguiz", "MID", 80, 37, 'starter', 6), p("V. Davila", "MID", 77, 28, 'starter', 7),
-        p("B. Valdez", "FWD", 78, 25, 'starter', 8), p("A. Sanchez", "FWD", 80, 37, 'starter', 9), p("C. Palacios", "FWD", 79, 24, 'starter', 10),
-        p("B. Cortez", "GK", 76, 29), p("G. Suazo", "FWD", 78, 25), p("N. Castillo", "MID", 77, 25), p("L. Abarca", "FWD", 76, 22), p("A. Orellana", "MID", 77, 22)
-    ],
-    'PER': [
-        p("P. Gallese", "GK", 79, 37, 'starter', 0), p("L. Advincula", "DEF", 78, 35, 'starter', 1), p("C. Zambrano", "DEF", 77, 35, 'starter', 2), p("A. Callens", "DEF", 77, 34, 'starter', 3), p("M. Trauco", "DEF", 77, 34, 'starter', 4),
-        p("R. Tapia", "MID", 78, 30, 'starter', 5), p("C. Aquino", "MID", 77, 32, 'starter', 6), p("Y. Yotun", "MID", 78, 36, 'starter', 7),
-        p("A. Flores", "FWD", 78, 28, 'starter', 8), p("G. Lapadula", "FWD", 78, 36, 'starter', 9), p("E. Pena", "FWD", 77, 25, 'starter', 10),
-        p("C. Caceda", "GK", 75, 31), p("A. Sanchez", "DEF", 76, 30), p("P. Cueva", "MID", 79, 33), p("Y. Cueva", "MID", 76, 30), p("B. Palacios", "FWD", 76, 24)
-    ],
-    'BOL': [
-        p("G. Viscarra", "GK", 74, 32, 'starter', 0), p("L. Haquin", "DEF", 73, 27, 'starter', 1), p("A. Jusino", "DEF", 74, 27, 'starter', 2), p("J. Sagredo", "DEF", 73, 30, 'starter', 3), p("M. Algaranaz", "DEF", 72, 33, 'starter', 4),
-        p("M. Justiniano", "MID", 75, 29, 'starter', 5), p("E. Saavedra", "MID", 73, 28, 'starter', 6), p("C. Fernandez", "MID", 73, 30, 'starter', 7),
-        p("J. Arce", "FWD", 74, 29, 'starter', 8), p("M. Vaca", "FWD", 75, 28, 'starter', 9), p("A. Fernandez", "FWD", 72, 28, 'starter', 10),
-        p("C. Lampe", "GK", 76, 40), p("D. Wayar", "DEF", 71, 34), p("R. Raldes", "MID", 72, 25), p("J. Campos", "FWD", 72, 26), p("B. Alanes", "FWD", 73, 23)
-    ],
-    'PAR': [
-        p("A. Silva", "GK", 77, 28, 'starter', 0), p("R. Rojas", "DEF", 77, 29, 'starter', 1), p("G. Gomez", "DEF", 78, 29, 'starter', 2), p("F. Balbuena", "DEF", 79, 35, 'starter', 3), p("J. Alonso", "DEF", 76, 32, 'starter', 4),
-        p("M. Villasanti", "MID", 77, 27, 'starter', 5), p("A. Cubas", "MID", 77, 28, 'starter', 6), p("R. Riveros", "MID", 75, 31, 'starter', 7),
-        p("M. Almiron", "FWD", 82, 32, 'starter', 8), p("R. Sanabria", "FWD", 79, 29, 'starter', 9), p("G. Enciso", "FWD", 79, 23, 'starter', 10),
-        p("D. Barreto", "GK", 73, 33), p("J. Mereles", "DEF", 74, 26), p("A. Romero", "MID", 75, 26), p("C. Alonso", "FWD", 76, 27), p("A. Avalos", "FWD", 74, 29)
-    ],
-    'VEN': [
-        p("W. Farinango", "GK", 76, 28, 'starter', 0), p("A. Gonzalez", "DEF", 76, 27, 'starter', 1), p("O. Gonzalez", "DEF", 78, 31, 'starter', 2), p("G. Romero", "DEF", 76, 28, 'starter', 3), p("L. Mago", "DEF", 75, 26, 'starter', 4),
-        p("T. Rincon", "MID", 78, 37, 'starter', 5), p("J. Martinez", "MID", 78, 29, 'starter', 6), p("Y. Machis", "MID", 78, 30, 'starter', 7),
-        p("D. Machis", "FWD", 79, 30, 'starter', 8), p("Y. Soteldo", "FWD", 81, 27, 'starter', 9), p("S. Cordova", "FWD", 79, 28, 'starter', 10),
-        p("J. Angulo", "GK", 74, 31), p("A. Osorio", "DEF", 74, 26), p("J. Ramirez", "MID", 76, 24), p("E. Herrera", "MID", 76, 29), p("J. Navarro", "FWD", 75, 24)
-    ],
-    'PAN': [
-        p("L. Mejia", "GK", 76, 28, 'starter', 0), p("M. Murillo", "DEF", 80, 24, 'starter', 1), p("E. Davis", "DEF", 77, 37, 'starter', 2), p("H. Dominguez", "DEF", 75, 31, 'starter', 3), p("C. Miller", "DEF", 75, 29, 'starter', 4),
-        p("A. Murillo", "MID", 78, 26, 'starter', 5), p("A. Godoy", "MID", 76, 30, 'starter', 6), p("F. Benitez", "MID", 74, 30, 'starter', 7),
-        p("J. Rodriguez", "FWD", 77, 29, 'starter', 8), p("B. Asprilla", "FWD", 77, 23, 'starter', 9), p("R. Torres", "FWD", 76, 29, 'starter', 10),
-        p("J. Penedo", "GK", 73, 44), p("J. Escobar", "DEF", 74, 32), p("G. Torres", "MID", 76, 24), p("M. Tejada", "FWD", 75, 33), p("J. Fajardo", "FWD", 73, 28)
-    ],
-    'CRC': [
-        p("K. Navas", "GK", 85, 39, 'starter', 0), p("C. Martinez", "DEF", 76, 32, 'starter', 1), p("O. Duarte", "DEF", 77, 34, 'starter', 2), p("F. Calvo", "DEF", 76, 31, 'starter', 3), p("B. Oviedo", "DEF", 80, 25, 'starter', 4),
-        p("C. Borges", "MID", 78, 31, 'starter', 5), p("Y. Tejeda", "MID", 77, 33, 'starter', 6), p("R. Galo", "MID", 75, 31, 'starter', 7),
-        p("J. Venegas", "FWD", 77, 33, 'starter', 8), p("C. Campbell", "FWD", 79, 30, 'starter', 9), p("A. Contreras", "FWD", 76, 25, 'starter', 10),
-        p("L. Moreira", "GK", 75, 26), p("K. Waston", "DEF", 77, 37), p("D. Salas", "MID", 75, 25), p("J. Ruiz", "FWD", 76, 27), p("J. Mora", "FWD", 77, 30)
-    ],
-    'HON': [
-        p("L. Lopez", "GK", 74, 32, 'starter', 0), p("M. Garcia", "DEF", 73, 29, 'starter', 1), p("M. Figueroa", "DEF", 74, 25, 'starter', 2), p("O. Bonilla", "DEF", 75, 27, 'starter', 3), p("E. Maldonado", "DEF", 73, 31, 'starter', 4),
-        p("R. Aceituno", "MID", 74, 30, 'starter', 5), p("L. Palma", "MID", 78, 23, 'starter', 6), p("A. Lozano", "MID", 74, 33, 'starter', 7),
-        p("M. Pereira", "FWD", 75, 29, 'starter', 8), p("R. Quioto", "FWD", 78, 30, 'starter', 9), p("C. Pavon", "FWD", 75, 28, 'starter', 10),
-        p("D. Valladares", "GK", 72, 26), p("G. Garcia", "DEF", 72, 28), p("J. Arriaga", "MID", 73, 22), p("M. Cue", "FWD", 73, 27), p("D. Menjiva", "FWD", 72, 26)
-    ],
-    'JPN': [
-        p("S. Gonda", "GK", 80, 35, 'starter', 0), p("H. Sakai", "DEF", 78, 36, 'starter', 1), p("K. Itakura", "DEF", 82, 29, 'starter', 2), p("T. Yoshida", "DEF", 79, 37, 'starter', 3), p("Y. Nagatomo", "DEF", 78, 39, 'starter', 4),
-        p("W. Endo", "MID", 82, 33, 'starter', 5), p("J. Ito", "MID", 79, 28, 'starter', 6), p("H. Morita", "MID", 80, 30, 'starter', 7),
-        p("K. Mitoma", "FWD", 83, 28, 'starter', 8), p("D. Ito", "FWD", 82, 26, 'starter', 9), p("T. Minamino", "FWD", 80, 31, 'starter', 10),
-        p("D. Schmidt", "GK", 78, 31), p("K. Tomiyasu", "DEF", 82, 27), p("R. Kamada", "MID", 81, 29), p("T. Kubo", "MID", 82, 25), p("H. Furuhashi", "FWD", 81, 30)
+        p("V. Mothwa", "GK", 72, 34), p("B. Petersen", "GK", 70, 29),
+        p("N. Sibisi", "DEF", 74, 29), p("S. Mobbie", "DEF", 73, 25), p("L. Sesibo", "DEF", 72, 27), p("T. Mathoho", "DEF", 75, 35),
+        p("J. Adams", "MID", 74, 23), p("E. Zungu", "MID", 76, 31), p("S. Lorch", "MID", 75, 32), p("K. Dolly", "MID", 76, 31),
+        p("L. Lepasa", "FWD", 74, 28), p("D. Lakay", "FWD", 73, 28), p("B. Foster", "FWD", 72, 26), p("T. de Reuck", "FWD", 71, 28), p("S. Mkhize", "FWD", 73, 24)
     ],
     'KOR': [
         p("S. Jo", "GK", 79, 33, 'starter', 0), p("M. Kim", "DEF", 80, 29, 'starter', 1), p("Y. Kim", "DEF", 87, 29, 'starter', 2), p("T. Kwon", "DEF", 78, 30, 'starter', 3), p("K. Lee", "DEF", 78, 33, 'starter', 4),
         p("W. Jung", "MID", 79, 34, 'starter', 5), p("I. Lee", "MID", 80, 30, 'starter', 6), p("S. Hwang", "MID", 82, 29, 'starter', 7),
         p("C. Kwon", "FWD", 80, 30, 'starter', 8), p("H. Son", "FWD", 89, 34, 'starter', 9), p("H. Hwang", "FWD", 82, 29, 'starter', 10),
-        p("H. Kim", "GK", 76, 27), p("J. Cho", "DEF", 78, 24), p("K. Jung", "MID", 79, 28), p("B. Lee", "FWD", 79, 26), p("S. Oh", "FWD", 78, 26)
+        p("H. Kim", "GK", 76, 27), p("B. Kim", "GK", 72, 24),
+        p("J. Cho", "DEF", 78, 24), p("D. Kim", "DEF", 76, 28), p("J. Lee", "DEF", 75, 26), p("Y. Jeong", "DEF", 74, 25),
+        p("K. Jung", "MID", 79, 28), p("S. Back", "MID", 77, 27), p("J. Paik", "MID", 76, 26), p("C. Lee", "MID", 75, 24),
+        p("B. Lee", "FWD", 79, 26), p("S. Oh", "FWD", 78, 26), p("U. Cho", "FWD", 77, 25), p("J. Hwang", "FWD", 76, 23), p("K. Um", "FWD", 75, 27)
     ],
-    'KSA': [
-        p("M. Al-Owais", "GK", 78, 33, 'starter', 0), p("S. Al-Ghannam", "DEF", 76, 30, 'starter', 1), p("A. Al-Amri", "DEF", 77, 29, 'starter', 2), p("A. Al-Burayk", "DEF", 78, 30, 'starter', 3), p("Y. Al-Shahrani", "DEF", 76, 31, 'starter', 4),
-        p("M. Al-Faraj", "MID", 78, 34, 'starter', 5), p("A. Al-Malki", "MID", 77, 27, 'starter', 6), p("H. Kanno", "MID", 79, 30, 'starter', 7),
-        p("A. Al-Dawsari", "FWD", 80, 34, 'starter', 8), p("F. Al-Bulayhi", "FWD", 77, 33, 'starter', 9), p("S. Al-Dawsari", "FWD", 82, 33, 'starter', 10),
-        p("Y. Al-Mosailem", "GK", 75, 29), p("A. Al-Hassan", "DEF", 76, 25), p("N. Al-Aqidi", "MID", 75, 25), p("M. Al-Qahtani", "FWD", 77, 37), p("A. Al-Hamdan", "FWD", 79, 27)
+    'CZE': [
+        p("J. Stanek", "GK", 79, 27, 'starter', 0), p("V. Coufal", "DEF", 79, 32, 'starter', 1), p("T. Holes", "DEF", 78, 31, 'starter', 2), p("O. Celustka", "DEF", 77, 34, 'starter', 3), p("J. Boril", "DEF", 76, 32, 'starter', 4),
+        p("T. Soucek", "MID", 84, 30, 'starter', 5), p("L. Provod", "MID", 79, 27, 'starter', 6), p("A. Barak", "MID", 80, 30, 'starter', 7),
+        p("M. Sadilek", "FWD", 77, 25, 'starter', 8), p("P. Schick", "FWD", 85, 29, 'starter', 9), p("A. Hlozek", "FWD", 80, 23, 'starter', 10),
+        p("T. Vaclik", "GK", 76, 35), p("M. Kovar", "GK", 74, 25),
+        p("D. Zima", "DEF", 75, 24), p("T. Kalas", "DEF", 76, 32), p("P. Kaderabek", "DEF", 77, 32), p("L. Hancko", "DEF", 78, 26),
+        p("V. Darida", "MID", 78, 34), p("J. Kuchta", "MID", 76, 27), p("L. Cerv", "MID", 75, 25), p("M. Jankto", "MID", 76, 30),
+        p("J. Pesek", "FWD", 76, 26), p("M. Cajuste", "FWD", 75, 25), p("T. Cvancara", "FWD", 77, 24), p("D. Jurasek", "FWD", 74, 23), p("V. Sykora", "FWD", 75, 26)
     ],
-    'IRN': [
-        p("A. Beiranvand", "GK", 80, 33, 'starter', 0), p("R. Rezaeian", "DEF", 78, 35, 'starter', 1), p("E. Pouraliganji", "DEF", 78, 33, 'starter', 2), p("M. Hosseini", "DEF", 77, 30, 'starter', 3), p("A. Hajsafi", "DEF", 79, 37, 'starter', 4),
-        p("S. Ezatolahi", "MID", 78, 28, 'starter', 5), p("A. Noorafkan", "MID", 76, 30, 'starter', 6), p("M. Nourianzadeh", "MID", 77, 28, 'starter', 7),
-        p("M. Ghoddos", "FWD", 79, 32, 'starter', 8), p("M. Taremi", "FWD", 84, 33, 'starter', 9), p("S. Azmoun", "FWD", 83, 31, 'starter', 10),
-        p("O. Noorafkan", "GK", 75, 27), p("M. Hosseini", "DEF", 76, 29), p("O. Karimi", "MID", 77, 25), p("A. Ansarifard", "FWD", 78, 36), p("V. Amiri", "FWD", 77, 31)
+
+    // ======= GROUPE B =======
+    'CAN': [
+        p("M. Crepeau", "GK", 79, 33, 'starter', 0), p("A. Davies", "DEF", 87, 24, 'starter', 1), p("K. Miller", "DEF", 80, 24, 'starter', 2), p("S. Vitoria", "DEF", 78, 28, 'starter', 3), p("R. Adekugbe", "DEF", 77, 29, 'starter', 4),
+        p("S. Eustaquio", "MID", 82, 27, 'starter', 5), p("A. Laryea", "MID", 79, 29, 'starter', 6), p("I. Osorio", "MID", 79, 26, 'starter', 7),
+        p("J. David", "FWD", 86, 25, 'starter', 8), p("C. Larin", "FWD", 81, 29, 'starter', 9), p("T. Buchanan", "FWD", 82, 25, 'starter', 10),
+        p("D. Borjan", "GK", 76, 37), p("J. St. Clair", "GK", 72, 23),
+        p("M. Bombito", "DEF", 76, 23), p("D. Henry", "DEF", 75, 28), p("J. Tabla", "DEF", 74, 26), p("K. Fraser", "DEF", 77, 30),
+        p("M. Choiniere", "MID", 76, 23), p("D. Cavallini", "MID", 77, 30), p("R. Cornelius", "MID", 75, 25), p("J. Arfield", "MID", 78, 36),
+        p("A. Soteldo", "FWD", 79, 27), p("L. Cavallini", "FWD", 76, 32), p("C. Ugbo", "FWD", 77, 26), p("N. Ream", "FWD", 74, 37), p("S. Vines", "FWD", 75, 27)
     ],
-    'IRQ': [
-        p("J. Hashem", "GK", 74, 27, 'starter', 0), p("A. Karrar", "DEF", 73, 28, 'starter', 1), p("A. Adnan", "DEF", 75, 30, 'starter', 2), p("A. Zaid", "DEF", 73, 26, 'starter', 3), p("M. Ameen", "DEF", 73, 29, 'starter', 4),
-        p("A. Ali", "MID", 76, 28, 'starter', 5), p("A. Kareem", "MID", 74, 27, 'starter', 6), p("A. Waleed", "MID", 74, 29, 'starter', 7),
-        p("Y. Jabbar", "FWD", 75, 28, 'starter', 8), p("A. Hassan", "FWD", 76, 30, 'starter', 9), p("H. Shaker", "FWD", 74, 31, 'starter', 10),
-        p("R. Mahdi", "GK", 71, 29), p("A. Saeed", "DEF", 72, 25), p("A. Jassim", "MID", 73, 26), p("S. Hamid", "FWD", 73, 27), p("A. Salam", "FWD", 72, 25)
+    'BIH': [
+        p("I. Piric", "GK", 75, 28, 'starter', 0), p("S. Kolasinac", "DEF", 79, 33, 'starter', 1), p("E. Sanicanin", "DEF", 77, 27, 'starter', 2), p("O. Civic", "DEF", 76, 28, 'starter', 3), p("M. Kvrzic", "DEF", 75, 26, 'starter', 4),
+        p("M. Pjanic", "MID", 84, 35, 'starter', 5), p("S. Krunic", "MID", 79, 31, 'starter', 6), p("A. Hadziahmetovic", "MID", 77, 26, 'starter', 7),
+        p("E. Dzeko", "FWD", 82, 39, 'starter', 8), p("S. Prevljak", "FWD", 78, 29, 'starter', 9), p("E. Rahimic", "FWD", 76, 27, 'starter', 10),
+        p("A. Sehic", "GK", 73, 36), p("N. Avdukic", "GK", 70, 24),
+        p("A. Cipetic", "DEF", 74, 27), p("I. Kalaica", "DEF", 73, 25), p("H. Besic", "DEF", 75, 32), p("D. Saric", "DEF", 74, 29),
+        p("L. Menalo", "MID", 76, 28), p("A. Hasic", "MID", 74, 24), p("D. Vrancic", "MID", 75, 33), p("E. Tahirovic", "MID", 76, 21),
+        p("A. Hodzic", "FWD", 75, 30), p("N. Bilbija", "FWD", 74, 32), p("I. Plagnje", "FWD", 73, 25), p("H. Duljevic", "FWD", 74, 28), p("D. Husic", "FWD", 72, 24)
+    ],
+    'QAT': [
+        p("M. Barsham", "GK", 76, 31, 'starter', 0), p("P. Correia", "DEF", 75, 30, 'starter', 1), p("B. Hassan", "DEF", 76, 31, 'starter', 2), p("T. Salman", "DEF", 74, 28, 'starter', 3), p("H. Ahmed", "DEF", 73, 27, 'starter', 4),
+        p("K. Boudiaf", "MID", 77, 31, 'starter', 5), p("A. Hatem", "MID", 76, 29, 'starter', 6), p("A. Ali", "MID", 74, 25, 'starter', 7),
+        p("A. Afif", "FWD", 80, 28, 'starter', 8), p("A. Almoez", "FWD", 79, 28, 'starter', 9), p("H. Ismail", "FWD", 75, 27, 'starter', 10),
+        p("S. Al Sheeb", "GK", 72, 34), p("M. Gaber", "GK", 68, 22),
+        p("R. Al Haydos", "DEF", 71, 34), p("M. Waad", "DEF", 72, 26), p("A. Ro Ro", "DEF", 70, 29), p("T. Mohammed", "DEF", 71, 24),
+        p("O. Khribin", "MID", 73, 29), p("A. Hamid", "MID", 71, 25), p("K. Salem", "MID", 72, 27), p("F. Munir", "MID", 70, 23),
+        p("A. Madibo", "FWD", 74, 26), p("M. Muntari", "FWD", 75, 29), p("Y. Ahmed", "FWD", 71, 24), p("A. Romero", "FWD", 72, 28), p("S. Koroma", "FWD", 70, 22)
+    ],
+    'SUI': [
+        p("Y. Sommer", "GK", 85, 36, 'starter', 0), p("S. Widmer", "DEF", 81, 31, 'starter', 1), p("M. Akanji", "DEF", 85, 29, 'starter', 2), p("F. Schar", "DEF", 83, 33, 'starter', 3), p("R. Rodriguez", "DEF", 82, 32, 'starter', 4),
+        p("G. Xhaka", "MID", 85, 32, 'starter', 5), p("R. Freuler", "MID", 82, 32, 'starter', 6), p("D. Zakaria", "MID", 81, 28, 'starter', 7),
+        p("X. Shaqiri", "FWD", 82, 33, 'starter', 8), p("B. Embolo", "FWD", 83, 28, 'starter', 9), p("N. Amdouni", "FWD", 79, 27, 'starter', 10),
+        p("G. Kobel", "GK", 82, 27), p("P. Mvogo", "GK", 76, 30),
+        p("E. Benito", "DEF", 78, 32), p("K. Mbabu", "DEF", 79, 30), p("N. Elvedi", "DEF", 82, 28), p("L. Stergiou", "DEF", 75, 22),
+        p("M. Zuber", "MID", 79, 32), p("F. Frei", "MID", 78, 35), p("V. Steffen", "MID", 77, 28), p("C. Fassnacht", "MID", 79, 30),
+        p("H. Seferovic", "FWD", 79, 32), p("Z. Amdouni", "FWD", 77, 25), p("M. Jashari", "FWD", 76, 22), p("A. Ndoye", "FWD", 78, 24), p("L. Okafor", "FWD", 80, 25)
+    ],
+
+    // ======= GROUPE C =======
+    'BRA': [
+        p("A. Becker", "GK", 91, 32, 'starter', 0), p("D. Alves", "DEF", 79, 41, 'starter', 1), p("M. Militao", "DEF", 88, 27, 'starter', 2), p("G. Magalhaes", "DEF", 85, 27, 'starter', 3), p("A. Telles", "DEF", 82, 31, 'starter', 4),
+        p("C. Paqueta", "MID", 87, 28, 'starter', 5), p("F. Guimaraes", "MID", 85, 27, 'starter', 6), p("C. Gomes", "MID", 83, 26, 'starter', 7),
+        p("R. Jesus", "FWD", 86, 28, 'starter', 8), p("V. Junior", "FWD", 92, 24, 'starter', 9), p("R. Firmino", "FWD", 83, 33, 'starter', 10),
+        p("W. Alisson", "GK", 85, 32), p("E. Santos", "GK", 76, 30),
+        p("D. Danilo", "DEF", 83, 33), p("A. Marquinhos", "DEF", 88, 30), p("T. Silva", "DEF", 84, 41), p("B. Bremer", "DEF", 85, 28),
+        p("F. Casemiro", "MID", 87, 33), p("B. Guimaraes", "MID", 85, 27), p("E. Rodrigues", "MID", 80, 24), p("A. Arthur", "MID", 81, 28),
+        p("A. Rodrygo", "FWD", 86, 24), p("G. Martinelli", "FWD", 85, 23), p("N. Neymar", "FWD", 90, 33), p("E. Cunha", "FWD", 82, 26), p("A. Antony", "FWD", 81, 25)
+    ],
+    'MAR': [
+        p("Y. Bounou", "GK", 86, 34, 'starter', 0), p("A. Hakimi", "DEF", 88, 27, 'starter', 1), p("N. Aguerd", "DEF", 83, 29, 'starter', 2), p("R. Saiss", "DEF", 80, 35, 'starter', 3), p("N. Mazraoui", "DEF", 84, 28, 'starter', 4),
+        p("S. Amrabat", "MID", 84, 29, 'starter', 5), p("A. Ounahi", "MID", 81, 25, 'starter', 6), p("B. Diaz", "MID", 85, 26, 'starter', 7),
+        p("H. Ziyech", "FWD", 83, 32, 'starter', 8), p("Y. En-Nesyri", "FWD", 84, 28, 'starter', 9), p("A. Adli", "FWD", 80, 25, 'starter', 10),
+        p("Munir", "GK", 77, 36), p("A. Tagnaouti", "GK", 74, 29),
+        p("A. Masina", "DEF", 76, 31), p("A. Dari", "DEF", 78, 27), p("I. Attiat-Allah", "DEF", 77, 27), p("B. Benoun", "DEF", 76, 29),
+        p("A. Harit", "MID", 80, 28), p("S. Amallah", "MID", 78, 29), p("I. Saiss", "MID", 76, 30), p("A. Onana", "MID", 79, 27),
+        p("S. Boufal", "FWD", 79, 32), p("A. El Kaabi", "FWD", 78, 32), p("Ez Abde", "FWD", 79, 24), p("A. Salah-Eddine", "FWD", 76, 24), p("I. Benhalib", "FWD", 75, 28)
+    ],
+    'HAI': [
+        p("J. Fenelon", "GK", 70, 29, 'starter', 0), p("A. Remy", "DEF", 71, 27, 'starter', 1), p("A. Joseph", "DEF", 72, 30, 'starter', 2), p("P. Lochard", "DEF", 70, 28, 'starter', 3), p("D. Chery", "DEF", 69, 26, 'starter', 4),
+        p("D. Angella", "MID", 73, 34, 'starter', 5), p("S. Barthelery", "MID", 72, 27, 'starter', 6), p("G. Guerrier", "MID", 71, 29, 'starter', 7),
+        p("F. Pierrot", "FWD", 76, 27, 'starter', 8), p("B. Celestin", "FWD", 73, 25, 'starter', 9), p("K. Jean-Louis", "FWD", 72, 24, 'starter', 10),
+        p("B. Hyppolite", "GK", 67, 27), p("R. Placide", "GK", 65, 37),
+        p("J. Alexandre", "DEF", 68, 25), p("D. Lamothe", "DEF", 69, 28), p("J. Geffrard", "DEF", 70, 26), p("N. Pierre", "DEF", 68, 24),
+        p("M. Bernadeau", "MID", 70, 26), p("A. Casseus", "MID", 71, 28), p("H. Tessier", "MID", 69, 25), p("C. Duroseau", "MID", 70, 30),
+        p("D. Beliard", "FWD", 71, 25), p("J. Noel", "FWD", 70, 23), p("R. Borgella", "FWD", 69, 27), p("C. Lherisson", "FWD", 71, 26), p("M. Paul", "FWD", 68, 22)
+    ],
+    'SCO': [
+        p("A. Gunn", "GK", 78, 29, 'starter', 0), p("A. Robertson", "DEF", 85, 31, 'starter', 1), p("G. Hanley", "DEF", 78, 33, 'starter', 2), p("J. Hendry", "DEF", 76, 29, 'starter', 3), p("N. Patterson", "DEF", 77, 24, 'starter', 4),
+        p("B. Gilmour", "MID", 81, 24, 'starter', 5), p("J. McGinn", "MID", 82, 30, 'starter', 6), p("C. McGregor", "MID", 80, 31, 'starter', 7),
+        p("L. Ferguson", "FWD", 80, 26, 'starter', 8), p("C. Adams", "FWD", 79, 29, 'starter', 9), p("K. Tierney", "FWD", 82, 27, 'starter', 10),
+        p("C. Gordon", "GK", 76, 41), p("Z. Marshall", "GK", 72, 28),
+        p("J. Taylor", "DEF", 75, 31), p("S. McKenna", "DEF", 76, 28), p("G. Porteous", "DEF", 75, 25), p("L. Cooper", "DEF", 77, 34),
+        p("S. Armstrong", "MID", 78, 29), p("J. Fleck", "MID", 77, 33), p("R. Jack", "MID", 76, 32), p("T. Turnbull", "MID", 76, 25),
+        p("A. Dykes", "FWD", 77, 29), p("R. Christie", "FWD", 79, 30), p("L. Grace", "FWD", 75, 23), p("S. Nisbet", "FWD", 76, 27), p("B. McKay", "FWD", 77, 26)
+    ],
+
+    // ======= GROUPE D =======
+    'USA': [
+        p("M. Turner", "GK", 82, 31, 'starter', 0), p("S. Dest", "DEF", 80, 25, 'starter', 1), p("T. Ream", "DEF", 78, 37, 'starter', 2), p("C. Richards", "DEF", 79, 25, 'starter', 3), p("A. Robinson", "DEF", 80, 31, 'starter', 4),
+        p("W. McKennie", "MID", 82, 26, 'starter', 5), p("T. Adams", "MID", 83, 26, 'starter', 6), p("Y. Musah", "MID", 81, 23, 'starter', 7),
+        p("C. Pulisic", "FWD", 87, 26, 'starter', 8), p("R. Weah", "FWD", 80, 24, 'starter', 9), p("F. Balogun", "FWD", 81, 24, 'starter', 10),
+        p("E. Horvath", "GK", 78, 29), p("P. Schulte", "GK", 73, 26),
+        p("J. Scally", "DEF", 76, 23), p("M. Vines", "DEF", 77, 28), p("B. Aaronson", "DEF", 75, 24), p("M. Miazga", "DEF", 77, 30),
+        p("L. Acosta", "MID", 78, 33), p("G. Reyna", "MID", 79, 22), p("K. Paredes", "MID", 76, 21), p("D. Roldan", "MID", 77, 30),
+        p("J. Ferreira", "FWD", 78, 26), p("J. Morris", "FWD", 77, 29), p("S. Aaronson", "FWD", 77, 23), p("D. Sargent", "FWD", 79, 25), p("H. Pepi", "FWD", 78, 23)
+    ],
+    'PAR': [
+        p("A. Silva", "GK", 75, 32, 'starter', 0), p("R. Rojas", "DEF", 77, 29, 'starter', 1), p("F. Balbuena", "DEF", 79, 33, 'starter', 2), p("G. Gomez", "DEF", 76, 28, 'starter', 3), p("J. Alonso", "DEF", 74, 27, 'starter', 4),
+        p("M. Almiron", "MID", 81, 31, 'starter', 5), p("A. Cubas", "MID", 77, 28, 'starter', 6), p("R. Ojeda", "MID", 76, 26, 'starter', 7),
+        p("R. Sanabria", "FWD", 79, 29, 'starter', 8), p("A. Romero", "FWD", 80, 27, 'starter', 9), p("J. Enciso", "FWD", 78, 21, 'starter', 10),
+        p("M. Servian", "GK", 72, 30), p("J. Villar", "GK", 70, 25),
+        p("O. Romero", "DEF", 74, 28), p("J. Alderete", "DEF", 75, 27), p("J. Martinez", "DEF", 73, 25), p("R. Coronel", "DEF", 74, 30),
+        p("C. Bobadilla", "MID", 75, 34), p("Y. Villalba", "MID", 74, 29), p("J. Ramirez", "MID", 73, 24), p("A. Samudio", "MID", 74, 27),
+        p("C. Gimenez", "FWD", 76, 24), p("V. Diaz", "FWD", 75, 26), p("A. Villasanti", "FWD", 74, 25), p("I. Haedo Valdez", "FWD", 73, 37), p("B. Bareiro", "FWD", 75, 26)
     ],
     'AUS': [
         p("M. Ryan", "GK", 82, 34, 'starter', 0), p("N. Atkinson", "DEF", 78, 29, 'starter', 1), p("H. Souttar", "DEF", 81, 27, 'starter', 2), p("K. Rowles", "DEF", 78, 28, 'starter', 3), p("A. Behich", "DEF", 78, 33, 'starter', 4),
         p("A. Hrustic", "MID", 79, 28, 'starter', 5), p("R. McGree", "MID", 78, 27, 'starter', 6), p("J. Irvine", "MID", 79, 32, 'starter', 7),
         p("M. Leckie", "FWD", 79, 35, 'starter', 8), p("M. Boyle", "FWD", 78, 31, 'starter', 9), p("M. Duke", "FWD", 78, 30, 'starter', 10),
-        p("D. Vukovic", "GK", 78, 39), p("T. Degenek", "DEF", 79, 33), p("A. Mooy", "MID", 79, 36), p("C. Ikonomidis", "FWD", 78, 30), p("J. Maclaren", "FWD", 79, 33)
+        p("D. Vukovic", "GK", 78, 39), p("J. Redmayne", "GK", 74, 34),
+        p("T. Degenek", "DEF", 79, 33), p("A. Mooy", "DEF", 79, 36), p("J. Gomez", "DEF", 75, 24), p("B. Wright", "DEF", 74, 25),
+        p("C. Ikonomidis", "MID", 78, 30), p("R. Nabbout", "MID", 76, 32), p("B. Tilio", "MID", 77, 24), p("K. Zullo", "MID", 75, 33),
+        p("J. Maclaren", "FWD", 79, 33), p("A. Mabil", "FWD", 78, 29), p("M. Vidosic", "FWD", 75, 26), p("D. Ivanovic", "FWD", 74, 25), p("E. Garuccio", "FWD", 73, 27)
+    ],
+    'TUR': [
+        p("A. Bayindir", "GK", 80, 27, 'starter', 0), p("Z. Celik", "DEF", 80, 28, 'starter', 1), p("M. Demiral", "DEF", 83, 27, 'starter', 2), p("K. Ayhan", "DEF", 80, 30, 'starter', 3), p("F. Kadioglu", "DEF", 81, 25, 'starter', 4),
+        p("H. Calhanoglu", "MID", 86, 31, 'starter', 5), p("S. Ozcan", "MID", 79, 27, 'starter', 6), p("K. Akturkoglu", "MID", 80, 27, 'starter', 7),
+        p("A. Guler", "FWD", 82, 20, 'starter', 8), p("B. Yilmaz", "FWD", 81, 30, 'starter', 9), p("K. Icardi", "FWD", 80, 32, 'starter', 10),
+        p("U. Cakir", "GK", 76, 38), p("M. Gunok", "GK", 75, 35),
+        p("M. Kabak", "DEF", 78, 25), p("C. Ozkacar", "DEF", 77, 24), p("G. Muldur", "DEF", 78, 28), p("E. Soyuncu", "DEF", 81, 28),
+        p("O. Tufan", "MID", 79, 30), p("M. Yokuslu", "MID", 79, 30), p("I. Yuksek", "MID", 77, 24), p("D. Yazici", "MID", 79, 28),
+        p("K. Karaman", "FWD", 79, 31), p("B. Kokcu", "FWD", 80, 25), p("S. Unal", "FWD", 77, 28), p("Y. Yildiz", "FWD", 79, 20), p("E. Buyuk", "FWD", 76, 27)
+    ],
+
+    // ======= GROUPE E =======
+    'GER': [
+        p("M. Neuer", "GK", 85, 40, 'starter', 0), p("J. Kimmich", "DEF", 88, 31, 'starter', 1), p("A. Rudiger", "DEF", 86, 33, 'starter', 2), p("J. Tah", "DEF", 84, 29, 'starter', 3), p("D. Raum", "DEF", 82, 27, 'starter', 4),
+        p("R. Andrich", "MID", 82, 32, 'starter', 5), p("J. Wirtz", "MID", 91, 22, 'starter', 6), p("T. Muller", "MID", 84, 36, 'starter', 7),
+        p("I. Gundogan", "FWD", 85, 35, 'starter', 8), p("K. Havertz", "FWD", 86, 27, 'starter', 9), p("L. Sane", "FWD", 86, 30, 'starter', 10),
+        p("M. Flekken", "GK", 80, 32), p("O. Baumann", "GK", 78, 34),
+        p("B. Pavard", "DEF", 83, 29), p("T. Sule", "DEF", 82, 29), p("M. Mittelstadt", "DEF", 78, 24), p("W. Schlotterbeck", "DEF", 82, 28),
+        p("L. Goretzka", "MID", 84, 31), p("J. Musiala", "MID", 87, 23), p("F. Krul", "MID", 76, 24), p("C. Nkunku", "MID", 85, 28),
+        p("N. Fullkrug", "FWD", 83, 33), p("S. Gnabry", "FWD", 84, 30), p("F. Wirtz", "FWD", 80, 22), p("K. Adeyemi", "FWD", 80, 24), p("L. Nmecha", "FWD", 78, 26)
+    ],
+    'CUW': [
+        p("E. Feller", "GK", 70, 30, 'starter', 0), p("L. Bacuna", "DEF", 72, 32, 'starter', 1), p("C. van der Biezen", "DEF", 71, 29, 'starter', 2), p("R. Aarts", "DEF", 70, 28, 'starter', 3), p("K. Pinas", "DEF", 70, 27, 'starter', 4),
+        p("J. Bacuna", "MID", 76, 33, 'starter', 5), p("G. Marchena", "MID", 73, 30, 'starter', 6), p("E. Smeets", "MID", 72, 28, 'starter', 7),
+        p("C. Korving", "FWD", 73, 27, 'starter', 8), p("G. Meijer", "FWD", 74, 26, 'starter', 9), p("T. Metarie", "FWD", 72, 25, 'starter', 10),
+        p("O. Nita", "GK", 67, 27), p("J. Sulvaran", "GK", 65, 24),
+        p("D. Bakboord", "DEF", 69, 26), p("G. Cijntje", "DEF", 68, 24), p("K. Blijd", "DEF", 70, 30), p("J. van Leer", "DEF", 68, 25),
+        p("T. Croes", "MID", 70, 29), p("S. Lont", "MID", 69, 27), p("R. Rienstra", "MID", 71, 30), p("C. Stelwagen", "MID", 68, 24),
+        p("N. Hasselbaink", "FWD", 71, 30), p("X. Cage", "FWD", 70, 25), p("E. Sulvaran", "FWD", 69, 23), p("D. Labylle", "FWD", 70, 27), p("R. Comenencia", "FWD", 68, 22)
+    ],
+    'CIV': [
+        p("Y. Fofana", "GK", 83, 28, 'starter', 0), p("W. Singo", "DEF", 82, 26, 'starter', 1), p("E. Ndicka", "DEF", 85, 27, 'starter', 2), p("O. Kossounou", "DEF", 84, 25, 'starter', 3), p("G. Konan", "DEF", 80, 30, 'starter', 4),
+        p("F. Kessié", "MID", 87, 29, 'starter', 5), p("S. Fofana", "MID", 85, 31, 'starter', 6), p("I. Sangaré", "MID", 83, 28, 'starter', 7),
+        p("S. Adingra", "FWD", 84, 24, 'starter', 8), p("E. Guessand", "FWD", 82, 25, 'starter', 9), p("O. Diakité", "FWD", 82, 22, 'starter', 10),
+        p("M. Koné", "GK", 76, 26), p("A. Lafont", "GK", 80, 27),
+        p("O. Diomandé", "DEF", 84, 22), p("E. Agbadou", "DEF", 81, 29), p("C. Akpa", "DEF", 77, 23), p("G. Doué", "DEF", 78, 24),
+        p("J. Seri", "MID", 78, 34), p("P. Guiagon", "MID", 77, 25), p("C. Oulaï", "MID", 75, 19),
+        p("A. Diallo", "FWD", 82, 24), p("N. Pépé", "FWD", 78, 31), p("A. Bonny", "FWD", 79, 22), p("B. Touré", "FWD", 76, 20), p("E. Wahi", "FWD", 81, 23), p("Y. Diomandé", "FWD", 77, 22)
+    ],
+    'ECU': [
+        p("H. Dominguez", "GK", 78, 31, 'starter', 0), p("A. Preciado", "DEF", 77, 25, 'starter', 1), p("P. Hincapie", "DEF", 82, 23, 'starter', 2), p("F. Torres", "DEF", 79, 24, 'starter', 3), p("P. Estupinan", "DEF", 82, 26, 'starter', 4),
+        p("M. Caicedo", "MID", 85, 23, 'starter', 5), p("C. Gruezo", "MID", 78, 29, 'starter', 6), p("R. Ibarra", "MID", 79, 28, 'starter', 7),
+        p("G. Cifuentes", "FWD", 78, 24, 'starter', 8), p("E. Valencia", "FWD", 80, 35, 'starter', 9), p("J. Plata", "FWD", 79, 26, 'starter', 10),
+        p("A. Minda", "GK", 74, 28), p("G. Ortiz", "GK", 71, 24),
+        p("A. Angulo", "DEF", 76, 29), p("J. Cifuentes", "DEF", 75, 24), p("X. Arreaga", "DEF", 77, 29), p("B. Zapata", "DEF", 74, 26),
+        p("J. Mendez", "MID", 78, 22), p("A. Mena", "MID", 76, 30), p("J. Sarmiento", "MID", 77, 23), p("A. Cabezas", "MID", 75, 22),
+        p("J. Preciado", "FWD", 76, 23), p("A. Paez", "FWD", 77, 21), p("M. Estrada", "FWD", 78, 34), p("E. Castillo", "FWD", 75, 28), p("K. Rodriguez", "FWD", 76, 26)
+    ],
+
+    // ======= GROUPE F =======
+    'FRA': [
+        p("M. Maignan", "GK", 88, 29, 'starter', 0), p("J. Kounde", "DEF", 87, 26, 'starter', 1), p("D. Upamecano", "DEF", 86, 26, 'starter', 2), p("W. Saliba", "DEF", 88, 24, 'starter', 3), p("T. Hernandez", "DEF", 86, 27, 'starter', 4),
+        p("A. Tchouameni", "MID", 87, 25, 'starter', 5), p("A. Rabiot", "MID", 83, 30, 'starter', 6), p("E. Camavinga", "MID", 85, 23, 'starter', 7),
+        p("O. Dembele", "FWD", 88, 28, 'starter', 8), p("K. Mbappe", "FWD", 94, 27, 'starter', 9), p("M. Thuram", "FWD", 84, 28, 'starter', 10),
+        p("A. Lloris", "GK", 82, 39), p("G. Restes", "GK", 75, 22),
+        p("B. Pavard", "DEF", 83, 29), p("L. Digne", "DEF", 81, 32), p("I. Gvardiol", "DEF", 82, 23), p("J. Clauss", "DEF", 79, 31),
+        p("Y. Fofana", "MID", 84, 26), p("E. Nkunku", "MID", 85, 28), p("M. Zaire-Emery", "MID", 80, 19), p("K. Coman", "MID", 84, 29),
+        p("R. Leao", "FWD", 85, 26), p("O. Giroud", "FWD", 80, 39), p("R. Kolo Muani", "FWD", 83, 26), p("B. Diaby", "FWD", 82, 27), p("A. Griezmann", "FWD", 86, 34)
+    ],
+    'COD': [
+        p("L. Mpasi", "GK", 76, 30, 'starter', 0), p("G. Kalulu", "DEF", 76, 27, 'starter', 1), p("C. Mbemba", "DEF", 83, 31, 'starter', 2), p("D. Batubinsika", "DEF", 77, 29, 'starter', 3), p("A. Masuaku", "DEF", 78, 31, 'starter', 4),
+        p("S. Moutoussamy", "MID", 77, 29, 'starter', 5), p("C. Pickel", "MID", 76, 28, 'starter', 6), p("G. Kakuta", "MID", 79, 34, 'starter', 7),
+        p("M. Elia", "FWD", 78, 28, 'starter', 8), p("Y. Wissa", "FWD", 81, 29, 'starter', 9), p("Theo Bongonda", "FWD", 78, 29, 'starter', 10),
+        p("D. Bertaud", "GK", 75, 31), p("A. Lonkama", "GK", 70, 24),
+        p("H. Inonga", "DEF", 76, 31), p("P. Lokilo", "DEF", 74, 26), p("L. Meschak", "DEF", 73, 22), p("F. Nkosi", "DEF", 74, 28),
+        p("G. Diangana", "MID", 77, 27), p("S. Silas", "MID", 76, 24), p("B. Mujangi", "MID", 74, 27), p("M. Mputu", "MID", 73, 32),
+        p("C. Bakambu", "FWD", 79, 34), p("F. Mayele", "FWD", 76, 31), p("D. Mbokani", "FWD", 74, 39), p("J. Mulumbu", "FWD", 72, 37), p("A. Bolasie", "FWD", 75, 35)
+    ],
+    'UZB': [
+        p("U. Nishonov", "GK", 72, 29, 'starter', 0), p("J. Jaloliddinov", "DEF", 71, 27, 'starter', 1), p("S. Ashurmatov", "DEF", 73, 28, 'starter', 2), p("O. Qodirov", "DEF", 72, 26, 'starter', 3), p("A. Hamrobekov", "DEF", 71, 25, 'starter', 4),
+        p("O. Zoteev", "MID", 73, 27, 'starter', 5), p("A. Tursunov", "MID", 74, 29, 'starter', 6), p("J. Mirzayev", "MID", 72, 25, 'starter', 7),
+        p("E. Shomurodov", "FWD", 79, 28, 'starter', 8), p("I. Djalilov", "FWD", 74, 26, 'starter', 9), p("S. Dzhalilov", "FWD", 73, 24, 'starter', 10),
+        p("T. Ergashev", "GK", 69, 28), p("B. Yusupov", "GK", 67, 24),
+        p("B. Alijonov", "DEF", 70, 25), p("M. Tursunov", "DEF", 69, 27), p("A. Abdullayev", "DEF", 71, 26), p("S. Rashidov", "DEF", 70, 23),
+        p("K. Makhmudov", "MID", 72, 24), p("F. Yusupov", "MID", 73, 31), p("A. Ismoilov", "MID", 71, 27), p("U. Rashidov", "MID", 70, 25),
+        p("J. Komilov", "FWD", 72, 23), p("N. Tursunov", "FWD", 71, 26), p("M. Charieva", "FWD", 70, 24), p("S. Mukhammadiyev", "FWD", 73, 28), p("A. Negmatov", "FWD", 71, 25)
+    ],
+    'SWE': [
+        p("R. Olsen", "GK", 81, 35, 'starter', 0), p("M. Lustig", "DEF", 78, 38, 'starter', 1), p("V. Lindelof", "DEF", 83, 31, 'starter', 2), p("I. Hien", "DEF", 81, 26, 'starter', 3), p("L. Augustinsson", "DEF", 79, 31, 'starter', 4),
+        p("A. Ekdal", "MID", 80, 36, 'starter', 5), p("D. Svanberg", "MID", 79, 29, 'starter', 6), p("E. Forsberg", "MID", 83, 34, 'starter', 7),
+        p("D. Kulusevski", "FWD", 85, 26, 'starter', 8), p("A. Isak", "FWD", 86, 26, 'starter', 9), p("V. Gyokeres", "FWD", 85, 27, 'starter', 10),
+        p("K. Nordfeldt", "GK", 76, 37), p("S. Johnsson", "GK", 78, 32),
+        p("E. Krafth", "DEF", 76, 31), p("C. Danielson", "DEF", 77, 37), p("A. Milosevic", "DEF", 77, 34), p("J. Larsson", "DEF", 76, 37),
+        p("A. Isak", "MID", 78, 28), p("K. Olsson", "MID", 77, 30), p("J. Claesson", "MID", 78, 33), p("M. Cajuste", "MID", 79, 25),
+        p("R. Quaison", "FWD", 78, 31), p("J. Elanga", "FWD", 80, 23), p("A. Karlsson", "FWD", 77, 26), p("N. Guidetti", "FWD", 76, 33), p("J. Strand Larsen", "FWD", 79, 25)
+    ],
+
+    // ======= GROUPE G =======
+    'ARG': [
+        p("E. Martinez", "GK", 89, 33, 'starter', 0), p("N. Molina", "DEF", 83, 27, 'starter', 1), p("C. Romero", "DEF", 87, 27, 'starter', 2), p("L. Martinez", "DEF", 85, 27, 'starter', 3), p("M. Acuna", "DEF", 83, 33, 'starter', 4),
+        p("R. De Paul", "MID", 86, 31, 'starter', 5), p("E. Fernandez", "MID", 85, 24, 'starter', 6), p("A. Mac Allister", "MID", 86, 26, 'starter', 7),
+        p("L. Messi", "FWD", 94, 38, 'starter', 8), p("J. Alvarez", "FWD", 86, 25, 'starter', 9), p("A. Di Maria", "FWD", 84, 37, 'starter', 10),
+        p("G. Rulli", "GK", 82, 33), p("F. Musso", "GK", 84, 31),
+        p("G. Montiel", "DEF", 80, 28), p("M. Lisandro", "DEF", 82, 26), p("N. Tagliafico", "DEF", 81, 33), p("G. Pezzella", "DEF", 79, 33),
+        p("G. Lo Celso", "MID", 83, 29), p("L. Paredes", "MID", 82, 31), p("T. Almada", "MID", 80, 24), p("N. Gonzalez", "MID", 82, 28),
+        p("L. Correa", "FWD", 81, 30), p("P. Dybala", "FWD", 85, 32), p("G. Simeone", "FWD", 80, 29), p("T. Belmonte", "FWD", 78, 25), p("L. Alario", "FWD", 79, 32)
+    ],
+    'JOR': [
+        p("Y. Shaban", "GK", 72, 30, 'starter', 0), p("M. Al-Dardour", "DEF", 72, 28, 'starter', 1), p("B. Al-Aqrabawi", "DEF", 73, 27, 'starter', 2), p("O. Al-Saadi", "DEF", 71, 29, 'starter', 3), p("H. Bani", "DEF", 72, 26, 'starter', 4),
+        p("A. Nasib", "MID", 73, 27, 'starter', 5), p("M. Suleiman", "MID", 72, 28, 'starter', 6), p("Y. Al-Naber", "MID", 71, 25, 'starter', 7),
+        p("M. Al-Taamari", "FWD", 77, 28, 'starter', 8), p("O. Al-Shahrani", "FWD", 73, 27, 'starter', 9), p("A. Al-Kharabsheh", "FWD", 72, 26, 'starter', 10),
+        p("S. Awawdeh", "GK", 69, 28), p("H. Khalil", "GK", 67, 25),
+        p("A. Madah", "DEF", 70, 26), p("R. Al-Rawabdeh", "DEF", 71, 29), p("M. Al-Dmour", "DEF", 69, 24), p("B. Khalil", "DEF", 70, 27),
+        p("A. Al-Hamad", "MID", 70, 25), p("M. Alderbi", "MID", 71, 27), p("K. Al-Bawab", "MID", 69, 23), p("O. Khattab", "MID", 70, 29),
+        p("A. Al-Omari", "FWD", 71, 26), p("B. Abdelfattah", "FWD", 70, 24), p("M. Murjan", "FWD", 72, 30), p("F. Melki", "FWD", 69, 25), p("K. Jabr", "FWD", 70, 22)
+    ],
+    'AUT': [
+        p("P. Pentz", "GK", 78, 27, 'starter', 0), p("S. Lainer", "DEF", 79, 32, 'starter', 1), p("K. Danso", "DEF", 82, 26, 'starter', 2), p("M. Wober", "DEF", 80, 27, 'starter', 3), p("P. Ullmann", "DEF", 76, 26, 'starter', 4),
+        p("M. Sabitzer", "MID", 83, 31, 'starter', 5), p("F. Grillitsch", "MID", 79, 29, 'starter', 6), p("X. Schlager", "MID", 80, 28, 'starter', 7),
+        p("C. Baumgartner", "FWD", 81, 26, 'starter', 8), p("M. Gregoritsch", "FWD", 79, 31, 'starter', 9), p("M. Arnautovic", "FWD", 82, 37, 'starter', 10),
+        p("H. Lindner", "GK", 76, 35), p("A. Schlager", "GK", 73, 28),
+        p("S. Posch", "DEF", 78, 27), p("A. Trimmel", "DEF", 76, 38), p("P. Wimmer", "DEF", 77, 24), p("J. Weimann", "DEF", 76, 34),
+        p("G. Seiwald", "MID", 78, 24), p("N. Laimer", "MID", 82, 28), p("F. Kainz", "MID", 77, 32), p("K. Leitgeb", "MID", 75, 28),
+        p("A. Adamu", "FWD", 77, 24), p("M. Burgstaller", "FWD", 77, 35), p("P. Wimmer", "FWD", 76, 24), p("S. Kalajdzic", "FWD", 79, 28), p("P. Weimann", "FWD", 75, 33)
+    ],
+    'SEN': [
+        p("E. Mendy", "GK", 84, 33, 'starter', 0), p("K. Diatta", "DEF", 78, 26, 'starter', 1), p("K. Koulibaly", "DEF", 85, 34, 'starter', 2), p("M. Niakhaté", "DEF", 81, 29, 'starter', 3), p("I. Jakobs", "DEF", 79, 26, 'starter', 4),
+        p("P.M. Sarr", "MID", 83, 23, 'starter', 5), p("L. Camara", "MID", 80, 21, 'starter', 6), p("I. Gueye", "MID", 80, 36, 'starter', 7),
+        p("I. Sarr", "FWD", 82, 27, 'starter', 8), p("N. Jackson", "FWD", 84, 24, 'starter', 9), p("S. Mané", "FWD", 86, 33, 'starter', 10),
+        p("M. Diaw", "GK", 77, 31), p("A. Diallo", "GK", 74, 28),
+        p("F. Mendy", "DEF", 76, 30), p("A. Sabaly", "DEF", 78, 32), p("P. Gueye", "DEF", 76, 26), p("M. Ciss", "DEF", 75, 27),
+        p("N. Mendy", "MID", 77, 33), p("O. Diallo", "MID", 75, 25), p("B. Diallo", "MID", 74, 24), p("M. Loum", "MID", 76, 29),
+        p("H. Diallo", "FWD", 78, 30), p("I. Ndiaye", "FWD", 80, 25), p("B. Dieng", "FWD", 76, 25), p("A. Diallo", "FWD", 75, 26), p("Y. Sabaly", "FWD", 74, 32)
+    ],
+
+    // ======= GROUPE H =======
+    'ESP': [
+        p("U. Simon", "GK", 83, 28, 'starter', 0), p("D. Carvajal", "DEF", 85, 33, 'starter', 1), p("A. Laporte", "DEF", 84, 32, 'starter', 2), p("R. Le Normand", "DEF", 82, 28, 'starter', 3), p("M. Cucurella", "DEF", 82, 27, 'starter', 4),
+        p("R. Valverde", "MID", 85, 27, 'starter', 5), p("P. Pedri", "MID", 88, 23, 'starter', 6), p("F. Ruiz", "MID", 85, 23, 'starter', 7),
+        p("L. Yamal", "FWD", 87, 18, 'starter', 8), p("A. Morata", "FWD", 83, 33, 'starter', 9), p("N. Williams", "FWD", 83, 23, 'starter', 10),
+        p("D. Raya", "GK", 83, 30), p("A. Remiro", "GK", 80, 30),
+        p("P. Porro", "DEF", 81, 26), p("N. Nacho", "DEF", 82, 35), p("A. Garcia", "DEF", 79, 23), p("J. Gaya", "DEF", 80, 30),
+        p("M. Zubimendi", "MID", 83, 27), p("D. Olmo", "MID", 84, 27), p("M. Merino", "MID", 81, 29), p("A. Baena", "MID", 79, 24),
+        p("J. Oyarzabal", "FWD", 82, 29), p("F. Torres", "FWD", 81, 26), p("A. Griezmann", "FWD", 82, 34), p("B. Diaz", "FWD", 81, 28), p("M. Asensio", "FWD", 82, 30)
+    ],
+    'CPV': [
+        p("Vozinha", "GK", 75, 38, 'starter', 0), p("Steven Moreira", "DEF", 76, 30, 'starter', 1), p("Logan Costa", "DEF", 79, 23, 'starter', 2), p("Pico", "DEF", 76, 32, 'starter', 3), p("Joao Paulo", "DEF", 75, 26, 'starter', 4),
+        p("K. Pina", "MID", 76, 27, 'starter', 5), p("J. Monteiro", "MID", 77, 30, 'starter', 6), p("Deroy Duarte", "MID", 75, 25, 'starter', 7),
+        p("Ryan Mendes", "FWD", 78, 34, 'starter', 8), p("Bebe", "FWD", 76, 34, 'starter', 9), p("Garry Rodrigues", "FWD", 77, 34, 'starter', 10),
+        p("Marcio Rosa", "GK", 71, 27), p("Koffi Djidji", "GK", 68, 29),
+        p("Stopira", "DEF", 74, 36), p("J. Ramos", "DEF", 73, 27), p("E. Semedo", "DEF", 72, 25), p("W. Tavares", "DEF", 73, 28),
+        p("Cuca", "MID", 74, 33), p("E. Lopes", "MID", 73, 26), p("D. Gomes", "MID", 74, 28), p("A. Borges", "MID", 72, 24),
+        p("J. Cabral", "FWD", 77, 26), p("Z. Femi", "FWD", 74, 24), p("B. Lima", "FWD", 73, 27), p("J. Andrade", "FWD", 72, 25), p("D. Varela", "FWD", 73, 23)
+    ],
+    'IRN': [
+        p("A. Beiranvand", "GK", 80, 33, 'starter', 0), p("R. Rezaeian", "DEF", 78, 35, 'starter', 1), p("E. Pouraliganji", "DEF", 78, 33, 'starter', 2), p("M. Hosseini", "DEF", 77, 30, 'starter', 3), p("A. Hajsafi", "DEF", 79, 37, 'starter', 4),
+        p("S. Ezatolahi", "MID", 78, 28, 'starter', 5), p("A. Noorafkan", "MID", 76, 30, 'starter', 6), p("M. Nourianzadeh", "MID", 77, 28, 'starter', 7),
+        p("M. Ghoddos", "FWD", 79, 32, 'starter', 8), p("M. Taremi", "FWD", 84, 33, 'starter', 9), p("S. Azmoun", "FWD", 83, 31, 'starter', 10),
+        p("O. Noorafkan", "GK", 75, 27), p("H. Abedzadeh", "GK", 73, 32),
+        p("M. Hosseini", "DEF", 76, 29), p("M. Karimi", "DEF", 75, 27), p("R. Kanaanizadegan", "DEF", 74, 24), p("S. Moharrami", "DEF", 75, 28),
+        p("O. Karimi", "MID", 77, 25), p("A. Ansarifard", "MID", 76, 36), p("S. Jahanbakhsh", "MID", 78, 31), p("A. Amiri", "MID", 77, 31),
+        p("V. Amiri", "FWD", 77, 31), p("K. Rezaeian", "FWD", 75, 27), p("M. Darvishvand", "FWD", 74, 29), p("A. Shojaei", "FWD", 73, 37), p("M. Rostami", "FWD", 74, 26)
+    ],
+    'NOR': [
+        p("O. Nyland", "GK", 79, 34, 'starter', 0), p("M. Pedersen", "DEF", 80, 29, 'starter', 1), p("L. Ostigard", "DEF", 80, 27, 'starter', 2), p("A. Strandberg", "DEF", 78, 31, 'starter', 3), p("B. Meling", "DEF", 77, 31, 'starter', 4),
+        p("S. Berge", "MID", 81, 29, 'starter', 5), p("M. Odegaard", "MID", 89, 27, 'starter', 6), p("F. Aursnes", "MID", 80, 29, 'starter', 7),
+        p("A. Sorloth", "FWD", 82, 30, 'starter', 8), p("E. Haaland", "FWD", 93, 25, 'starter', 9), p("O. Bobb", "FWD", 80, 23, 'starter', 10),
+        p("J. Ørjan Nyland", "GK", 76, 34), p("R. Jarstein", "GK", 73, 37),
+        p("K. Ajer", "DEF", 78, 27), p("O. Selnaes", "DEF", 76, 33), p("P. Normann", "DEF", 77, 29), p("H. Konradsen", "DEF", 75, 26),
+        p("J. Thorstvedt", "MID", 79, 25), p("E. Botheim", "MID", 77, 25), p("S. Solbakken", "MID", 78, 25), p("K. Hauge", "MID", 78, 26),
+        p("I. Strand", "FWD", 78, 25), p("J. Strand Larsen", "FWD", 79, 25), p("T. Thorstvedt", "FWD", 77, 24), p("O. Nusa", "FWD", 79, 21), p("V. Tromstad", "FWD", 76, 28)
+    ],
+
+    // ======= GROUPE I =======
+    'ENG': [
+        p("J. Pickford", "GK", 84, 32, 'starter', 0), p("K. Walker", "DEF", 83, 35, 'starter', 1), p("H. Maguire", "DEF", 82, 33, 'starter', 2), p("J. Stones", "DEF", 85, 31, 'starter', 3), p("L. Shaw", "DEF", 82, 30, 'starter', 4),
+        p("J. Bellingham", "MID", 91, 22, 'starter', 5), p("D. Rice", "MID", 86, 27, 'starter', 6), p("P. Foden", "MID", 89, 26, 'starter', 7),
+        p("B. Saka", "FWD", 88, 23, 'starter', 8), p("H. Kane", "FWD", 91, 32, 'starter', 9), p("M. Rashford", "FWD", 85, 28, 'starter', 10),
+        p("A. Ramsdale", "GK", 81, 27), p("D. Henderson", "GK", 78, 29),
+        p("T. Alexander-Arnold", "DEF", 87, 27), p("M. Guehi", "DEF", 81, 25), p("C. Gallagher", "DEF", 80, 26), p("B. White", "DEF", 82, 28),
+        p("C. Palmer", "MID", 84, 24), p("T. Mainoo", "MID", 80, 21), p("C. Gallagher", "MID", 80, 26), p("J. Maddison", "MID", 83, 29),
+        p("I. Toney", "FWD", 82, 30), p("O. Watkins", "FWD", 83, 30), p("A. Gordon", "FWD", 80, 25), p("J. Bowen", "FWD", 80, 28), p("E. Nkunku", "FWD", 83, 28)
+    ],
+    'TUN': [
+        p("B. Ben Said", "GK", 77, 29, 'starter', 0), p("W. Kechrida", "DEF", 76, 29, 'starter', 1), p("M. Talbi", "DEF", 81, 27, 'starter', 2), p("Y. Meriah", "DEF", 79, 31, 'starter', 3), p("A. Abdi", "DEF", 77, 31, 'starter', 4),
+        p("E. Skhiri", "MID", 83, 30, 'starter', 5), p("A. Laidouni", "MID", 79, 28, 'starter', 6), p("M. Ben Romdhane", "MID", 78, 25, 'starter', 7),
+        p("H. Rafia", "FWD", 77, 26, 'starter', 8), p("Y. Msakni", "FWD", 80, 35, 'starter', 9), p("E. Achouri", "FWD", 78, 26, 'starter', 10),
+        p("A. Dahmen", "GK", 75, 28), p("M. Mathlouthi", "GK", 71, 35),
+        p("O. Haddadi", "DEF", 75, 33), p("M. Bronn", "DEF", 76, 28), p("A. Ben Hassine", "DEF", 74, 25), p("Z. Drager", "DEF", 75, 27),
+        p("H. Mejbri", "MID", 77, 22), p("A. Khalifa", "MID", 75, 27), p("F. Ben Slimane", "MID", 74, 25), p("S. Benguit", "MID", 74, 28),
+        p("N. Sliti", "FWD", 77, 33), p("S. Jaziri", "FWD", 76, 32), p("T. Dkhili", "FWD", 74, 24), p("M. Drager", "FWD", 76, 28), p("I. Jebali", "FWD", 77, 29)
+    ],
+    'PAN': [
+        p("L. Mejia", "GK", 74, 31, 'starter', 0), p("M. Murillo", "DEF", 76, 23, 'starter', 1), p("H. Cordoba", "DEF", 75, 30, 'starter', 2), p("E. Davis", "DEF", 76, 36, 'starter', 3), p("E. Escobar", "DEF", 73, 28, 'starter', 4),
+        p("A. Carrasquilla", "MID", 77, 27, 'starter', 5), p("A. Godoy", "MID", 75, 29, 'starter', 6), p("J. Rodriguez", "MID", 74, 25, 'starter', 7),
+        p("R. Fajardo", "FWD", 76, 30, 'starter', 8), p("I. Tejada", "FWD", 77, 27, 'starter', 9), p("E. Anderson", "FWD", 75, 28, 'starter', 10),
+        p("J. Calderon", "GK", 71, 27), p("A. Penedo", "GK", 70, 40),
+        p("J. Cordoba", "DEF", 73, 27), p("E. Torres", "DEF", 72, 25), p("J. Murillo", "DEF", 74, 26), p("O. Miller", "DEF", 72, 30),
+        p("M. Camargo", "MID", 73, 26), p("A. Asprilla", "MID", 74, 25), p("C. Harvey", "MID", 73, 29), p("G. Torres", "MID", 72, 24),
+        p("A. Tejada", "FWD", 74, 30), p("G. Avila", "FWD", 73, 27), p("L. Ovalle", "FWD", 72, 25), p("D. Gomez", "FWD", 73, 24), p("B. Mosquera", "FWD", 74, 23)
+    ],
+    'NED': [
+        p("B. Flekken", "GK", 82, 31, 'starter', 0), p("D. Dumfries", "DEF", 83, 29, 'starter', 1), p("V. van Dijk", "DEF", 90, 34, 'starter', 2), p("M. de Ligt", "DEF", 85, 26, 'starter', 3), p("N. Blind", "DEF", 80, 35, 'starter', 4),
+        p("T. Reijnders", "MID", 83, 27, 'starter', 5), p("F. de Jong", "MID", 88, 28, 'starter', 6), p("X. Simons", "MID", 84, 23, 'starter', 7),
+        p("S. Bergwijn", "FWD", 82, 29, 'starter', 8), p("C. Gakpo", "FWD", 85, 26, 'starter', 9), p("D. Depay", "FWD", 85, 32, 'starter', 10),
+        p("J. Flekken", "GK", 79, 31), p("M. Bijlow", "GK", 80, 27),
+        p("J. Timber", "DEF", 82, 24), p("K. Dest", "DEF", 79, 25), p("N. Ake", "DEF", 82, 31), p("P. de Roon", "DEF", 80, 34),
+        p("M. Til", "MID", 79, 27), p("J. Klaassen", "MID", 80, 33), p("N. Gravenberch", "MID", 82, 23), p("S. Stengs", "MID", 79, 26),
+        p("W. Weghorst", "FWD", 80, 33), p("D. Malen", "FWD", 81, 27), p("N. Ziyech", "FWD", 79, 25), p("L. de Jong", "FWD", 79, 34), p("J. Veerman", "FWD", 80, 27)
+    ],
+
+    // ======= GROUPE J =======
+    'POR': [
+        p("D. Costa", "GK", 84, 32, 'starter', 0), p("J. Cancelo", "DEF", 87, 31, 'starter', 1), p("R. Dias", "DEF", 89, 28, 'starter', 2), p("P. Magalhaes", "DEF", 82, 27, 'starter', 3), p("N. Mendes", "DEF", 84, 23, 'starter', 4),
+        p("V. Horta", "MID", 81, 29, 'starter', 5), p("B. Fernandes", "MID", 88, 31, 'starter', 6), p("R. Neves", "MID", 84, 28, 'starter', 7),
+        p("R. Leao", "FWD", 86, 26, 'starter', 8), p("C. Ronaldo", "FWD", 89, 41, 'starter', 9), p("G. Ramos", "FWD", 84, 24, 'starter', 10),
+        p("R. Patricio", "GK", 82, 37), p("J. Sa", "GK", 80, 30),
+        p("T. Semedo", "DEF", 82, 31), p("A. Silva", "DEF", 81, 26), p("D. Dalot", "DEF", 81, 26), p("G. Inacio", "DEF", 82, 24),
+        p("J. Moutinho", "MID", 82, 39), p("W. Carvalho", "MID", 81, 33), p("M. Locatelli", "MID", 79, 28), p("O. Neves", "MID", 81, 25),
+        p("D. Jota", "FWD", 85, 29), p("B. Silva", "FWD", 87, 30), p("R. Felix", "FWD", 84, 26), p("F. Conceicao", "FWD", 81, 23), p("G. Beto", "FWD", 79, 26)
+    ],
+    'GHA': [
+        p("R. Ofori", "GK", 76, 31, 'starter', 0), p("D. Odoi", "DEF", 75, 36, 'starter', 1), p("A. Djiku", "DEF", 80, 30, 'starter', 2), p("M. Salisu", "DEF", 81, 25, 'starter', 3), p("G. Mensah", "DEF", 76, 26, 'starter', 4),
+        p("T. Partey", "MID", 83, 31, 'starter', 5), p("S. Samed", "MID", 79, 24, 'starter', 6), p("M. Kudus", "MID", 85, 24, 'starter', 7),
+        p("J. Ayew", "FWD", 79, 33, 'starter', 8), p("I. Williams", "FWD", 82, 30, 'starter', 9), p("A. Semenyo", "FWD", 80, 24, 'starter', 10),
+        p("L. Ati-Zigi", "GK", 76, 28), p("J. Wollacott", "GK", 74, 28),
+        p("D. Amartey", "DEF", 77, 30), p("T. Lamptey", "DEF", 78, 24), p("A. Frimpong", "DEF", 76, 25), p("A. Rahman", "DEF", 75, 27),
+        p("A. Ayew", "MID", 78, 35), p("K. Schlupp", "MID", 77, 33), p("E. Acquah", "MID", 75, 33), p("O. Paintsil", "MID", 77, 24),
+        p("E. Nuamah", "FWD", 76, 21), p("I. Sulemana", "FWD", 78, 23), p("F. Afena-Gyan", "FWD", 76, 23), p("K. Asante", "FWD", 74, 25), p("R. Amofa", "FWD", 73, 21)
+    ],
+    'IRQ': [
+        p("J. Hashem", "GK", 74, 27, 'starter', 0), p("A. Karrar", "DEF", 73, 28, 'starter', 1), p("A. Adnan", "DEF", 75, 30, 'starter', 2), p("A. Zaid", "DEF", 73, 26, 'starter', 3), p("M. Ameen", "DEF", 73, 29, 'starter', 4),
+        p("A. Ali", "MID", 76, 28, 'starter', 5), p("A. Kareem", "MID", 74, 27, 'starter', 6), p("A. Waleed", "MID", 74, 29, 'starter', 7),
+        p("Y. Jabbar", "FWD", 75, 28, 'starter', 8), p("A. Hassan", "FWD", 76, 30, 'starter', 9), p("H. Shaker", "FWD", 74, 31, 'starter', 10),
+        p("R. Mahdi", "GK", 71, 29), p("S. Hameed", "GK", 68, 24),
+        p("A. Saeed", "DEF", 72, 25), p("H. Mohammed", "DEF", 71, 27), p("A. Hussain", "DEF", 72, 24), p("M. Tarek", "DEF", 71, 26),
+        p("A. Jassim", "MID", 73, 26), p("K. Basim", "MID", 72, 25), p("N. Mohammed", "MID", 71, 23), p("S. Dhurgham", "MID", 72, 27),
+        p("S. Hamid", "FWD", 73, 27), p("A. Salam", "FWD", 72, 25), p("H. Noor", "FWD", 71, 24), p("A. Amjad", "FWD", 72, 26), p("Y. Hussein", "FWD", 71, 28)
+    ],
+    'URU': [
+        p("S. Rochet", "GK", 82, 30, 'starter', 0), p("M. Vina", "DEF", 80, 28, 'starter', 1), p("J. Gimenez", "DEF", 86, 30, 'starter', 2), p("S. Coates", "DEF", 81, 34, 'starter', 3), p("M. Olivera", "DEF", 80, 27, 'starter', 4),
+        p("F. Valverde", "MID", 88, 27, 'starter', 5), p("R. Ugarte", "MID", 83, 26, 'starter', 6), p("N. De La Cruz", "MID", 81, 28, 'starter', 7),
+        p("F. Torres", "FWD", 80, 29, 'starter', 8), p("D. Nunez", "FWD", 87, 26, 'starter', 9), p("M. Cavani", "FWD", 82, 38, 'starter', 10),
+        p("F. Muslera", "GK", 80, 39), p("S. Bettini", "GK", 72, 25),
+        p("L. Pellistri", "DEF", 79, 25), p("A. Caceres", "DEF", 78, 38), p("D. Godin", "DEF", 80, 39), p("J. Piquerez", "DEF", 79, 27),
+        p("C. Rodriguez", "MID", 82, 35), p("A. Bentancur", "MID", 83, 28), p("M. Ugarte", "MID", 79, 25), p("G. Abascal", "MID", 77, 26),
+        p("L. Suarez", "FWD", 84, 39), p("E. Cavani", "FWD", 81, 38), p("C. Canobbio", "FWD", 79, 27), p("B. Araujo", "FWD", 78, 25), p("A. Rodriguez", "FWD", 77, 28)
+    ],
+
+    // ======= GROUPE K =======
+    'BEL': [
+        p("T. Courtois", "GK", 91, 33, 'starter', 0), p("T. Castagne", "DEF", 82, 30, 'starter', 1), p("T. Alderweireld", "DEF", 83, 36, 'starter', 2), p("J. Vertonghen", "DEF", 82, 38, 'starter', 3), p("T. Meunier", "DEF", 81, 33, 'starter', 4),
+        p("K. De Bruyne", "MID", 92, 34, 'starter', 5), p("A. Witsel", "MID", 82, 36, 'starter', 6), p("Y. Tielemans", "MID", 83, 29, 'starter', 7),
+        p("L. Trossard", "FWD", 83, 31, 'starter', 8), p("R. Lukaku", "FWD", 87, 33, 'starter', 9), p("D. Mertens", "FWD", 82, 38, 'starter', 10),
+        p("K. Casteels", "GK", 83, 33), p("M. Mignolet", "GK", 81, 37),
+        p("Z. Denayer", "DEF", 80, 30), p("A. Theate", "DEF", 80, 25), p("T. Hazard", "DEF", 79, 33), p("E. Boyata", "DEF", 79, 34),
+        p("H. Vanaken", "MID", 81, 33), p("L. Tielemans", "MID", 80, 27), p("A. Doku", "MID", 82, 24), p("O. Onana", "MID", 79, 24),
+        p("C. De Ketelaere", "FWD", 82, 25), p("E. Hazard", "FWD", 82, 34), p("D. Origi", "FWD", 79, 30), p("D. Openda", "FWD", 82, 25), p("J. Theate", "FWD", 77, 24)
+    ],
+    'ALG': [
+        p("A. Mandrea", "GK", 78, 29, 'starter', 0), p("Y. Atal", "DEF", 79, 29, 'starter', 1), p("A. Mandi", "DEF", 80, 34, 'starter', 2), p("R. Bensebaini", "DEF", 82, 30, 'starter', 3), p("R. Ait-Nouri", "DEF", 83, 24, 'starter', 4),
+        p("I. Bennacer", "MID", 85, 28, 'starter', 5), p("R. Zerrouki", "MID", 78, 27, 'starter', 6), p("H. Aouar", "MID", 82, 27, 'starter', 7),
+        p("R. Mahrez", "FWD", 83, 34, 'starter', 8), p("B. Bounedjah", "FWD", 80, 34, 'starter', 9), p("M. Amoura", "FWD", 81, 25, 'starter', 10),
+        p("M. Zeghba", "GK", 75, 35), p("R. Mbolhi", "GK", 74, 39),
+        p("A. Tougain", "DEF", 76, 26), p("A. Tahrat", "DEF", 75, 27), p("D. Bensebaini", "DEF", 76, 29), p("A. Maamar", "DEF", 74, 25),
+        p("N. Bentaleb", "MID", 79, 31), p("F. Chaibi", "MID", 80, 23), p("S. Ounas", "MID", 78, 28), p("A. Belaili", "MID", 77, 30),
+        p("S. Benrahma", "FWD", 80, 30), p("A. Gouiri", "FWD", 81, 25), p("Y. Belaili", "FWD", 79, 33), p("I. Slimani", "FWD", 79, 37), p("B. Brahimi", "FWD", 80, 36)
     ],
     'NZL': [
         p("O. Sail", "GK", 74, 26, 'starter', 0), p("T. Payne", "DEF", 73, 31, 'starter', 1), p("N. Doyle", "DEF", 74, 30, 'starter', 2), p("M. Cacace", "DEF", 76, 26, 'starter', 3), p("B. Old", "DEF", 73, 28, 'starter', 4),
         p("L. McGlynn", "MID", 74, 27, 'starter', 5), p("J. Woud", "MID", 73, 30, 'starter', 6), p("R. De Nijs", "MID", 75, 24, 'starter', 7),
         p("R. Dekker", "FWD", 76, 27, 'starter', 8), p("C. Wood", "FWD", 79, 33, 'starter', 9), p("M. Singh", "FWD", 74, 28, 'starter', 10),
-        p("S. Woud", "GK", 75, 31), p("T. Surman", "DEF", 72, 34), p("A. Rufer", "MID", 74, 27), p("J. Thomas", "FWD", 74, 26), p("A. Pijnaker", "DEF", 73, 26)
+        p("S. Woud", "GK", 75, 31), p("M. Paulsen", "GK", 70, 26),
+        p("T. Surman", "DEF", 72, 34), p("A. Pijnaker", "DEF", 73, 26), p("M. Jones", "DEF", 72, 25), p("J. Bell", "DEF", 71, 23),
+        p("A. Rufer", "MID", 74, 27), p("C. Papadopoulos", "MID", 72, 26), p("N. Pennington", "MID", 71, 25), p("B. Waine", "MID", 74, 28),
+        p("J. Thomas", "FWD", 74, 26), p("D. Ball", "FWD", 73, 30), p("T. Boyd", "FWD", 72, 34), p("K. Read", "FWD", 71, 24), p("S. Venter", "FWD", 72, 25)
     ],
-    'GER2': [
-        p("M. Neuer", "GK", 85, 40, 'starter', 0), p("J. Kimmich", "DEF", 88, 31, 'starter', 1), p("A. Rudiger", "DEF", 86, 33, 'starter', 2), p("J. Tah", "DEF", 84, 29, 'starter', 3), p("D. Raum", "DEF", 82, 27, 'starter', 4),
-        p("R. Andrich", "MID", 82, 32, 'starter', 5), p("J. Wirtz", "MID", 91, 22, 'starter', 6), p("T. Muller", "MID", 84, 36, 'starter', 7),
-        p("I. Gundogan", "FWD", 85, 35, 'starter', 8), p("K. Havertz", "FWD", 86, 27, 'starter', 9), p("L. Sane", "FWD", 86, 30, 'starter', 10),
-        p("M. Flekken", "GK", 80, 32), p("B. Pavard", "DEF", 83, 29), p("L. Goretzka", "MID", 84, 31), p("J. Musiala", "MID", 87, 23), p("N. Fullkrug", "FWD", 83, 33)
+    'COL': [
+        p("C. Vargas", "GK", 79, 32, 'starter', 0), p("D. Munoz", "DEF", 80, 28, 'starter', 1), p("C. Cuesta", "DEF", 80, 24, 'starter', 2), p("Y. Mina", "DEF", 82, 30, 'starter', 3), p("J. Mojica", "DEF", 79, 31, 'starter', 4),
+        p("J. Lerma", "MID", 80, 30, 'starter', 5), p("M. Uribe", "MID", 79, 33, 'starter', 6), p("R. Arias", "MID", 78, 27, 'starter', 7),
+        p("L. Diaz", "FWD", 86, 27, 'starter', 8), p("F. Borja", "FWD", 79, 31, 'starter', 9), p("J. Cuadrado", "FWD", 82, 37, 'starter', 10),
+        p("D. Ospina", "GK", 82, 36), p("A. Aldana", "GK", 74, 27),
+        p("S. Arias", "DEF", 78, 34), p("D. Sanchez", "DEF", 77, 27), p("C. Zapata", "DEF", 81, 33), p("W. Tesillo", "DEF", 77, 33),
+        p("W. Barrios", "MID", 78, 35), p("J. Quintero", "MID", 81, 33), p("M. Castilla", "MID", 76, 25), p("K. Casierra", "MID", 77, 24),
+        p("M. Borja", "FWD", 78, 30), p("R. Sinisterra", "FWD", 81, 25), p("E. Santos", "FWD", 76, 26), p("A. Morelo", "FWD", 77, 29), p("C. Chucho", "FWD", 76, 35)
     ],
-    'MAR2': [
-        p("Y. Bounou", "GK", 85, 34, 'starter', 0), p("A. Hakimi", "DEF", 88, 27, 'starter', 1), p("N. Aguerd", "DEF", 83, 29, 'starter', 2), p("R. Saiss", "DEF", 82, 35, 'starter', 3), p("N. Mazraoui", "DEF", 83, 28, 'starter', 4),
-        p("S. Amallah", "MID", 78, 29, 'starter', 5), p("S. Ounahi", "MID", 80, 25, 'starter', 6), p("A. Onana", "MID", 81, 28, 'starter', 7),
-        p("H. Ziyech", "FWD", 83, 34, 'starter', 8), p("Y. En-Nesyri", "FWD", 83, 29, 'starter', 9), p("S. Boufal", "FWD", 80, 31, 'starter', 10),
-        p("M. Tagnaouti", "GK", 79, 30), p("A. Dari", "DEF", 80, 29), p("I. Attiat-Allah", "DEF", 78, 28), p("B. Sabiri", "MID", 79, 29), p("A. Salah-Eddine", "FWD", 77, 24)
+
+    // ======= GROUPE L =======
+    'CRO': [
+        p("D. Livakovic", "GK", 84, 30, 'starter', 0), p("J. Stanisic", "DEF", 79, 25, 'starter', 1), p("D. Gvardiol", "DEF", 87, 23, 'starter', 2), p("J. Sutalo", "DEF", 82, 25, 'starter', 3), p("B. Sosa", "DEF", 81, 28, 'starter', 4),
+        p("L. Modric", "MID", 88, 40, 'starter', 5), p("M. Brozovic", "MID", 85, 33, 'starter', 6), p("M. Kovacic", "MID", 86, 31, 'starter', 7),
+        p("I. Perisic", "FWD", 84, 36, 'starter', 8), p("A. Kramaric", "FWD", 84, 34, 'starter', 9), p("B. Petkovic", "FWD", 79, 31, 'starter', 10),
+        p("I. Grbic", "GK", 79, 28), p("L. Kalinic", "GK", 76, 37),
+        p("S. Juranovic", "DEF", 80, 29), p("B. Caleta-Car", "DEF", 81, 30), p("D. Vida", "DEF", 78, 36), p("J. Erlic", "DEF", 79, 28),
+        p("L. Ivanusec", "MID", 80, 27), p("M. Pasalic", "MID", 82, 30), p("N. Vlasic", "MID", 81, 28), p("T. Sucic", "MID", 79, 23),
+        p("M. Orsic", "FWD", 81, 32), p("A. Budimir", "FWD", 79, 33), p("M. Pjaca", "FWD", 78, 30), p("L. Majer", "FWD", 79, 28), p("B. Livaja", "FWD", 80, 31)
     ],
-    'MEX2': [
-        p("G. Ochoa", "GK", 82, 40, 'starter', 0), p("J. Sanchez", "DEF", 78, 26, 'starter', 1), p("C. Montes", "DEF", 80, 28, 'starter', 2), p("H. Moreno", "DEF", 79, 33, 'starter', 3), p("G. Gallardo", "DEF", 77, 26, 'starter', 4),
-        p("E. Alvarez", "MID", 82, 27, 'starter', 5), p("O. Pineda", "MID", 80, 30, 'starter', 6), p("S. Herrera", "MID", 80, 33, 'starter', 7),
-        p("H. Lozano", "FWD", 83, 31, 'starter', 8), p("R. Jimenez", "FWD", 83, 36, 'starter', 9), p("S. Gimenez", "FWD", 82, 25, 'starter', 10),
-        p("A. Talavera", "GK", 78, 39), p("G. Araujo", "DEF", 79, 28), p("C. Rodriguez", "MID", 81, 33), p("O. Antuna", "FWD", 78, 28), p("A. Vega", "FWD", 80, 28)
+    'EGY': [
+        p("M. El Shenawy", "GK", 83, 36, 'starter', 0), p("M. Hany", "DEF", 78, 29, 'starter', 1), p("A. Hegazi", "DEF", 80, 33, 'starter', 2), p("M. Abdelmonem", "DEF", 82, 25, 'starter', 3), p("A. Fotouh", "DEF", 78, 26, 'starter', 4),
+        p("M. Elneny", "MID", 80, 32, 'starter', 5), p("H. Fathi", "MID", 79, 29, 'starter', 6), p("Emam Ashour", "MID", 81, 26, 'starter', 7),
+        p("M. Salah", "FWD", 89, 32, 'starter', 8), p("M. Mohamed", "FWD", 82, 27, 'starter', 9), p("Trezeguet", "FWD", 81, 30, 'starter', 10),
+        p("M. Abou Gabal", "GK", 78, 35), p("A. El-Shennawy", "GK", 74, 29),
+        p("A. Gabr", "DEF", 76, 35), p("O. Kamal", "DEF", 77, 25), p("A. Fatouh", "DEF", 75, 27), p("M. Hamdy", "DEF", 76, 28),
+        p("Zizo", "MID", 80, 28), p("A. Shobeir", "MID", 78, 28), p("S. Moamen", "MID", 76, 27), p("K. Gaber", "MID", 75, 26),
+        p("O. Marmoush", "FWD", 83, 25), p("Kahraba", "FWD", 78, 30), p("M. Sherif", "FWD", 79, 27), p("A. Hamdi", "FWD", 76, 29), p("B. Hassan", "FWD", 77, 28)
+    ],
+    'KSA': [
+        p("M. Al-Owais", "GK", 78, 33, 'starter', 0), p("S. Al-Ghannam", "DEF", 76, 30, 'starter', 1), p("A. Al-Amri", "DEF", 77, 29, 'starter', 2), p("A. Al-Burayk", "DEF", 78, 30, 'starter', 3), p("Y. Al-Shahrani", "DEF", 76, 31, 'starter', 4),
+        p("M. Al-Faraj", "MID", 78, 34, 'starter', 5), p("A. Al-Malki", "MID", 77, 27, 'starter', 6), p("H. Kanno", "MID", 79, 30, 'starter', 7),
+        p("A. Al-Dawsari", "FWD", 80, 34, 'starter', 8), p("F. Al-Bulayhi", "FWD", 77, 33, 'starter', 9), p("S. Al-Dawsari", "FWD", 82, 33, 'starter', 10),
+        p("Y. Al-Mosailem", "GK", 75, 29), p("A. Al-Yami", "GK", 71, 27),
+        p("A. Al-Hassan", "DEF", 76, 25), p("M. Al-Breik", "DEF", 75, 28), p("A. Al-Tambakti", "DEF", 76, 25), p("O. Al-Ghannam", "DEF", 74, 27),
+        p("N. Al-Aqidi", "MID", 75, 25), p("S. Al-Najei", "MID", 74, 26), p("A. Al-Khaibari", "MID", 76, 28), p("F. Al-Muwallad", "MID", 77, 31),
+        p("M. Al-Qahtani", "FWD", 77, 37), p("A. Al-Hamdan", "FWD", 79, 27), p("S. Al-Shahrani", "FWD", 75, 29), p("Y. Al-Nasser", "FWD", 74, 24), p("A. Al-Oboud", "FWD", 73, 26)
+    ],
+    'JPN': [
+        p("S. Gonda", "GK", 80, 35, 'starter', 0), p("H. Sakai", "DEF", 78, 36, 'starter', 1), p("K. Itakura", "DEF", 82, 29, 'starter', 2), p("T. Yoshida", "DEF", 79, 37, 'starter', 3), p("Y. Nagatomo", "DEF", 78, 39, 'starter', 4),
+        p("W. Endo", "MID", 82, 33, 'starter', 5), p("J. Ito", "MID", 79, 28, 'starter', 6), p("H. Morita", "MID", 80, 30, 'starter', 7),
+        p("K. Mitoma", "FWD", 83, 28, 'starter', 8), p("D. Ito", "FWD", 82, 26, 'starter', 9), p("T. Minamino", "FWD", 80, 31, 'starter', 10),
+        p("D. Schmidt", "GK", 78, 31), p("K. Yamashita", "GK", 74, 27),
+        p("K. Tomiyasu", "DEF", 82, 27), p("H. Haraguchi", "DEF", 78, 33), p("S. Nakayama", "DEF", 77, 29), p("M. Higashiguchi", "DEF", 75, 36),
+        p("R. Kamada", "MID", 81, 29), p("T. Kubo", "MID", 82, 25), p("H. Ao", "MID", 79, 24), p("A. Ueda", "MID", 78, 26),
+        p("H. Furuhashi", "FWD", 81, 30), p("K. Osako", "FWD", 79, 34), p("J. Suzuki", "FWD", 77, 25), p("R. Suzuki", "FWD", 76, 26), p("T. Iwata", "FWD", 78, 27)
     ]
 };
 
